@@ -1,5 +1,54 @@
 [
 {
+"slug": "2026-11-28-un-human-rights-experts-say-three-pro-democracy-activists-held-in-vietnam-on-terrorism-charges-appear-to-ha",
+"file": "IS_NEWS_2026-11-28-un-human-rights-experts-say-three-pro-democracy-activists-held-in-vietnam-on-terrorism-charges-appear-to-ha.md",
+"title": "UN human-rights experts say three pro-democracy activists held in Vietnam on terrorism charges appear to have been abducted from Cambodia",
+"date": "2026-11-28",
+"precision": "day",
+"publisher": "Taipei Times (from The Guardian)",
+"sourceType": "News",
+"office": "",
+"url": "https://www.taipeitimes.com/News/world/archives/2026/11/28/2003868551",
+"archivedUrl": "",
+"industry": [],
+"event": "Transnational repression",
+"country": "Vietnam",
+"stage": "charged",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-28-indian-court-bars-a-consumer-lender-from-capturing-visitors-faces-without-consent-and-from-using-face-data",
+"file": "IS_NEWS_2026-11-28-indian-court-bars-a-consumer-lender-from-capturing-visitors-faces-without-consent-and-from-using-face-data.md",
+"title": "Indian court bars a consumer lender from capturing visitors’ faces without consent and from using face data beyond identity checks",
+"date": "2026-11-28",
+"precision": "day",
+"publisher": "Bar and Bench",
+"sourceType": "Trade press",
+"office": "",
+"url": "https://barandbench.com/news/delhi-high-court-bars-bajaj-finance-from-using-ai-facial-recognition-cameras-to-profile-visitors-without-consent",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence",
+"Government cloud & surveillance technology"
+],
+"event": "Courts & litigation",
+"country": "India",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2026-11-27-us-state-department-says-iran-has-targeted-nearly-2-000-citizens-abroad-with-fabricated-charges-and-calls-asse",
 "file": "IS_NEWS_2026-11-27-us-state-department-says-iran-has-targeted-nearly-2-000-citizens-abroad-with-fabricated-charges-and-calls-asse.md",
 "title": "US State Department says Iran has targeted nearly 2,000 citizens abroad with fabricated charges and calls asset seizures against their relatives extortion",
@@ -42,6 +91,192 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-27"
+},
+{
+"slug": "2026-11-27-ukrainian-news-outlet-says-cars-with-official-plates-appeared-at-night-outside-journalists-parents-homes-af",
+"file": "IS_NEWS_2026-11-27-ukrainian-news-outlet-says-cars-with-official-plates-appeared-at-night-outside-journalists-parents-homes-af.md",
+"title": "Ukrainian news outlet says cars with official plates appeared at night outside journalists’ parents’ homes after its reporting on a senior lawmaker",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Radio Svoboda (RFE/RL)",
+"sourceType": "News",
+"office": "",
+"url": "https://www.radiosvoboda.org/a/news-up-tysk/33907164.html",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Regulation & law",
+"country": "Ukraine",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-uk-work-and-pensions-department-takes-some-online-services-offline-after-a-cyber-incident",
+"file": "IS_NEWS_2026-11-27-uk-work-and-pensions-department-takes-some-online-services-offline-after-a-cyber-incident.md",
+"title": "UK work and pensions department takes some online services offline after a cyber incident",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Department for Work and Pensions",
+"sourceType": "Official",
+"office": "",
+"url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Outages & disruptions",
+"country": "United Kingdom",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-serbias-supreme-public-prosecutor-issues-binding-instructions-to-organised-crime-prosecutors-to-act-on-an-i",
+"file": "IS_NEWS_2026-11-27-serbias-supreme-public-prosecutor-issues-binding-instructions-to-organised-crime-prosecutors-to-act-on-an-i.md",
+"title": "Serbia’s Supreme Public Prosecutor issues binding instructions to organised-crime prosecutors to act on an inspection report that includes the alleged sound-cannon use at a 2025 protest",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "N1",
+"sourceType": "News",
+"office": "",
+"url": "https://n1info.rs/vesti/jtok-dobio-dva-obavezna-uputstva-vrhovnog-tuzilastva-o-postupanju-trazi-se-gonjenje-i-nekih-tuzilaca/",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Courts & litigation",
+"country": "Serbia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-russias-security-service-adds-prisoner-recruitment-military-pay-and-radio-jamming-zones-to-the-information",
+"file": "IS_NEWS_2026-11-27-russias-security-service-adds-prisoner-recruitment-military-pay-and-radio-jamming-zones-to-the-information.md",
+"title": "Russia’s security service adds prisoner recruitment, military pay and radio-jamming zones to the information it says foreigners could use against the state",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Novaya Gazeta Europe",
+"sourceType": "News",
+"office": "",
+"url": "https://novayagazeta.eu/articles/2026/11/27/fsb-rasshirila-perechen-svedenii-peredacha-kotorykh-inostrannym-istochnikam-schitaetsia-ugrozoi-bezopasnosti-rossii-news",
+"archivedUrl": "",
+"industry": [],
+"event": "Regulation & law",
+"country": "Russia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-polish-prosecutors-charge-a-former-national-police-chief-with-neglect-of-duty-for-keeping-pegasus-spyware-i",
+"file": "IS_NEWS_2026-11-27-polish-prosecutors-charge-a-former-national-police-chief-with-neglect-of-duty-for-keeping-pegasus-spyware-i.md",
+"title": "Polish prosecutors charge a former national police chief with neglect of duty for keeping Pegasus spyware in use without the required security accreditation",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Polsat News",
+"sourceType": "News",
+"office": "",
+"url": "https://www.polsatnews.pl/wiadomosc/2026-11-27/ustalenia-ws-afery-pegasusa-byly-komendant-glowny-policji-z-zarzutami/",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Courts & litigation",
+"country": "Poland",
+"stage": "charged",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-london-think-tank-reviews-about-80-iran-linked-plots-in-europe-since-2022-and-finds-that-arrests-have-not-s",
+"file": "IS_NEWS_2026-11-27-london-think-tank-reviews-about-80-iran-linked-plots-in-europe-since-2022-and-finds-that-arrests-have-not-s.md",
+"title": "London think tank reviews about 80 Iran-linked plots in Europe since 2022 and finds that arrests have not stopped them",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Iran International",
+"sourceType": "News",
+"office": "",
+"url": "https://www.iranintl.com/en/202611270083",
+"archivedUrl": "",
+"industry": [],
+"event": "Transnational repression",
+"country": "United Kingdom",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-england-registers-1-434-suicides-in-july-to-september-2026-a-provisional-rate-of-11-0-per-100-000",
+"file": "IS_NEWS_2026-11-27-england-registers-1-434-suicides-in-july-to-september-2026-a-provisional-rate-of-11-0-per-100-000.md",
+"title": "England registers 1,434 suicides in July to September 2026, a provisional rate of 11.0 per 100,000",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Office for National Statistics",
+"sourceType": "Official",
+"office": "",
+"url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/quarterlysuicidedeathregistrationsinengland/latest",
+"archivedUrl": "",
+"industry": [
+"Biotechnology & health"
+],
+"event": "Reports & statistics",
+"country": "United Kingdom",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-robbers-and-drug-traffickers-on-thanksgiving-day",
+"file": "IS_NEWS_2026-11-27-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-robbers-and-drug-traffickers-on-thanksgiving-day.md",
+"title": "DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Robbers, and Drug Traffickers on Thanksgiving Day",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://www.dhs.gov/news/2026/11/27/worst-worst-ice-arrests-pedophiles-robbers-and-drug-traffickers-thanksgiving-day",
+"archivedUrl": "",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2026-11-27-australia-sanctions-two-men-it-says-organised-the-2024-arson-attacks-on-a-sydney-kosher-business-and-a-melbour",
@@ -519,6 +754,30 @@
 "addedOn": "2026-11-26"
 },
 {
+"slug": "2026-11-25-japans-privacy-regulator-says-businesses-using-face-identifying-cameras-must-give-notice-such-as-signs-at-s",
+"file": "IS_NEWS_2026-11-25-japans-privacy-regulator-says-businesses-using-face-identifying-cameras-must-give-notice-such-as-signs-at-s.md",
+"title": "Japan’s privacy regulator says businesses using face-identifying cameras must give notice, such as signs at shop entrances, before filming",
+"date": "2026-11-25",
+"precision": "day",
+"publisher": "Nikkei",
+"sourceType": "News",
+"office": "",
+"url": "https://www.nikkei.com/article/DGXZQOUA253350V21C26A1000000/",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Regulation & law",
+"country": "Japan",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2026-11-25-house-democrats-demand-records-from-twelve-vendors-of-dhs-surveillance-technology",
 "file": "IS_NEWS_2026-11-25-house-democrats-demand-records-from-twelve-vendors-of-dhs-surveillance-technology.md",
 "title": "House Democrats demand records from twelve vendors of DHS surveillance technology, alleging unlawful surveillance of Americans",
@@ -753,6 +1012,56 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-26"
+},
+{
+"slug": "2026-11-25-chinas-industry-ministry-brain-computer-interface-standards-committee-forms-eight-working-groups-including",
+"file": "IS_NEWS_2026-11-25-chinas-industry-ministry-brain-computer-interface-standards-committee-forms-eight-working-groups-including.md",
+"title": "China’s industry-ministry brain-computer interface standards committee forms eight working groups, including data and safety governance, state media report",
+"date": "2026-11-25",
+"precision": "day",
+"publisher": "China News Service",
+"sourceType": "News",
+"office": "",
+"url": "https://www.chinanews.com.cn/cj/2026/11-25/10737557.shtml",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology"
+],
+"event": "Regulation & law",
+"country": "China",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [
+"Neuroethics"
+],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-25-broadcasters-investigation-finds-four-likely-north-korean-remote-programmers-worked-on-a-canadian-provinces",
+"file": "IS_NEWS_2026-11-25-broadcasters-investigation-finds-four-likely-north-korean-remote-programmers-worked-on-a-canadian-provinces.md",
+"title": "Broadcaster’s investigation finds four likely North Korean remote programmers worked on a Canadian province’s business registry platform",
+"date": "2026-11-25",
+"precision": "day",
+"publisher": "CBC News",
+"sourceType": "News",
+"office": "",
+"url": "https://www.cbc.ca/news/canada/suspected-north-korean-computer-programmers-british-columbia-government-9.7433830",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Espionage & foreign agents",
+"country": "Canada",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2026-11-24-white-house-gas-prices-fall-ahead-of-thanksgiving",
@@ -17508,6 +17817,32 @@
 "addedOn": ""
 },
 {
+"slug": "2026-02-24-analysis-the-eu-ai-act-s-bans-on-manipulative-ai-and-on-exploiting-people-s-vulnerabilities-explained",
+"file": "IS_NEWS_2026-02-24-analysis-the-eu-ai-act-s-bans-on-manipulative-ai-and-on-exploiting-people-s-vulnerabilities-explained.md",
+"title": "The EU AI Act's bans on manipulative AI and on exploiting people's vulnerabilities, explained",
+"date": "2026-02-24",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/red-lines-under-the-eu-ai-act-understanding-manipulative-techniques-and-the-exploitation-of-vulnerabilities/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "European Union",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Vincenzo Tiani",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2026-02-23-analysis-two-state-approaches-to-companion-chatbots-for-minors-regulating-their-design-or-banning-them-in",
 "file": "IS_NEWS_2026-02-23-analysis-two-state-approaches-to-companion-chatbots-for-minors-regulating-their-design-or-banning-them-in.md",
 "title": "Two state approaches to companion chatbots for minors, regulating their design or banning them in toys",
@@ -17610,6 +17945,58 @@
 "AI law"
 ],
 "addedOn": "2026-11-19"
+},
+{
+"slug": "2026-02-19-analysis-us-ai-laws-enacted-from-2023-to-2025-and-when-their-duties-take-effect",
+"file": "IS_NEWS_2026-02-19-analysis-us-ai-laws-enacted-from-2023-to-2025-and-when-their-duties-take-effect.md",
+"title": "US AI laws enacted from 2023 to 2025 and when their duties take effect",
+"date": "2026-02-19",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/from-proposal-to-passage-enacted-u-s-ai-laws-2023-2025/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2026-02-17-analysis-the-eu-ai-act-s-banned-practices-and-how-they-overlap-with-eu-data-protection-and-platform-law",
+"file": "IS_NEWS_2026-02-17-analysis-the-eu-ai-act-s-banned-practices-and-how-they-overlap-with-eu-data-protection-and-platform-law.md",
+"title": "The EU AI Act's banned practices and how they overlap with EU data protection and platform law",
+"date": "2026-02-17",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/red-lines-under-the-eu-ai-act-understanding-prohibited-ai-practices-and-their-interplay-with-the-gdpr-dsa/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "European Union",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Bianca-Ioana Marcu and Gabriela Zanfir-Fortuna",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2026-02-16-analysis-companion-chatbots-are-built-to-validate-users-without-condition-which-sets-them-apart-legally-from-social-med",
@@ -17766,6 +18153,32 @@
 "addedOn": ""
 },
 {
+"slug": "2026-02-06-analysis-who-bears-the-loss-when-an-ai-shopping-agent-makes-a-mistaken-purchase",
+"file": "IS_NEWS_2026-02-06-analysis-who-bears-the-loss-when-an-ai-shopping-agent-makes-a-mistaken-purchase.md",
+"title": "Who bears the loss when an AI shopping agent makes a mistaken purchase",
+"date": "2026-02-06",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/from-chatbot-to-checkout-who-pays-when-transactional-agents-play/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Daniel Berrick",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2026-02-04-analysis-the-behavioural-science-behind-dark-patterns-and-which-parts-of-it-hold-up",
 "file": "IS_NEWS_2026-02-04-analysis-the-behavioural-science-behind-dark-patterns-and-which-parts-of-it-hold-up.md",
 "title": "The behavioural science behind dark patterns, and which parts of it hold up",
@@ -17838,6 +18251,32 @@
 "AI law"
 ],
 "addedOn": ""
+},
+{
+"slug": "2026-01-30-analysis-why-2026-is-a-turning-point-for-data-protection-worldwide-with-ai-among-the-pressures",
+"file": "IS_NEWS_2026-01-30-analysis-why-2026-is-a-turning-point-for-data-protection-worldwide-with-ai-among-the-pressures.md",
+"title": "Why 2026 is a turning point for data protection worldwide, with AI among the pressures",
+"date": "2026-01-30",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/2026-a-year-at-the-crossroads-for-global-data-protection-and-privacy/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Gabriela Zanfir-Fortuna",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2026-01-30-analysis-right-to-disconnect-laws-target-employer-demands-not-attention-captured-by-design",
@@ -18028,6 +18467,32 @@
 "commentator": "Nita Farahany",
 "topics": [],
 "addedOn": ""
+},
+{
+"slug": "2026-01-23-analysis-privacy-and-ai-innovation-need-not-be-at-odds-a-former-regulator-argues-from-south-korea-s-experience",
+"file": "IS_NEWS_2026-01-23-analysis-privacy-and-ai-innovation-need-not-be-at-odds-a-former-regulator-argues-from-south-korea-s-experience.md",
+"title": "Privacy and AI innovation need not be at odds, a former regulator argues from South Korea's experience",
+"date": "2026-01-23",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/innovation-and-data-privacy-are-not-natural-enemies-insights-from-koreas-experience/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "South Korea",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Haksoo Ko",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2026-01-20-analysis-a-review-of-privacy-and-ai-law-in-2025-no-new-state-privacy-laws-neural-data-on-the-agenda-and",
@@ -18282,6 +18747,32 @@
 "addedOn": ""
 },
 {
+"slug": "2026-01-08-analysis-new-york-and-california-s-laws-on-the-largest-ai-models-compared-after-new-york-s-amendments",
+"file": "IS_NEWS_2026-01-08-analysis-new-york-and-california-s-laws-on-the-largest-ai-models-compared-after-new-york-s-amendments.md",
+"title": "New York and California's laws on the largest AI models compared, after New York's amendments",
+"date": "2026-01-08",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/the-raise-act-vs-sb-53-a-tale-of-two-frontier-ai-laws/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2026-01-06-analysis-cognitive-liberty-in-the-age-of-corporate-ai-needs-enforceable-law",
 "file": "IS_NEWS_2026-01-06-analysis-cognitive-liberty-in-the-age-of-corporate-ai-needs-enforceable-law.md",
 "title": "Cognitive liberty in the age of corporate AI needs enforceable law",
@@ -18409,6 +18900,32 @@
 "archivedOn": "2026-11-13",
 "archivedAt": "2026-11-13T07:41Z",
 "addedOn": ""
+},
+{
+"slug": "2025-12-17-analysis-five-open-questions-for-us-privacy-and-ai-law-in-2026-including-chatbots-and-a-federal-pause-on-state-ai-laws",
+"file": "IS_NEWS_2025-12-17-analysis-five-open-questions-for-us-privacy-and-ai-law-in-2026-including-chatbots-and-a-federal-pause-on-state-ai-laws.md",
+"title": "Five open questions for US privacy and AI law in 2026, including chatbots and a federal pause on state AI laws",
+"date": "2025-12-17",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-and-ai-landscape-in-2026/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Tatiana Rice, Jordan Francis, Jordan Wrigley, Beth Do, Daniel Hales and Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-12-12-analysis-the-executive-order-aimed-at-state-ai-laws-and-the-constitutional-questions-it-raises",
@@ -18558,6 +19075,32 @@
 "AI law"
 ],
 "addedOn": "2026-11-18"
+},
+{
+"slug": "2025-11-25-analysis-the-world-s-privacy-regulators-adopt-resolutions-on-ai-training-data-and-human-oversight-of-ai-decisions",
+"file": "IS_NEWS_2025-11-25-analysis-the-world-s-privacy-regulators-adopt-resolutions-on-ai-training-data-and-human-oversight-of-ai-decisions.md",
+"title": "The world's privacy regulators adopt resolutions on AI training data and human oversight of AI decisions",
+"date": "2025-11-25",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/gpa-2025-ai-development-and-human-oversight-of-decisions-involving-ai-systems-were-this-years-focus-for-global-privacy-regulators/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Lee Matheson",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-11-19-analysis-u-s-chip-export-controls-as-a-tool-for-managing-ai-risk-and-their-limits",
@@ -18791,6 +19334,32 @@
 "archivedOn": "2026-11-13",
 "archivedAt": "2026-11-13T07:34Z",
 "addedOn": ""
+},
+{
+"slug": "2025-11-04-analysis-california-s-companion-chatbot-law-and-the-wave-of-state-chatbot-bills-around-it",
+"file": "IS_NEWS_2025-11-04-analysis-california-s-companion-chatbot-law-and-the-wave-of-state-chatbot-bills-around-it.md",
+"title": "California's companion chatbot law and the wave of state chatbot bills around it",
+"date": "2025-11-04",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/understanding-the-new-wave-of-chatbot-legislation-california-sb-243-and-beyond/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-11-03-analysis-privacy-law-in-an-ai-world-inferred-shared-and-synthetic-data-that-current-law-misses",
@@ -19071,6 +19640,32 @@
 "addedOn": ""
 },
 {
+"slug": "2025-10-22-analysis-california-s-new-privacy-regulations-on-automated-decision-making-risk-assessments-and-security-audits",
+"file": "IS_NEWS_2025-10-22-analysis-california-s-new-privacy-regulations-on-automated-decision-making-risk-assessments-and-security-audits.md",
+"title": "California's new privacy regulations on automated decision-making, risk assessments and security audits",
+"date": "2025-10-22",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/fpf-releases-issue-brief-on-new-ccpa-regulations-for-automated-decisionmaking-technology-risk-assessments-and-cybersecurity-audits/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Jordan Francis and Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2025-10-20-analysis-what-deepfakes-are-how-they-are-made-where-the-harm-falls-and-why-detection-keeps-failing",
 "file": "IS_NEWS_2025-10-20-analysis-what-deepfakes-are-how-they-are-made-where-the-harm-falls-and-why-detection-keeps-failing.md",
 "title": "What deepfakes are, how they are made, where the harm falls and why detection keeps failing",
@@ -19231,6 +19826,58 @@
 "archivedOn": "2026-11-13",
 "archivedAt": "2026-11-13T07:29Z",
 "addedOn": ""
+},
+{
+"slug": "2025-10-03-analysis-california-s-first-law-on-the-safety-of-the-largest-ai-models-explained",
+"file": "IS_NEWS_2025-10-03-analysis-california-s-first-law-on-the-safety-of-the-largest-ai-models-explained.md",
+"title": "California's first law on the safety of the largest AI models, explained",
+"date": "2025-10-03",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
+"slug": "2025-10-02-analysis-us-states-moved-away-from-sweeping-ai-laws-in-2025-toward-narrower-transparency-based-rules",
+"file": "IS_NEWS_2025-10-02-analysis-us-states-moved-away-from-sweeping-ai-laws-in-2025-toward-narrower-transparency-based-rules.md",
+"title": "US states moved away from sweeping AI laws in 2025 toward narrower, transparency-based rules",
+"date": "2025-10-02",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2025/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-10-01-analysis-who-pays-when-ai-causes-harm-product-liability-europe-s-withdrawn-directive-and-a-proposed-u-s",
@@ -19792,6 +20439,32 @@
 "addedOn": ""
 },
 {
+"slug": "2025-09-10-analysis-managing-the-risks-of-chatbot-memory-and-chatbot-personas-through-governance-privacy-controls-and-companion-de",
+"file": "IS_NEWS_2025-09-10-analysis-managing-the-risks-of-chatbot-memory-and-chatbot-personas-through-governance-privacy-controls-and-companion-de.md",
+"title": "Managing the risks of chatbot memory and chatbot personas through governance, privacy controls and companion design",
+"date": "2025-09-10",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/personality-vs-personalization-in-ai-systems-responsible-design-and-risk-management-part-4/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Daniel Berrick and Stacey Gray",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2025-09-10-analysis-how-ai-models-are-trained-on-text-and-the-copyright-questions-behind-a-1-5-billion-settlement",
 "file": "IS_NEWS_2025-09-10-analysis-how-ai-models-are-trained-on-text-and-the-copyright-questions-behind-a-1-5-billion-settlement.md",
 "title": "How AI models are trained on text, and the copyright questions behind a $1.5 billion settlement",
@@ -19860,6 +20533,32 @@
 "capturedOn": "2026-11-14",
 "capturedAt": "2026-11-14T02:53:22Z",
 "addedOn": ""
+},
+{
+"slug": "2025-09-04-analysis-which-areas-of-us-law-reach-chatbot-memory-and-chatbot-personas",
+"file": "IS_NEWS_2025-09-04-analysis-which-areas-of-us-law-reach-chatbot-memory-and-chatbot-personas.md",
+"title": "Which areas of US law reach chatbot memory and chatbot personas",
+"date": "2025-09-04",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/personality-vs-personalization-in-ai-systems-intersection-with-evolving-u-s-law/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Daniel Berrick and Stacey Gray",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-09-03-general-court-dismisses-latombe-challenge-upholds-dpf",
@@ -20064,6 +20763,32 @@
 "addedOn": ""
 },
 {
+"slug": "2025-08-27-analysis-the-uses-and-the-risks-of-chatbot-memory-and-chatbot-personas-set-out-side-by-side",
+"file": "IS_NEWS_2025-08-27-analysis-the-uses-and-the-risks-of-chatbot-memory-and-chatbot-personas-set-out-side-by-side.md",
+"title": "The uses and the risks of chatbot memory and chatbot personas, set out side by side",
+"date": "2025-08-27",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/personality-vs-personalization-in-ai-systems-specific-uses-and-concrete-risks-part-2/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Daniel Berrick and Stacey Gray",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2025-08-27-analysis-how-large-language-models-work-and-why-one-invented-court-cases",
 "file": "IS_NEWS_2025-08-27-analysis-how-large-language-models-work-and-why-one-invented-court-cases.md",
 "title": "How large language models work, and why one invented court cases",
@@ -20257,6 +20982,32 @@
 "addedOn": ""
 },
 {
+"slug": "2025-08-21-analysis-chatbots-that-remember-you-and-chatbots-that-seem-like-someone-two-separate-trends-in-conversational-ai",
+"file": "IS_NEWS_2025-08-21-analysis-chatbots-that-remember-you-and-chatbots-that-seem-like-someone-two-separate-trends-in-conversational-ai.md",
+"title": "Chatbots that remember you and chatbots that seem like someone: two separate trends in conversational AI",
+"date": "2025-08-21",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/personality-vs-personalization-in-ai-systems-an-introduction-part-1/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Daniel Berrick and Stacey Gray",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
+},
+{
 "slug": "2025-08-21-analysis-brain-sensors-that-detect-confusion-while-reading-and-what-they-could-mean-for-classrooms",
 "file": "IS_NEWS_2025-08-21-analysis-brain-sensors-that-detect-confusion-while-reading-and-what-they-could-mean-for-classrooms.md",
 "title": "Brain sensors that detect confusion while reading, and what they could mean for classrooms",
@@ -20289,6 +21040,32 @@
 "capturedOn": "2026-11-14",
 "capturedAt": "2026-11-14T02:53:17Z",
 "addedOn": ""
+},
+{
+"slug": "2025-08-20-analysis-ai-bills-across-six-latin-american-countries-and-the-trends-they-share",
+"file": "IS_NEWS_2025-08-20-analysis-ai-bills-across-six-latin-american-countries-and-the-trends-they-share.md",
+"title": "AI bills across six Latin American countries and the trends they share",
+"date": "2025-08-20",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/ai-regulation-in-latin-america-overview-and-emerging-trends-in-key-proposals/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Maria Badillo",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-08-18-analysis-study-of-ai-assisted-doctors-losing-skill-prompts-a-warning-about-cognitive-decline-from-ai-reliance",
@@ -20325,6 +21102,32 @@
 "capturedOn": "2026-11-14",
 "capturedAt": "2026-11-14T02:53:16Z",
 "addedOn": ""
+},
+{
+"slug": "2025-08-18-analysis-how-us-state-bills-on-algorithmic-and-data-driven-pricing-are-drafted-and-what-they-risk-catching",
+"file": "IS_NEWS_2025-08-18-analysis-how-us-state-bills-on-algorithmic-and-data-driven-pricing-are-drafted-and-what-they-risk-catching.md",
+"title": "How US state bills on algorithmic and data-driven pricing are drafted, and what they risk catching",
+"date": "2025-08-18",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/a-price-to-pay-u-s-lawmaker-efforts-to-regulate-algorithmic-and-data-driven-pricing/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Jameson Spivack",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-08-14-saudi-center3-targets-1gw-of-data-center-capacity-by-2030",
@@ -20842,6 +21645,32 @@
 "capturedOn": "2026-11-14",
 "capturedAt": "2026-11-14T02:45:32Z",
 "addedOn": ""
+},
+{
+"slug": "2025-08-04-analysis-regulatory-sandboxes-as-a-way-to-test-ai-under-supervision-with-five-national-and-state-examples",
+"file": "IS_NEWS_2025-08-04-analysis-regulatory-sandboxes-as-a-way-to-test-ai-under-supervision-with-five-national-and-state-examples.md",
+"title": "Regulatory sandboxes as a way to test AI under supervision, with five national and state examples",
+"date": "2025-08-04",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/balancing-innovation-and-oversight-regulatory-sandboxes-as-a-tool-for-ai-governance/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Beth Do and Stacey Gray",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-28"
 },
 {
 "slug": "2025-07-28-analysis-the-executive-order-on-ideological-neutrality-in-federal-ai-purchases-and-its-risk-to-readable-ai-re",
