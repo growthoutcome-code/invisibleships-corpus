@@ -1,5 +1,49 @@
 [
 {
+"slug": "2026-11-29-serbian-prosecutor-alleges-the-security-agency-summoned-prosecutors-to-steer-prosecutorial-council-elections-a",
+"file": "IS_NEWS_2026-11-29-serbian-prosecutor-alleges-the-security-agency-summoned-prosecutors-to-steer-prosecutorial-council-elections-a.md",
+"title": "Serbian prosecutor alleges the security agency summoned prosecutors to steer prosecutorial council elections; a judges' and prosecutors' association calls the claim untrue",
+"date": "2026-11-29",
+"precision": "day",
+"publisher": "N1",
+"sourceType": "News",
+"office": "",
+"url": "https://n1info.rs/vesti/surla-o-pozivanju-tuzilaca-u-bia-tokom-izbora-za-vst-plan-bio-da-stefanovicev-ust-dobije-vecinu-i-razresi-dolovac-nije-im-uspelo/",
+"archivedUrl": "",
+"industry": [],
+"event": "Courts & litigation",
+"country": "Serbia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
+"slug": "2026-11-29-dhs-release-alien-granted-green-card-kills-palm-beach-county-sheriffs-detective-in-drunk-driving-crash-on-thanksgiving",
+"file": "IS_NEWS_2026-11-29-dhs-release-alien-granted-green-card-kills-palm-beach-county-sheriffs-detective-in-drunk-driving-crash-on-thanksgiving.md",
+"title": "DHS release: Mexican Alien Granted Green Card by [name] Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day",
+"date": "2026-11-29",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://www.dhs.gov/news/2026/11/29/mexican-alien-granted-green-card-obama-administration-kills-palm-beach-county",
+"archivedUrl": "",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-11-29-brain-computer-interface-headsets-become-part-of-the-curriculum-at-an-international-school-in-guangzhou-a-c",
 "file": "IS_NEWS_2026-11-29-brain-computer-interface-headsets-become-part-of-the-curriculum-at-an-international-school-in-guangzhou-a-c.md",
 "title": "Brain-computer interface headsets become part of the curriculum at an international school in Guangzhou, a Chinese business paper reports",
@@ -27,6 +71,52 @@
 "addedOn": "2026-11-29"
 },
 {
+"slug": "2026-11-29-bosnia-and-herzegovina-expels-four-iranians-three-of-them-diplomats-on-suspected-intelligence-activity-persian",
+"file": "IS_NEWS_2026-11-29-bosnia-and-herzegovina-expels-four-iranians-three-of-them-diplomats-on-suspected-intelligence-activity-persian.md",
+"title": "Bosnia and Herzegovina expels four Iranians, three of them diplomats, on suspected intelligence activity, Persian-language outlet reports",
+"date": "2026-11-29",
+"precision": "day",
+"publisher": "Iran International",
+"sourceType": "News",
+"office": "",
+"url": "https://www.iranintl.com/202611299092",
+"archivedUrl": "",
+"industry": [],
+"event": "Espionage & foreign agents",
+"country": "Bosnia and Herzegovina",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
+"slug": "2026-11-29-austria-will-ban-camera-smart-glasses-and-similar-body-worn-recorders-in-schools-from-the-summer-semester-with",
+"file": "IS_NEWS_2026-11-29-austria-will-ban-camera-smart-glasses-and-similar-body-worn-recorders-in-schools-from-the-summer-semester-with.md",
+"title": "Austria will ban camera smart glasses and similar body-worn recorders in schools from the summer semester, with exemptions for disability aids",
+"date": "2026-11-29",
+"precision": "day",
+"publisher": "heise online",
+"sourceType": "Trade press",
+"office": "",
+"url": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Regulation & law",
+"country": "Austria",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-11-28-un-human-rights-experts-say-three-pro-democracy-activists-held-in-vietnam-on-terrorism-charges-appear-to-ha",
 "file": "IS_NEWS_2026-11-28-un-human-rights-experts-say-three-pro-democracy-activists-held-in-vietnam-on-terrorism-charges-appear-to-ha.md",
 "title": "UN human-rights experts say three pro-democracy activists held in Vietnam on terrorism charges appear to have been abducted from Cambodia",
@@ -47,6 +137,32 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-28-spains-data-protection-authority-fined-a-neurotechnology-company-for-recording-volunteers-brain-activity-in-ad",
+"file": "IS_NEWS_2026-11-28-spains-data-protection-authority-fined-a-neurotechnology-company-for-recording-volunteers-brain-activity-in-ad.md",
+"title": "Spain's data-protection authority fined a neurotechnology company for recording volunteers' brain activity in advertising tests without a valid legal basis",
+"date": "2026-11-28",
+"precision": "day",
+"publisher": "PPC Land",
+"sourceType": "Trade press",
+"office": "",
+"url": "https://ppc.land/brain-waves-ad-tests-and-one-tick-box-spain-fines-bitbrain-eur8-000/",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology"
+],
+"event": "Regulation & law",
+"country": "Spain",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [
+"Neuroethics"
+],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-11-28-russias-justice-ministry-drafts-rules-for-banks-to-report-payments-to-people-it-lists-as-foreign-agents-inc",
@@ -430,6 +546,30 @@
 "addedOn": "2026-11-28"
 },
 {
+"slug": "2026-11-27-polands-defence-ministry-signs-a-five-year-300-million-contract-for-an-ai-battlefield-data-analysis-platform-s",
+"file": "IS_NEWS_2026-11-27-polands-defence-ministry-signs-a-five-year-300-million-contract-for-an-ai-battlefield-data-analysis-platform-s.md",
+"title": "Poland's defence ministry signs a five-year, $300 million contract for an AI battlefield data-analysis platform, saying servers and data stay with its armed forces",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Notes from Poland",
+"sourceType": "News",
+"office": "",
+"url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Contracts & deployments",
+"country": "Poland",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-11-27-london-think-tank-reviews-about-80-iran-linked-plots-in-europe-since-2022-and-finds-that-arrests-have-not-s",
 "file": "IS_NEWS_2026-11-27-london-think-tank-reviews-about-80-iran-linked-plots-in-europe-since-2022-and-finds-that-arrests-have-not-s.md",
 "title": "London think tank reviews about 80 Iran-linked plots in Europe since 2022 and finds that arrests have not stopped them",
@@ -450,6 +590,54 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-28"
+},
+{
+"slug": "2026-11-27-italian-investigative-outlet-finds-android-spyware-disguised-as-an-interior-ministry-app-aimed-at-asylum-seeke",
+"file": "IS_NEWS_2026-11-27-italian-investigative-outlet-finds-android-spyware-disguised-as-an-interior-ministry-app-aimed-at-asylum-seeke.md",
+"title": "Italian investigative outlet finds Android spyware disguised as an Interior Ministry app aimed at asylum seekers and links it to a supplier of police and prosecutors",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "IrpiMedia",
+"sourceType": "News",
+"office": "",
+"url": "https://www.irpimedia.eu/spyware-falsa-app-del-viminale-prendeva-di-mira-richiedenti-asilo/",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Courts & litigation",
+"country": "Italy",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
+"slug": "2026-11-27-investigative-network-says-serbias-security-agency-followed-international-election-observers-photographed-them",
+"file": "IS_NEWS_2026-11-27-investigative-network-says-serbias-security-agency-followed-international-election-observers-photographed-them.md",
+"title": "Investigative network says Serbia's security agency followed international election observers, photographed them and searched their hotel rooms in 2023",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Balkan Insight (BIRN)",
+"sourceType": "News",
+"office": "",
+"url": "https://balkaninsight.com/2026/11/27/serbian-agents-tailed-foreign-election-observers-in-2023-searched-rooms/",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Espionage & foreign agents",
+"country": "Serbia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-11-27-head-of-the-paris-region-says-she-wants-to-trial-facial-recognition-on-public-transport-to-find-people-want",
@@ -474,6 +662,30 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-29"
+},
+{
+"slug": "2026-11-27-hackers-breached-one-of-the-us-air-forces-main-cloud-platforms-blocking-updates-and-pausing-migrations-reuters",
+"file": "IS_NEWS_2026-11-27-hackers-breached-one-of-the-us-air-forces-main-cloud-platforms-blocking-updates-and-pausing-migrations-reuters.md",
+"title": "Hackers breached one of the US Air Force's main cloud platforms, blocking updates and pausing migrations, Reuters reports",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Security Affairs (reporting Reuters)",
+"sourceType": "Trade press",
+"office": "",
+"url": "https://securityaffairs.com/204136/security/air-force-cloud-one-breach-updates-blocked-migration-paused-scope-unknown.html",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Outages & disruptions",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-11-27-england-registers-1-434-suicides-in-july-to-september-2026-a-provisional-rate-of-11-0-per-100-000",
@@ -522,6 +734,56 @@
 "addedOn": "2026-11-28"
 },
 {
+"slug": "2026-11-27-chinese-state-financial-newswire-says-more-than-ten-patients-have-received-chinas-first-approved-implanted-bra",
+"file": "IS_NEWS_2026-11-27-chinese-state-financial-newswire-says-more-than-ten-patients-have-received-chinas-first-approved-implanted-bra.md",
+"title": "Chinese state financial newswire says more than ten patients have received China's first approved implanted brain-computer interface, while only four of over thirty invasive developers are in registered trials",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "21st Century Business Herald (republishing Xinhua Finance, state media)",
+"sourceType": "News",
+"office": "",
+"url": "https://www.21jingji.com/article/20261127/herald/9943fd805e2fb109fa9e3b198224565a.html",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology"
+],
+"event": "Research & breakthroughs",
+"country": "China",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
+"slug": "2026-11-27-chinas-national-data-regulator-opens-comment-on-draft-rules-for-using-data-to-train-and-run-ai-including-perso",
+"file": "IS_NEWS_2026-11-27-chinas-national-data-regulator-opens-comment-on-draft-rules-for-using-data-to-train-and-run-ai-including-perso.md",
+"title": "China's national data regulator opens comment on draft rules for using data to train and run AI, including personal-information safeguards",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "Guangming Daily (state media)",
+"sourceType": "News",
+"office": "",
+"url": "https://politics.gmw.cn/2026-11/27/content_39124817.htm",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "China",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-11-27-australia-sanctions-two-men-it-says-organised-the-2024-arson-attacks-on-a-sydney-kosher-business-and-a-melbour",
 "file": "IS_NEWS_2026-11-27-australia-sanctions-two-men-it-says-organised-the-2024-arson-attacks-on-a-sydney-kosher-business-and-a-melbour.md",
 "title": "Australia sanctions two men it says organised the 2024 arson attacks on a Sydney kosher business and a Melbourne synagogue for Iran’s Revolutionary Guards",
@@ -542,6 +804,28 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-27"
+},
+{
+"slug": "2026-11-27-at-least-13-russian-regions-add-their-own-bans-on-services-for-people-on-the-justice-ministrys-register-of-peo",
+"file": "IS_NEWS_2026-11-27-at-least-13-russian-regions-add-their-own-bans-on-services-for-people-on-the-justice-ministrys-register-of-peo.md",
+"title": "At least 13 Russian regions add their own bans on services for people on the justice ministry's register of people abroad, exile rights group reports",
+"date": "2026-11-27",
+"precision": "day",
+"publisher": "OVD-Info",
+"sourceType": "News",
+"office": "",
+"url": "https://ovd.info/en/express-news/2026/11/27/jackals-scrap-metal-and-folk-medicine-new-bans-people-civil-execution",
+"archivedUrl": "",
+"industry": [],
+"event": "Transnational repression",
+"country": "Russia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-11-26-un-general-assembly-adopts-a-resolution-on-human-rights-defenders-that-names-the-misuse-of-spyware-in-repressi",
@@ -685,6 +969,30 @@
 "commentator": "",
 "topics": [],
 "addedOn": "2026-11-27"
+},
+{
+"slug": "2026-11-26-former-member-of-ontarios-assisted-dying-review-committee-tells-mps-two-deaths-should-have-been-referred-to-po",
+"file": "IS_NEWS_2026-11-26-former-member-of-ontarios-assisted-dying-review-committee-tells-mps-two-deaths-should-have-been-referred-to-po.md",
+"title": "Former member of Ontario's assisted-dying review committee tells MPs two deaths should have been referred to police, and the Commons committee asks the coroner for records",
+"date": "2026-11-26",
+"precision": "day",
+"publisher": "The Globe and Mail",
+"sourceType": "News",
+"office": "",
+"url": "https://www.theglobeandmail.com/canada/article-ontario-maid-cases-should-refer-police-former-oversight-committee/",
+"archivedUrl": "",
+"industry": [
+"Biotechnology & health"
+],
+"event": "Regulation & law",
+"country": "Canada",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-11-26-dutch-court-hears-consumer-and-victims-groups-seeking-to-stop-sales-of-camera-glasses-over-covert-filming-a-ru",
@@ -8683,6 +8991,32 @@
 "addedOn": "2026-11-17"
 },
 {
+"slug": "2026-10-29-analysis-future-of-privacy-forum-comments-on-colorados-draft-rules-for-automated-decision-making-technology",
+"file": "IS_NEWS_2026-10-29-analysis-future-of-privacy-forum-comments-on-colorados-draft-rules-for-automated-decision-making-technology.md",
+"title": "Future of Privacy Forum comments on Colorado's draft rules for automated decision-making technology",
+"date": "2026-10-29",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/fpf-submits-comments-to-inform-colorado-automated-decision-making-adm-act-rulemaking/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Tatiana Rice and Michelle Roitgarts",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-10-29-analysis-california-and-new-york-take-different-paths-in-their-second-round-of-companion-chatbot-laws",
 "file": "IS_NEWS_2026-10-29-analysis-california-and-new-york-take-different-paths-in-their-second-round-of-companion-chatbot-laws.md",
 "title": "California and New York take different paths in their second round of companion chatbot laws",
@@ -15516,6 +15850,32 @@
 "addedOn": ""
 },
 {
+"slug": "2026-09-23-analysis-why-us-lawmakers-are-rushing-to-regulate-chatbots-in-a-report-mapping-124-bills-in-37-states",
+"file": "IS_NEWS_2026-09-23-analysis-why-us-lawmakers-are-rushing-to-regulate-chatbots-in-a-report-mapping-124-bills-in-37-states.md",
+"title": "Why US lawmakers are rushing to regulate chatbots, in a report mapping 124 bills in 37 states",
+"date": "2026-09-23",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/press-releases/new-fpf-report-analyzes-the-rise-in-chatbot-legislation-whats-ahead/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-09-23-analysis-ai-bias-in-hiring-pricing-credit-and-medicine-and-a-shift-in-u-s-disparate-impact-law-that-may-make-it-harder",
 "file": "IS_NEWS_2026-09-23-analysis-ai-bias-in-hiring-pricing-credit-and-medicine-and-a-shift-in-u-s-disparate-impact-law-that-may-make-it-harder.md",
 "title": "AI bias in hiring, pricing, credit and medicine, and a shift in U.S. disparate-impact law that may make it harder to prove",
@@ -16020,6 +16380,35 @@
 "addedOn": ""
 },
 {
+"slug": "2026-09-03-analysis-delawares-privacy-law-update-adds-neural-data-and-tightens-the-rules-on-profiling-and-automated-decisions",
+"file": "IS_NEWS_2026-09-03-analysis-delawares-privacy-law-update-adds-neural-data-and-tightens-the-rules-on-profiling-and-automated-decisions.md",
+"title": "Delaware's privacy law update adds neural data and tightens the rules on profiling and automated decisions",
+"date": "2026-09-03",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/updating-the-delaware-personal-data-privacy-act-the-first-state-becomes-the-latest-to-get-a-privacy-refresh/",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology",
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Jordan Francis",
+"topics": [
+"Neuroethics",
+"Mental privacy",
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-09-02-study-demonstrates-the-potential-of-magnetoelectric-nanoparticles-for-wireless-neuromodulation",
 "file": "IS_NEWS_2026-09-02-study-demonstrates-the-potential-of-magnetoelectric-nanoparticles-for-wireless-neuromodulation.md",
 "title": "Study demonstrates the potential of magnetoelectric nanoparticles for wireless neuromodulation",
@@ -16350,6 +16739,58 @@
 "addedOn": "2026-11-24"
 },
 {
+"slug": "2026-08-05-analysis-future-of-privacy-forum-updates-its-ai-hiring-best-practices-for-generative-and-agentic-systems-scaling-safegu",
+"file": "IS_NEWS_2026-08-05-analysis-future-of-privacy-forum-updates-its-ai-hiring-best-practices-for-generative-and-agentic-systems-scaling-safegu.md",
+"title": "Future of Privacy Forum updates its AI hiring best practices for generative and agentic systems, scaling safeguards to risk",
+"date": "2026-08-05",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/press-releases/fpf-and-leading-companies-release-risk-assessment-framework-and-updated-best-practices-for-ai-in-hiring-employment/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Future of Privacy Forum",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
+"slug": "2026-08-05-analysis-future-of-privacy-forum-backs-a-federal-bill-on-chatbot-protections-for-older-adults",
+"file": "IS_NEWS_2026-08-05-analysis-future-of-privacy-forum-backs-a-federal-bill-on-chatbot-protections-for-older-adults.md",
+"title": "Future of Privacy Forum backs a federal bill on chatbot protections for older adults",
+"date": "2026-08-05",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/fpf-statement-on-the-senior-chatbot-protection-bill/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Jordan Wrigley",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-08-02-analysis-an-asimov-story-about-a-computer-that-picks-an-election-winner-read-as-a-warning-about-faith-in",
 "file": "IS_NEWS_2026-08-02-analysis-an-asimov-story-about-a-computer-that-picks-an-election-winner-read-as-a-warning-about-faith-in.md",
 "title": "An Asimov story about a computer that picks an election winner, read as a warning about faith in AI prediction",
@@ -16591,6 +17032,30 @@
 "addedOn": "2026-11-19"
 },
 {
+"slug": "2026-07-20-analysis-a-survey-of-older-adults-and-caregivers-finds-privacy-doubts-hold-back-ai-companions-and-other-age-tech",
+"file": "IS_NEWS_2026-07-20-analysis-a-survey-of-older-adults-and-caregivers-finds-privacy-doubts-hold-back-ai-companions-and-other-age-tech.md",
+"title": "A survey of older adults and caregivers finds privacy doubts hold back AI companions and other age tech",
+"date": "2026-07-20",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/new-survey-privacy-concerns-are-a-top-barrier-to-agetech-adoption-among-older-adults/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Reports & statistics",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Future of Privacy Forum",
+"topics": [],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-07-15-analysis-us-chatbot-laws-demand-evidence-based-suicide-detection-that-an-fpf-analysis-argues-current-ai-cannot-reliably",
 "file": "IS_NEWS_2026-07-15-analysis-us-chatbot-laws-demand-evidence-based-suicide-detection-that-an-fpf-analysis-argues-current-ai-cannot-reliably.md",
 "title": "US chatbot laws demand 'evidence-based' suicide detection that, an FPF analysis argues, current AI cannot reliably deliver",
@@ -16664,6 +17129,33 @@
 "commentator": "Daniel J. Solove",
 "topics": [],
 "addedOn": "2026-11-19"
+},
+{
+"slug": "2026-07-01-analysis-neuroscience-gives-no-single-safe-age-for-social-media-and-rules-could-target-platform-design-by-developmental",
+"file": "IS_NEWS_2026-07-01-analysis-neuroscience-gives-no-single-safe-age-for-social-media-and-rules-could-target-platform-design-by-developmental.md",
+"title": "Neuroscience gives no single safe age for social media, and rules could target platform design by developmental stage instead",
+"date": "2026-07-01",
+"precision": "day",
+"publisher": "Stanford Law School, Law and Biosciences Blog",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://law.stanford.edu/2026/07/01/no-single-age-fits-all-a-neuroscience-approach-to-online-child-safety/",
+"archivedUrl": "",
+"industry": [
+"Biotechnology & health",
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Natnicha Sutthivana",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-07-01-analysis-harms-of-technologies-like-facial-recognition-are-foreseeable-enough-to-justify-early-bans",
@@ -16808,6 +17300,35 @@
 "addedOn": ""
 },
 {
+"slug": "2026-06-17-analysis-vermont-passes-a-broad-privacy-law-that-treats-neural-data-as-sensitive-and-lets-people-question-profiling-dec",
+"file": "IS_NEWS_2026-06-17-analysis-vermont-passes-a-broad-privacy-law-that-treats-neural-data-as-sensitive-and-lets-people-question-profiling-dec.md",
+"title": "Vermont passes a broad privacy law that treats neural data as sensitive and lets people question profiling decisions",
+"date": "2026-06-17",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/perseverance-pays-off-for-vermont-privacy-efforts/",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology",
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Jordan Francis",
+"topics": [
+"Neuroethics",
+"Mental privacy",
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-06-17-analysis-six-reasons-why-treating-personal-data-as-property-would-not-protect-privacy",
 "file": "IS_NEWS_2026-06-17-analysis-six-reasons-why-treating-personal-data-as-property-would-not-protect-privacy.md",
 "title": "Six reasons why treating personal data as property would not protect privacy",
@@ -16949,6 +17470,32 @@
 "commentator": "Daniel J. Solove",
 "topics": [],
 "addedOn": "2026-11-19"
+},
+{
+"slug": "2026-06-09-analysis-algorithmic-personalisation-in-young-peoples-online-lives-its-benefits-and-risks-and-the-trade-offs-of-a-dozen",
+"file": "IS_NEWS_2026-06-09-analysis-algorithmic-personalisation-in-young-peoples-online-lives-its-benefits-and-risks-and-the-trade-offs-of-a-dozen.md",
+"title": "Algorithmic personalisation in young people's online lives, its benefits and risks, and the trade-offs of a dozen proposed fixes",
+"date": "2026-06-09",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/future-of-privacy-forum-releases-comprehensive-report-on-algorithmic-personalization-in-youth-online-experiences/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Daniel Hales and Holly Hawkins",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-06-09-analysis-a-bipartisan-us-house-draft-would-federalise-frontier-ai-safety-rules-and-pause-some-state-ai-laws-for-three-y",
@@ -17115,6 +17662,58 @@
 "addedOn": "2026-11-19"
 },
 {
+"slug": "2026-05-29-analysis-ai-governance-arrived-before-privacy-professionals-chose-it-and-how-to-choose-deliberately-now",
+"file": "IS_NEWS_2026-05-29-analysis-ai-governance-arrived-before-privacy-professionals-chose-it-and-how-to-choose-deliberately-now.md",
+"title": "AI governance arrived before privacy professionals chose it, and how to choose deliberately now",
+"date": "2026-05-29",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/career-choice-in-the-ai-age-what-next-for-privacy-and-data-professionals/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Doug Miller",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
+"slug": "2026-05-27-analysis-connecticuts-new-ai-law-sets-targeted-rules-for-companion-chatbots-hiring-tools-teen-feeds-and-content-provena",
+"file": "IS_NEWS_2026-05-27-analysis-connecticuts-new-ai-law-sets-targeted-rules-for-companion-chatbots-hiring-tools-teen-feeds-and-content-provena.md",
+"title": "Connecticut's new AI law sets targeted rules for companion chatbots, hiring tools, teen feeds and content provenance",
+"date": "2026-05-27",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/sb-5-in-five-what-to-know-about-connecticuts-new-ai-law/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Justine Gluck and Daniel Hales",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-05-22-analysis-minority-report-and-the-case-against-using-ai-to-predict-human-behaviour",
 "file": "IS_NEWS_2026-05-22-analysis-minority-report-and-the-case-against-using-ai-to-predict-human-behaviour.md",
 "title": "Minority Report and the case against using AI to predict human behaviour",
@@ -17170,6 +17769,32 @@
 "capturedOn": "2026-11-13",
 "capturedAt": "2026-11-13T23:06:40Z",
 "addedOn": ""
+},
+{
+"slug": "2026-05-19-analysis-colorado-rewrites-its-ai-act-around-transparency-rather-than-preventing-discrimination",
+"file": "IS_NEWS_2026-05-19-analysis-colorado-rewrites-its-ai-act-around-transparency-rather-than-preventing-discrimination.md",
+"title": "Colorado rewrites its AI Act around transparency rather than preventing discrimination",
+"date": "2026-05-19",
+"precision": "day",
+"publisher": "Future of Privacy Forum",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://fpf.org/blog/colorado-revises-its-ai-act-what-changed-and-why/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Tatiana Rice",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-05-15-analysis-pacemaker-data-used-as-evidence-shows-how-personal-devices-let-police-turn-intimate-data",
@@ -17384,6 +18009,33 @@
 "addedOn": "2026-11-29"
 },
 {
+"slug": "2026-04-22-analysis-why-the-right-to-be-forgotten-breaks-down-once-genomic-data-has-trained-an-ai-model",
+"file": "IS_NEWS_2026-04-22-analysis-why-the-right-to-be-forgotten-breaks-down-once-genomic-data-has-trained-an-ai-model.md",
+"title": "Why the right to be forgotten breaks down once genomic data has trained an AI model",
+"date": "2026-04-22",
+"precision": "day",
+"publisher": "Stanford Law School, Law and Biosciences Blog",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://law.stanford.edu/2026/04/22/why-ai-cannot-forget-genomic-data/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence",
+"Biotechnology & health"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Natnicha Sutthivana",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2026-04-22-analysis-ai-that-finds-software-flaws-faster-than-they-can-be-fixed-and-an-illinois-bill-to-shield-ai-companies-from-ca",
 "file": "IS_NEWS_2026-04-22-analysis-ai-that-finds-software-flaws-faster-than-they-can-be-fixed-and-an-illinois-bill-to-shield-ai-companies-from-ca.md",
 "title": "AI that finds software flaws faster than they can be fixed, and an Illinois bill to shield AI companies from catastrophe liability",
@@ -17443,6 +18095,34 @@
 "capturedAt": "2026-11-14T03:02:30Z",
 "capturedFrom": "wayback",
 "addedOn": ""
+},
+{
+"slug": "2026-04-09-analysis-the-neurorights-foundations-recommended-model-for-state-laws-protecting-neural-data",
+"file": "IS_NEWS_2026-04-09-analysis-the-neurorights-foundations-recommended-model-for-state-laws-protecting-neural-data.md",
+"title": "The NeuroRights Foundation's recommended model for state laws protecting neural data",
+"date": "2026-04-09",
+"precision": "day",
+"publisher": "NeuroRights Foundation (briefing note filed with the Vermont Legislature)",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Health%20and%20Welfare/Bills/H.814/Witness%20Testimony/H.814~Ashley%20Collins~US%20State%20Legislation%20to%20Protect%20Neural%20Data~4-9-2026.pdf",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "NeuroRights Foundation",
+"topics": [
+"Neurorights",
+"Neuroethics",
+"Mental privacy"
+],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-04-09-analysis-recommendations-for-using-personal-data-responsibly-when-setting-prices",
@@ -18774,6 +19454,30 @@
 "AI law"
 ],
 "addedOn": ""
+},
+{
+"slug": "2026-02-13-analysis-brain-scans-as-evidence-of-a-defendants-state-of-mind-and-why-courts-have-kept-them-out-so-far",
+"file": "IS_NEWS_2026-02-13-analysis-brain-scans-as-evidence-of-a-defendants-state-of-mind-and-why-courts-have-kept-them-out-so-far.md",
+"title": "Brain scans as evidence of a defendant's state of mind, and why courts have kept them out so far",
+"date": "2026-02-13",
+"precision": "day",
+"publisher": "Stanford Law School, Law and Biosciences Blog",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://law.stanford.edu/2026/02/13/neuroimaging-evidence-in-criminal-cases/",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology"
+],
+"event": "Courts & litigation",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Katherine Wu",
+"topics": [],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2026-02-11-analysis-how-section-230-has-shielded-platforms-for-thirty-years-and-the-design-defect-exception-courts-have-opened",
@@ -26242,6 +26946,33 @@
 "addedOn": ""
 },
 {
+"slug": "2024-04-06-analysis-ai-health-firms-face-overlapping-eu-rules-and-patchy-us-ones-and-a-mixed-approach-could-take-the-best-of-both",
+"file": "IS_NEWS_2024-04-06-analysis-ai-health-firms-face-overlapping-eu-rules-and-patchy-us-ones-and-a-mixed-approach-could-take-the-best-of-both.md",
+"title": "AI health firms face overlapping EU rules and patchy US ones, and a mixed approach could take the best of both",
+"date": "2024-04-06",
+"precision": "day",
+"publisher": "Stanford Law School, Law and Biosciences Blog",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://law.stanford.edu/2024/04/06/eu-and-us-regulatory-challenges-facing-ai-health-care-innovator-firms/",
+"archivedUrl": "",
+"industry": [
+"Artificial intelligence",
+"Biotechnology & health"
+],
+"event": "Regulation & law",
+"country": "",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Suzan Slijpen, Mauritz Kop and I. Glenn Cohen",
+"topics": [
+"AI law"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2024-04-01-safeguarding-brain-data-consumer-neurotechnology-report",
 "file": "IS_NEWS_2024-04-01-safeguarding-brain-data-consumer-neurotechnology-report.md",
 "title": "Safeguarding brain data: consumer neurotechnology report",
@@ -27394,6 +28125,33 @@
 "addedOn": "2026-11-24"
 },
 {
+"slug": "2023-07-27-analysis-whether-lab-grown-human-brain-organoids-could-be-conscious-and-why-law-and-ethics-answer-differently",
+"file": "IS_NEWS_2023-07-27-analysis-whether-lab-grown-human-brain-organoids-could-be-conscious-and-why-law-and-ethics-answer-differently.md",
+"title": "Whether lab-grown human brain organoids could be conscious, and why law and ethics answer differently",
+"date": "2023-07-27",
+"precision": "day",
+"publisher": "Stanford Law School, Law and Biosciences Blog",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://law.stanford.edu/2023/07/27/a-legal-and-ethical-perspective-on-human-consciousness-and-human-brain-organoids/",
+"archivedUrl": "",
+"industry": [
+"Neurotechnology",
+"Biotechnology & health"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Christine Strauss",
+"topics": [
+"Neuroethics"
+],
+"addedOn": "2026-11-30"
+},
+{
 "slug": "2023-07-27-analysis-us-biometric-privacy-laws-may-reach-headset-eye-tracking-face-analysis-and-voice-data-even-when-no-one-is-iden",
 "file": "IS_NEWS_2023-07-27-analysis-us-biometric-privacy-laws-may-reach-headset-eye-tracking-face-analysis-and-voice-data-even-when-no-one-is-iden.md",
 "title": "US biometric privacy laws may reach headset eye tracking, face analysis and voice data even when no one is identified",
@@ -27418,6 +28176,30 @@
 "AI law"
 ],
 "addedOn": "2026-11-24"
+},
+{
+"slug": "2023-07-27-analysis-how-a-video-game-came-to-be-cleared-as-a-prescription-treatment-for-adhd-and-the-line-between-therapy-games-an",
+"file": "IS_NEWS_2023-07-27-analysis-how-a-video-game-came-to-be-cleared-as-a-prescription-treatment-for-adhd-and-the-line-between-therapy-games-an.md",
+"title": "How a video game came to be cleared as a prescription treatment for ADHD, and the line between therapy games and wellness games",
+"date": "2023-07-27",
+"precision": "day",
+"publisher": "Stanford Law School, Law and Biosciences Blog",
+"sourceType": "Analysis",
+"office": "",
+"url": "https://law.stanford.edu/2023/07/27/the-new-kid-on-the-block-prescription-video-games-part-ii/",
+"archivedUrl": "",
+"industry": [
+"Biotechnology & health"
+],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "analysis",
+"commentator": "Christine Strauss",
+"topics": [],
+"addedOn": "2026-11-30"
 },
 {
 "slug": "2023-06-23-analysis-china-s-draft-generative-ai-rules-put-heavy-duties-on-providers-and-leave-key-terms-and-open-source-models-unc",
