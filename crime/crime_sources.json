@@ -2014,5 +2014,14 @@
     "url": "https://bjs.ojp.gov/drugs-and-crime-facts/enforcement/arrtot-table",
     "accessed": "2026-10-01",
     "archived_url": null
+  },
+  {
+    "source_id": "bg_fbi_cde25",
+    "publisher": "FBI Crime Data Explorer",
+    "title": "UCR Summary of Reported Crimes in the Nation, 2025 (NIBRS-based national estimates; Figure 2 gives the revised 2006-2025 rates)",
+    "url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+    "evidence_tier": "A",
+    "accessed": "2026-12-01",
+    "archived_url": null
   }
 ]

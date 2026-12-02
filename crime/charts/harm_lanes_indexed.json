@@ -23,7 +23,7 @@
       "tier": "A"
     },
     {
-      "statement": "Break-ins have fallen further than any other lane \u2014 53% from 2000 to 2019, and 26% more from 2020 to 2024 on the basis that replaced it.",
+      "statement": "Break-ins have fallen further than any other lane \u2014 53% from 2000 to 2019, and 37% more from 2020 to 2025 on the basis that replaced it.",
       "tier": "A"
     },
     {
@@ -640,7 +640,7 @@
     },
     {
       "break_after": 2019,
-      "summary": "2000\u20132019: \u221253% (SRS) \u00b7 2020\u20132024: \u221226% (NIBRS estimates)",
+      "summary": "2000\u20132019: \u221253% (SRS) \u00b7 2020\u20132025: \u221237% (NIBRS estimates)",
       "name": "Burglary (break-ins)",
       "counts": "burglary rate per 100,000 people known to police",
       "publisher": "FBI",
@@ -773,32 +773,38 @@
         },
         {
           "year": 2020,
-          "value": 42.4,
-          "raw": 309.2,
+          "value": 42.0,
+          "raw": 306.0,
           "tier": "A"
         },
         {
           "year": 2021,
-          "value": 36.3,
-          "raw": 264.2,
+          "value": 36.1,
+          "raw": 263.4,
           "tier": "A"
         },
         {
           "year": 2022,
-          "value": 37.5,
-          "raw": 273.1,
+          "value": 37.4,
+          "raw": 272.6,
           "tier": "A"
         },
         {
           "year": 2023,
-          "value": 34.8,
-          "raw": 253.3,
+          "value": 34.7,
+          "raw": 253.2,
           "tier": "A"
         },
         {
           "year": 2024,
-          "value": 31.4,
-          "raw": 229.2,
+          "value": 31.7,
+          "raw": 231.0,
+          "tier": "A"
+        },
+        {
+          "year": 2025,
+          "value": 26.6,
+          "raw": 193.6,
           "tier": "A"
         }
       ],
@@ -808,6 +814,85 @@
         "Households asked directly report the same DIRECTION: 34.1 burglaries per 1,000 households in 1999 against 12.0 in 2024. That survey category was itself redefined in 2017, so its two halves are not one series either.",
         "About one burglary in seven is cleared \u2014 15.2% in 2024.",
         "None of this counts home invasions. No US series does; see the register below."
+      ]
+    }
+  ],
+  "revisions": [
+    {
+      "date": "2026-12-01",
+      "changes": [
+        {
+          "series": "Burglary (break-ins)",
+          "year": 2020,
+          "old": 309.2,
+          "new": 306.0,
+          "old_index": 42.4,
+          "new_index": 42.0,
+          "basis": "burglary rate per 100,000 people known to police; indexed to 2000 = 100",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release"
+        },
+        {
+          "series": "Burglary (break-ins)",
+          "year": 2021,
+          "old": 264.2,
+          "new": 263.4,
+          "old_index": 36.3,
+          "new_index": 36.1,
+          "basis": "burglary rate per 100,000 people known to police; indexed to 2000 = 100",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release"
+        },
+        {
+          "series": "Burglary (break-ins)",
+          "year": 2022,
+          "old": 273.1,
+          "new": 272.6,
+          "old_index": 37.5,
+          "new_index": 37.4,
+          "basis": "burglary rate per 100,000 people known to police; indexed to 2000 = 100",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release"
+        },
+        {
+          "series": "Burglary (break-ins)",
+          "year": 2023,
+          "old": 253.3,
+          "new": 253.2,
+          "old_index": 34.8,
+          "new_index": 34.7,
+          "basis": "burglary rate per 100,000 people known to police; indexed to 2000 = 100",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release"
+        },
+        {
+          "series": "Burglary (break-ins)",
+          "year": 2024,
+          "old": 229.2,
+          "new": 231.0,
+          "old_index": 31.4,
+          "new_index": 31.7,
+          "basis": "burglary rate per 100,000 people known to police; indexed to 2000 = 100",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release"
+        },
+        {
+          "series": "Burglary (break-ins)",
+          "year": 2025,
+          "old": null,
+          "new": 193.6,
+          "old_index": null,
+          "new_index": 26.6,
+          "basis": "burglary rate per 100,000 people known to police; indexed to 2000 = 100",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "added"
+        }
       ]
     }
   ]

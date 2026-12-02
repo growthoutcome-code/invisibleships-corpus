@@ -140,36 +140,41 @@
       "tier": "A",
       "counts": "police-recorded burglaries of all premises per 100,000 people",
       "base_year": 2020,
-      "base_value": 309.2,
+      "base_value": 306.0,
       "unit_raw": "per 100,000 inhabitants",
       "last": {
-        "year": 2024,
-        "value": 229.2
+        "year": 2025,
+        "value": 193.6
       },
       "points": [
         {
           "year": 2020,
-          "value": 309.2,
+          "value": 306.0,
           "tier": "A"
         },
         {
           "year": 2021,
-          "value": 264.2,
+          "value": 263.4,
           "tier": "A"
         },
         {
           "year": 2022,
-          "value": 273.1,
+          "value": 272.6,
           "tier": "A"
         },
         {
           "year": 2023,
-          "value": 253.3,
+          "value": 253.2,
           "tier": "A"
         },
         {
           "year": 2024,
-          "value": 229.2,
+          "value": 231.0,
+          "tier": "A"
+        },
+        {
+          "year": 2025,
+          "value": 193.6,
           "tier": "A"
         }
       ],
@@ -723,7 +728,7 @@
   ],
   "themes": [
     {
-      "statement": "US police-recorded burglary fell 53% from 2000 to 2019 on the FBI's old count, then a further 26% from 2020 to 2024 on its new one.",
+      "statement": "US police-recorded burglary fell 53% from 2000 to 2019 on the FBI's old count, then a further 37% from 2020 to 2025 on its new one.",
       "tier": "A"
     },
     {
@@ -783,5 +788,72 @@
       "bg_csa_vic",
       "bg_ons_athome"
     ]
-  }
+  },
+  "revisions": [
+    {
+      "date": "2026-12-01",
+      "changes": [
+        {
+          "series": "US \u2014 FBI, from 2020",
+          "year": 2020,
+          "old": 309.2,
+          "new": 306.0,
+          "basis": "police-recorded burglary of all premises per 100,000 inhabitants, NIBRS-based national estimate",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release (Figure 2)"
+        },
+        {
+          "series": "US \u2014 FBI, from 2020",
+          "year": 2021,
+          "old": 264.2,
+          "new": 263.4,
+          "basis": "police-recorded burglary of all premises per 100,000 inhabitants, NIBRS-based national estimate",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release (Figure 2)"
+        },
+        {
+          "series": "US \u2014 FBI, from 2020",
+          "year": 2022,
+          "old": 273.1,
+          "new": 272.6,
+          "basis": "police-recorded burglary of all premises per 100,000 inhabitants, NIBRS-based national estimate",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release (Figure 2)"
+        },
+        {
+          "series": "US \u2014 FBI, from 2020",
+          "year": 2023,
+          "old": 253.3,
+          "new": 253.2,
+          "basis": "police-recorded burglary of all premises per 100,000 inhabitants, NIBRS-based national estimate",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release (Figure 2)"
+        },
+        {
+          "series": "US \u2014 FBI, from 2020",
+          "year": 2024,
+          "old": 229.2,
+          "new": 231.0,
+          "basis": "police-recorded burglary of all premises per 100,000 inhabitants, NIBRS-based national estimate",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "revised by the FBI in the 2025 release (Figure 2)"
+        },
+        {
+          "series": "US \u2014 FBI, from 2020",
+          "year": 2025,
+          "old": null,
+          "new": 193.6,
+          "basis": "police-recorded burglary of all premises per 100,000 inhabitants, NIBRS-based national estimate",
+          "source_url": "https://cde.ucr.cjis.gov/LATEST/resources/reports/UCR_Summary_of_Reported_Crimes_in_the_Nation_2025.pdf",
+          "released": "2026-08",
+          "note": "added"
+        }
+      ]
+    }
+  ]
 }

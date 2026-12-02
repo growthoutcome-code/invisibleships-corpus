@@ -40,7 +40,7 @@ You have been given files from the Invisible Ships archive (invisibleships.com),
 | Documents |  | 242 | `bundles/IS_BUNDLE_06_*.md` |
 | Concepts, glossary, terms |  | 61 | `bundles/IS_BUNDLE_07_*.md` |
 | Research |  | 55 | `bundles/IS_BUNDLE_08_*.md` |
-| News |  | 1203 | `bundles/IS_BUNDLE_09_*.md` |
+| News |  | 1223 | `bundles/IS_BUNDLE_09_*.md` |
 
 ## Recaps of each Part and section
 
@@ -1929,11 +1929,11 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 
 ## News catalogue
 
-1201 items: official releases and outside reporting. Each links to the original, which belongs to its publisher. Summaries are in `bundles/IS_BUNDLE_09_news.md`.
+1221 items: official releases and outside reporting. Each links to the original, which belongs to its publisher. Summaries are in `bundles/IS_BUNDLE_09_news.md`.
 
-**By event type:** Regulation & law 363 · Contracts & deployments 143 · Other 139 · Courts & litigation 130 · Espionage & foreign agents 102 · Research & breakthroughs 87 · Technology theft & export control 61 · Transnational repression 43 · Reports & statistics 42 · Public health 23 · Murder for hire & violent plots 23 · Outages & disruptions 18 · Protests 14 · Global conflict 13
+**By event type:** Regulation & law 368 · Other 145 · Contracts & deployments 143 · Courts & litigation 131 · Espionage & foreign agents 103 · Research & breakthroughs 89 · Technology theft & export control 61 · Reports & statistics 44 · Transnational repression 43 · Murder for hire & violent plots 24 · Public health 23 · Outages & disruptions 20 · Protests 14 · Global conflict 13
 
-**By year:** 2011 1 · 2013 1 · 2014 1 · 2016 2 · 2017 2 · 2018 5 · 2019 19 · 2020 46 · 2021 26 · 2022 37 · 2023 47 · 2024 92 · 2025 151 · 2026 769 · ???? 2
+**By year:** 2011 1 · 2013 1 · 2014 1 · 2016 2 · 2017 2 · 2018 5 · 2019 19 · 2020 46 · 2021 26 · 2022 37 · 2023 47 · 2024 92 · 2025 151 · 2026 789 · ???? 2
 
 - Anomalous health incidents · Official · Neurotechnology · Biotechnology & health · Public health · https://www.health.mil/Military-Health-Topics/Warfighter-Brain-Health/Brain-Health-Topics/Anomalous-Health-Incidents
 - Critical Information Infrastructure of Russia (FSTEC/FSB) · Trade press · Government cloud & surveillance technology · Contracts & deployments · https://tadviser.com/index.php/Article:Critical_Information_Infrastructure_of_Russia
@@ -3134,8 +3134,28 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 - 2026-11-29 · Austria will ban camera smart glasses and similar body-worn recorders in schools from the summer semester, with exemptions for disability aids · Trade press · Government cloud & surveillance technology · Regulation & law · https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html
 - 2026-11-29 · Bosnia and Herzegovina expels four Iranians, three of them diplomats, on suspected intelligence activity, Persian-language outlet reports · News · Espionage & foreign agents · https://www.iranintl.com/202611299092
 - 2026-11-29 · Brain-computer interface headsets become part of the curriculum at an international school in Guangzhou, a Chinese business paper reports · News · Neurotechnology · Contracts & deployments · https://21jingji.com/article/20261129/herald/799479af29cde9d4b4271d53d42a2bb1.html
+- 2026-11-29 · Chinese state science daily reports a university team's implanted closed-loop brain-computer interface for treatment-resistant depression, with results from six patients · News · Neurotechnology · Research & breakthroughs · https://www.stdaily.com/web/gdxw/2026-11/29/content_621296.html
 - 2026-11-29 · DHS release: Mexican Alien Granted Green Card by [name] Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day · Official · https://www.dhs.gov/news/2026/11/29/mexican-alien-granted-green-card-obama-administration-kills-palm-beach-county
+- 2026-11-29 · Japan's government moves to extend its active cyber-defence monitoring to communications that start and end inside the country, and plans an expert panel this year · News · Government cloud & surveillance technology · Regulation & law · https://www.tokyo-np.co.jp/article/531546
 - 2026-11-29 · Serbian prosecutor alleges the security agency summoned prosecutors to steer prosecutorial council elections; a judges' and prosecutors' association calls the claim untrue · News · Courts & litigation · https://n1info.rs/vesti/surla-o-pozivanju-tuzilaca-u-bia-tokom-izbora-za-vst-plan-bio-da-stefanovicev-ust-dobije-vecinu-i-razresi-dolovac-nije-im-uspelo/
+- 2026-11-29 · US and UK court papers describe a failed plot, allegedly directed from Iran, against a British air base used by US bombers, a Persian-language outlet reports, citing The Washington Post · News · Murder for hire & violent plots · https://www.iranintl.com/202611290217
+- 2026-11-30 · Air-traffic telecom contractor says incompatible network routers caused the November nationwide US flight halt, Reuters reports · News · Outages & disruptions · https://finance.yahoo.com/news/l3harris-blames-router-incompatibility-us-014557788.html
+- 2026-11-30 · How many EU laws reach one AI company, and what the push to simplify the AI Act changed: a class on the EU approach · Analysis · Artificial intelligence · Regulation & law · https://nitafarahany.substack.com/p/the-eu-approach-to-ai-governance
+- 2026-11-30 · Brazil's Federal Police formally name 14 people, including five federal police officers, as suspects over an alleged private group that spied on and intimidated people for a failed bank's former owner · News · Government cloud & surveillance technology · Courts & litigation · https://www.tribunadosertao.com.br/poder-e-governo/2026/11/30/1033605-caso-master-pf-indicia-vorcaro-pai-do-banqueiro-e-cinco-policiais-federais-em-investigacao-sobre-milicia-privada-a-turma
+- 2026-11-30 · DHS release: DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE · Official · Regulation & law · https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g
+- 2026-11-30 · DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers · Official · https://www.dhs.gov/news/2026/11/30/worst-worst-ice-arrests-murderers-pedophiles-and-robbers
+- 2026-11-30 · More than 30 Ukrainian media and rights groups ask the President, the security service and prosecutors to investigate alleged surveillance of and pressure on an independent news outlet · News · Government cloud & surveillance technology · Reports & statistics · https://imi.org.ua/news/gromadski-organizatsiyi-vymagayut-rozsliduvaty-tysk-na-up-ta-inshi-media
+- 2026-11-30 · One in four US young adults used an AI chatbot for mental-health support in the past month, and use is associated with higher depression and anxiety symptoms, a national survey finds · Research · Biotechnology & health · Research & breakthroughs · https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148
+- 2026-11-30 · Spain's data-protection authority tells schools that AI emotion recognition of pupils is prohibited, in a guide covering biometrics, cameras and AI tools · Official · Artificial intelligence · Regulation & law · https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa
+- 2026-11-30 · Two investigative television producers call on the US government to disclose what it knows about anomalous health incidents, Al Jazeera reports · News · Espionage & foreign agents · https://www.ajnet.me/politics/2026/11/30/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86
+- 2026-11-30 · White House release: First Lady [name] Unveils "America in Bloom," a White House Christmas of American Independence · Official · https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/
+- 2026-11-30 · White House release: First Lady [name] Welcomes Children Adopted from Foster Care and Military Children to the White House · Official · https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/
+- 2026-11-30 · White House release: Nominations Sent to the Senate · Official · https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/
+- 2026-11-30 · White House release: Nominations Sent to the Senate · Official · Government cloud & surveillance technology · https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/
+- 2026-11-30 · White House release: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data · Official · https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
+- 2026-12-01 · Canada's federal IT office reports weeks of suspected AI-enabled intrusions into government networks and says some public websites may go offline · News · Artificial intelligence · Outages & disruptions · https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks
+- 2026-12-01 · Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation · News · Government cloud & surveillance technology · Reports & statistics · https://www.rmf24.pl/fakty/polityka/news-dzis-tajne-obrady-sejmu-poslowie-bez-smartfonow-ograniczony-,nIdn,1028384
+- 2026-12-01 · South Korea plans to treat tracking a partner's location as stalking and to extend pre-trial electronic location monitoring to domestic-violence and child-abuse cases · News · Government cloud & surveillance technology · Regulation & law · https://www.edaily.co.kr/News/Read?newsId=03516166645674256&mediaCodeNo=257
 
 ## Headline findings, and what the archive does not establish
 

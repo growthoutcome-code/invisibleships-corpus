@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1202
-approx_tokens: 692,997
+files: 1222
+approx_tokens: 705,353
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1202 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1222 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1219,8 +1219,28 @@ This file joins 1202 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-29-austria-will-ban-camera-smart-glasses-and-similar-body-worn-recorders-in-schools-from-the-summer-semester-with.md` — Austria will ban camera smart glasses and similar body-worn recorders in schools from the summer semester, with exemptions for disability aids
 - `news/IS_NEWS_2026-11-29-bosnia-and-herzegovina-expels-four-iranians-three-of-them-diplomats-on-suspected-intelligence-activity-persian.md` — Bosnia and Herzegovina expels four Iranians, three of them diplomats, on suspected intelligence activity, Persian-language outlet reports
 - `news/IS_NEWS_2026-11-29-brain-computer-interface-headsets-become-part-of-the-curriculum-at-an-international-school-in-guangzhou-a-c.md` — Brain-computer interface headsets become part of the curriculum at an international school in Guangzhou, a Chinese business paper reports
+- `news/IS_NEWS_2026-11-29-chinese-state-science-daily-reports-a-university-teams-implanted-closed-loop-brain-computer-interface-for-treatment-res.md` — Chinese state science daily reports a university team's implanted closed-loop brain-computer interface for treatment-resistant depression, with results from six patients
 - `news/IS_NEWS_2026-11-29-dhs-release-alien-granted-green-card-kills-palm-beach-county-sheriffs-detective-in-drunk-driving-crash-on-thanksgiving.md` — DHS release: Mexican Alien Granted Green Card by [name] Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day
+- `news/IS_NEWS_2026-11-29-japans-government-moves-to-extend-its-active-cyber-defence-monitoring-to-communications-that-start-and-end-inside-the-c.md` — Japan's government moves to extend its active cyber-defence monitoring to communications that start and end inside the country, and plans an expert panel this year
 - `news/IS_NEWS_2026-11-29-serbian-prosecutor-alleges-the-security-agency-summoned-prosecutors-to-steer-prosecutorial-council-elections-a.md` — Serbian prosecutor alleges the security agency summoned prosecutors to steer prosecutorial council elections; a judges' and prosecutors' association calls the claim untrue
+- `news/IS_NEWS_2026-11-29-us-and-uk-court-papers-describe-a-failed-plot-allegedly-directed-from-iran-against-a-british-air-base-used-by-us-bomber.md` — US and UK court papers describe a failed plot, allegedly directed from Iran, against a British air base used by US bombers, a Persian-language outlet reports, citing The Washington Post
+- `news/IS_NEWS_2026-11-30-air-traffic-telecom-contractor-says-incompatible-network-routers-caused-the-november-nationwide-us-flight-halt-reuters.md` — Air-traffic telecom contractor says incompatible network routers caused the November nationwide US flight halt, Reuters reports
+- `news/IS_NEWS_2026-11-30-analysis-how-many-eu-laws-reach-one-ai-company-and-what-the-push-to-simplify-the-ai-act-changed-a-class-on-the-eu-appro.md` — How many EU laws reach one AI company, and what the push to simplify the AI Act changed: a class on the EU approach
+- `news/IS_NEWS_2026-11-30-brazils-federal-police-formally-name-14-people-including-five-federal-police-officers-as-suspects-over-an-alleged-priva.md` — Brazil's Federal Police formally name 14 people, including five federal police officers, as suspects over an alleged private group that spied on and intimidated people for a failed bank's former owner
+- `news/IS_NEWS_2026-11-30-dhs-release-dhs-condemns-sanctuary-politicians-in-virginia-for-forcing-local-authorities-to-end-287-g-cooperation-with.md` — DHS release: DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE
+- `news/IS_NEWS_2026-11-30-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-robbers.md` — DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers
+- `news/IS_NEWS_2026-11-30-more-than-30-ukrainian-media-and-rights-groups-ask-the-president-the-security-service-and-prosecutors-to-investigate-al.md` — More than 30 Ukrainian media and rights groups ask the President, the security service and prosecutors to investigate alleged surveillance of and pressure on an independent news outlet
+- `news/IS_NEWS_2026-11-30-one-in-four-us-young-adults-used-an-ai-chatbot-for-mental-health-support-in-the-past-month-and-use-is-associated-with-h.md` — One in four US young adults used an AI chatbot for mental-health support in the past month, and use is associated with higher depression and anxiety symptoms, a national survey finds
+- `news/IS_NEWS_2026-11-30-spains-data-protection-authority-tells-schools-that-ai-emotion-recognition-of-pupils-is-prohibited-in-a-guide-covering.md` — Spain's data-protection authority tells schools that AI emotion recognition of pupils is prohibited, in a guide covering biometrics, cameras and AI tools
+- `news/IS_NEWS_2026-11-30-two-investigative-television-producers-call-on-the-us-government-to-disclose-what-it-knows-about-anomalous-health-incid.md` — Two investigative television producers call on the US government to disclose what it knows about anomalous health incidents, Al Jazeera reports
+- `news/IS_NEWS_2026-11-30-white-house-release-first-lady-name-unveils-america-in-bloom-a-white-house-christmas-of-american-independence.md` — White House release: First Lady [name] Unveils "America in Bloom," a White House Christmas of American Independence
+- `news/IS_NEWS_2026-11-30-white-house-release-first-lady-name-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house.md` — White House release: First Lady [name] Welcomes Children Adopted from Foster Care and Military Children to the White House
+- `news/IS_NEWS_2026-11-30-white-house-release-nominations-sent-to-the-senate-federal-judges.md` — White House release: Nominations Sent to the Senate
+- `news/IS_NEWS_2026-11-30-white-house-release-nominations-sent-to-the-senate-marshals-national-cyber-director.md` — White House release: Nominations Sent to the Senate
+- `news/IS_NEWS_2026-11-30-white-house-release-packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data.md` — White House release: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
+- `news/IS_NEWS_2026-12-01-canadas-federal-it-office-reports-weeks-of-suspected-ai-enabled-intrusions-into-government-networks-and-says-some-publi.md` — Canada's federal IT office reports weeks of suspected AI-enabled intrusions into government networks and says some public websites may go offline
+- `news/IS_NEWS_2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used.md` — Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation
+- `news/IS_NEWS_2026-12-01-south-korea-plans-to-treat-tracking-a-partners-location-as-stalking-and-to-extend-pre-trial-electronic-location-monitor.md` — South Korea plans to treat tracking a partner's location as stalking and to extend pre-trial electronic location monitoring to domestic-violence and child-abuse cases
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1239,26 +1259,26 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1201 items, 2011-09-28 to 2026-11-29: 416 official, 339 analysis, 240 news, 181 trade press, 25 research.
-- 1201 of 1201 carry a summary so far; the rest say so.
+- 1221 items, 2011-09-28 to 2026-12-01: 424 official, 340 analysis, 250 news, 181 trade press, 26 research.
+- 1221 of 1221 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 363 |
+| Regulation & law | 368 |
+|  | 145 |
 | Contracts & deployments | 143 |
-|  | 139 |
-| Courts & litigation | 130 |
-| Espionage & foreign agents | 102 |
-| Research & breakthroughs | 87 |
+| Courts & litigation | 131 |
+| Espionage & foreign agents | 103 |
+| Research & breakthroughs | 89 |
 | Technology theft & export control | 61 |
+| Reports & statistics | 44 |
 | Transnational repression | 43 |
-| Reports & statistics | 42 |
+| Murder for hire & violent plots | 24 |
 | Public health | 23 |
-| Murder for hire & violent plots | 23 |
-| Outages & disruptions | 18 |
+| Outages & disruptions | 20 |
 | Protests | 14 |
 | Global conflict | 13 |
 
@@ -44448,6 +44468,43 @@ The 21st Century Business Herald reports that an international school in Guangzh
 The article presents the programme as a compulsory part of the curriculum rather than an optional activity. It does not say what brain data is collected, how it is stored or shared, or whether pupils or parents consent. (Summary translated from the Chinese.)
 
 
+===== FILE: news/IS_NEWS_2026-11-29-chinese-state-science-daily-reports-a-university-teams-implanted-closed-loop-brain-computer-interface-for-treatment-res.md · ID: IS-NEWS-2026-11-29-CHINESE-STATE-SCIENCE-DAILY-REPORTS-A-UNIVERSITY-TEAMS-IMPLANTED-CLOSED-LOOP-BRAIN-COMPUTER-INTERFACE-FOR-TREATMENT-RES =====
+
+```yaml
+id: IS-NEWS-2026-11-29-CHINESE-STATE-SCIENCE-DAILY-REPORTS-A-UNIVERSITY-TEAMS-IMPLANTED-CLOSED-LOOP-BRAIN-COMPUTER-INTERFACE-FOR-TREATMENT-RES
+slug: 2026-11-29-chinese-state-science-daily-reports-a-university-teams-implanted-closed-loop-brain-computer-interface-for-treatment-res
+title: Chinese state science daily reports a university team's implanted closed-loop brain-computer interface for treatment-resistant depression, with results from six patients
+title_original: 我科研团队利用脑机接口精准治疗难治性抑郁症
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-11-29
+date_precision: day
+publisher: Science and Technology Daily (state media)
+source_type: News
+issuing_office: 
+url: https://www.stdaily.com/web/gdxw/2026-11/29/content_621296.html
+archived_url: 
+industry: Neurotechnology
+event: Research & breakthroughs
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language search, 1 Dec 2026; the paper is run under China's science ministry; the system was first announced by Hangzhou outlets on 24-26 Nov; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Chinese state science daily reports a university team's implanted closed-loop brain-computer interface for treatment-resistant depression, with results from six patients
+
+*Science and Technology Daily (state media), 2026-11-29. Original, in Chinese: <https://www.stdaily.com/web/gdxw/2026-11/29/content_621296.html>. Title translated from the Chinese.*
+
+Science and Technology Daily, a Chinese state newspaper, reports that a Zhejiang University brain-computer interface team, with hospital, research and industry partners, has developed an implanted system for treatment-resistant depression that chooses a stimulation site for each patient, turns depressive states into measurable brain signals and adjusts stimulation from the brain's feedback in a closed loop.
+
+According to the paper, the team reports that all six patients in a prospective trial met its response criterion and five went into remission within one to eight weeks. The figures are the team's own, from a very small trial, and the article does not say they have been peer reviewed; the system is not approved for clinical use, and the paper says two products have passed third-party testing ahead of future registration trials. (Summary translated from the Chinese.)
+
+
 ===== FILE: news/IS_NEWS_2026-11-29-dhs-release-alien-granted-green-card-kills-palm-beach-county-sheriffs-detective-in-drunk-driving-crash-on-thanksgiving.md · ID: IS-NEWS-2026-11-29-DHS-RELEASE-ALIEN-GRANTED-GREEN-CARD-KILLS-PALM-BEACH-COUNTY-SHERIFFS-DETECTIVE-IN-DRUNK-DRIVING-CRASH-ON-THANKSGIVING =====
 
 ```yaml
@@ -44482,6 +44539,43 @@ disclaimer: meta/IS_META_terms.md
 DHS said a Palm Beach County Sheriff's Office detective was killed early on Thanksgiving Day, 26 November 2026, when a wrong-way driver struck him on Interstate 95 in Florida. DHS said the driver, a Mexican national who received lawful permanent residence in 2009, has been arrested and charged with offences including negligent manslaughter with a vehicle while driving under the influence and aggravated battery, and that ICE lodged an immigration detainer on 26 November; DHS also cited his prior driving-under-the-influence record.
 
 The charges are allegations; the driver is presumed innocent unless proven guilty in court. The descriptions in the headline are DHS's own.
+
+
+===== FILE: news/IS_NEWS_2026-11-29-japans-government-moves-to-extend-its-active-cyber-defence-monitoring-to-communications-that-start-and-end-inside-the-c.md · ID: IS-NEWS-2026-11-29-JAPANS-GOVERNMENT-MOVES-TO-EXTEND-ITS-ACTIVE-CYBER-DEFENCE-MONITORING-TO-COMMUNICATIONS-THAT-START-AND-END-INSIDE-THE-C =====
+
+```yaml
+id: IS-NEWS-2026-11-29-JAPANS-GOVERNMENT-MOVES-TO-EXTEND-ITS-ACTIVE-CYBER-DEFENCE-MONITORING-TO-COMMUNICATIONS-THAT-START-AND-END-INSIDE-THE-C
+slug: 2026-11-29-japans-government-moves-to-extend-its-active-cyber-defence-monitoring-to-communications-that-start-and-end-inside-the-c
+title: Japan's government moves to extend its active cyber-defence monitoring to communications that start and end inside the country, and plans an expert panel this year
+title_original: 政府、国内通信監視へ検討本格化　有識者会議を年内開催で調整
+title_language: Japanese
+collection: news
+doc_type: news-item
+date: 2026-11-29
+date_precision: day
+publisher: Tokyo Shimbun (Kyodo News)
+source_type: News
+issuing_office: 
+url: https://www.tokyo-np.co.jp/article/531546
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Japan
+stage: 
+related: 
+summary_status: draft
+found_via: Japanese-language search, 1 Dec 2026; Kyodo wire story, also carried by several regional papers; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Japan's government moves to extend its active cyber-defence monitoring to communications that start and end inside the country, and plans an expert panel this year
+
+*Tokyo Shimbun (Kyodo News), 2026-11-29. Original, in Japanese: <https://www.tokyo-np.co.jp/article/531546>. Title translated from the Japanese.*
+
+Kyodo News, citing several government sources, reports that Japan's government is preparing to revise the laws behind its active cyber-defence policy, which aims to neutralise attackers' servers before harm is done, and is considering adding communications between parties inside Japan to what it monitors. Until now the government limited the plan to traffic involving other countries, saying more than 99% of attack-related communications come from abroad.
+
+According to Kyodo, officials now point to attacks from overseas that use machines in Japan as relays, and the government is arranging an expert panel as early as this year. Kyodo notes that domestic monitoring was left out when the laws were passed because of concern that it would infringe the constitutional secrecy of communications. (Summary translated from the Japanese.)
 
 
 ===== FILE: news/IS_NEWS_2026-11-29-serbian-prosecutor-alleges-the-security-agency-summoned-prosecutors-to-steer-prosecutorial-council-elections-a.md · ID: IS-NEWS-2026-11-29-SERBIAN-PROSECUTOR-ALLEGES-THE-SECURITY-AGENCY-SUMMONED-PROSECUTORS-TO-STEER-PROSECUTORIAL-COUNCIL-ELECTIONS-A =====
@@ -44519,6 +44613,651 @@ disclaimer: meta/IS_META_terms.md
 On N1's programme Utisak nedelje, a higher public prosecutor said some prosecutors were called to a meeting at the Security Information Agency during elections to Serbia's High Prosecutorial Council and told that a state interest required voting for particular candidates. According to N1, he alleges the aim was to give one professional association a council majority able to start removing the Supreme Public Prosecutor, and the organised-crime prosecutor's office says it has questioned several prosecutors but not the agency's director, because the agency has not supplied the data it requested.
 
 The Association of Judges and Prosecutors told Danas the claims are untrue. No response from the agency or the justice minister is reported, and no one has been charged. The report does not concern the sound-cannon inquiry. (Summary translated from the Serbian.)
+
+
+===== FILE: news/IS_NEWS_2026-11-29-us-and-uk-court-papers-describe-a-failed-plot-allegedly-directed-from-iran-against-a-british-air-base-used-by-us-bomber.md · ID: IS-NEWS-2026-11-29-US-AND-UK-COURT-PAPERS-DESCRIBE-A-FAILED-PLOT-ALLEGEDLY-DIRECTED-FROM-IRAN-AGAINST-A-BRITISH-AIR-BASE-USED-BY-US-BOMBER =====
+
+```yaml
+id: IS-NEWS-2026-11-29-US-AND-UK-COURT-PAPERS-DESCRIBE-A-FAILED-PLOT-ALLEGEDLY-DIRECTED-FROM-IRAN-AGAINST-A-BRITISH-AIR-BASE-USED-BY-US-BOMBER
+slug: 2026-11-29-us-and-uk-court-papers-describe-a-failed-plot-allegedly-directed-from-iran-against-a-british-air-base-used-by-us-bomber
+title: US and UK court papers describe a failed plot, allegedly directed from Iran, against a British air base used by US bombers, a Persian-language outlet reports, citing The Washington Post
+title_original: واشینگتن‌پست: طرح ناکام حمله به پایگاه فرفورد از گسترش دامنه عملیات سپاه حکایت دارد
+title_language: Persian
+collection: news
+doc_type: news-item
+date: 2026-11-29
+date_precision: day
+publisher: Iran International
+source_type: News
+issuing_office: 
+url: https://www.iranintl.com/202611290217
+archived_url: 
+industry: 
+event: Murder for hire & violent plots
+country: United Kingdom
+stage: 
+related: 
+summary_status: draft
+found_via: Persian-language search, 1 Dec 2026; Iran International reporting The Washington Post, which could not be opened; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US and UK court papers describe a failed plot, allegedly directed from Iran, against a British air base used by US bombers, a Persian-language outlet reports, citing The Washington Post
+
+*Iran International, 2026-11-29. Original, in Persian: <https://www.iranintl.com/202611290217>. Title translated from the Persian.*
+
+Iran International, citing The Washington Post and US and UK court documents, reports that a man said to be living in Iran or Iraq allegedly directed five men in Britain to attack RAF Fairford, a base used by US bombers; the five were arrested on suspicion of planning a terrorist attack and released on bail. According to the report, a second man described as linked to Iran's Revolutionary Guards was extradited from Turkey and has pleaded not guilty in federal court in Manhattan, and a US indictment links the alleged organiser, who is at large, to about 20 plots in Europe this year.
+
+British officials are reported as saying no explosives were found and there is no evidence of a real threat to the base. The Pentagon moved the 12 bombers there to US bases, the outlet says. No one has been convicted, and everyone charged is presumed innocent. (Summary translated from the Persian.)
+
+
+===== FILE: news/IS_NEWS_2026-11-30-air-traffic-telecom-contractor-says-incompatible-network-routers-caused-the-november-nationwide-us-flight-halt-reuters.md · ID: IS-NEWS-2026-11-30-AIR-TRAFFIC-TELECOM-CONTRACTOR-SAYS-INCOMPATIBLE-NETWORK-ROUTERS-CAUSED-THE-NOVEMBER-NATIONWIDE-US-FLIGHT-HALT-REUTERS =====
+
+```yaml
+id: IS-NEWS-2026-11-30-AIR-TRAFFIC-TELECOM-CONTRACTOR-SAYS-INCOMPATIBLE-NETWORK-ROUTERS-CAUSED-THE-NOVEMBER-NATIONWIDE-US-FLIGHT-HALT-REUTERS
+slug: 2026-11-30-air-traffic-telecom-contractor-says-incompatible-network-routers-caused-the-november-nationwide-us-flight-halt-reuters
+title: Air-traffic telecom contractor says incompatible network routers caused the November nationwide US flight halt, Reuters reports
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: Yahoo Finance (Reuters)
+source_type: News
+issuing_office: 
+url: https://finance.yahoo.com/news/l3harris-blames-router-incompatibility-us-014557788.html
+archived_url: 
+industry: 
+event: Outages & disruptions
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English search, 1 Dec 2026; Reuters story syndicated by Yahoo Finance; the 13 Nov ground stop itself is already in the archive; company name left out of the title
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Air-traffic telecom contractor says incompatible network routers caused the November nationwide US flight halt, Reuters reports
+
+*Yahoo Finance (Reuters), 2026-11-30. Original: <https://finance.yahoo.com/news/l3harris-blames-router-incompatibility-us-014557788.html>*
+
+Reuters reports that the contractor that runs the FAA's telecommunications network said an incompatibility between two types of router, made worse by an upgrade from copper to fibre circuits, flooded the network and caused the five-hour nationwide ground stop on 13 November. According to the report, the company has asked the router maker for a software change.
+
+The FAA declined to comment, Reuters says, and the router maker has said its device worked as configured. The cause is the contractor's own account; no official finding has been published.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-analysis-how-many-eu-laws-reach-one-ai-company-and-what-the-push-to-simplify-the-ai-act-changed-a-class-on-the-eu-appro.md · ID: IS-NEWS-2026-11-30-ANALYSIS-HOW-MANY-EU-LAWS-REACH-ONE-AI-COMPANY-AND-WHAT-THE-PUSH-TO-SIMPLIFY-THE-AI-ACT-CHANGED-A-CLASS-ON-THE-EU-APPRO =====
+
+```yaml
+id: IS-NEWS-2026-11-30-ANALYSIS-HOW-MANY-EU-LAWS-REACH-ONE-AI-COMPANY-AND-WHAT-THE-PUSH-TO-SIMPLIFY-THE-AI-ACT-CHANGED-A-CLASS-ON-THE-EU-APPRO
+slug: 2026-11-30-analysis-how-many-eu-laws-reach-one-ai-company-and-what-the-push-to-simplify-the-ai-act-changed-a-class-on-the-eu-appro
+title: How many EU laws reach one AI company, and what the push to simplify the AI Act changed: a class on the EU approach
+collection: news
+doc_type: analysis-item
+date: 2026-11-30
+date_precision: day
+publisher: Thinking Freely (Substack)
+source_type: Analysis
+issuing_office: 
+url: https://nitafarahany.substack.com/p/the-eu-approach-to-ai-governance
+archived_url: 
+industry: Artificial intelligence
+event: Regulation & law
+country: European Union
+stage: 
+related: 
+kind: analysis
+commentator: Nita Farahany
+summary_status: draft
+found_via: thought-leader analysis (decision 0031), new post, 1 Dec 2026; read from the newsletter email (the full class is free); title in our own words; the hypothetical general counsel in the class is not a real person
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# How many EU laws reach one AI company, and what the push to simplify the AI Act changed: a class on the EU approach
+
+*Nita Farahany, Thinking Freely (Substack), 2026-11-30. Original: <https://nitafarahany.substack.com/p/the-eu-approach-to-ai-governance>*
+
+Nita Farahany, a Duke law professor, uses class 21 of her AI law course to argue that a company building AI for medical diagnosis in Europe answers to at least eight areas of EU law, not one. She walks through the AI Act's risk pyramid and the routes into its high-risk category, the self-assessment that lets providers conclude a system is not high-risk, the GDPR, the revised Product Liability Directive, which from 9 December applies uncapped strict liability to software, the Data Act, NIS2, the Digital Services Act and the Cyber Resilience Act, each with its own notification deadlines.
+
+She describes the 2026 Digital Omnibus as mostly delaying deadlines, with most high-risk duties now due from December 2027 and August 2028, while adding prohibited practices and widening the AI Office's powers, and notes that Italy now requires a human, not an algorithm, to make dismissal and other employment decisions. In her reading, the simplification moved requirements down the scale of values Europe professes, toward markets and innovation, while leaving GDPR changes, including whether models may be trained on personal data under legitimate interest, still to be negotiated.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-brazils-federal-police-formally-name-14-people-including-five-federal-police-officers-as-suspects-over-an-alleged-priva.md · ID: IS-NEWS-2026-11-30-BRAZILS-FEDERAL-POLICE-FORMALLY-NAME-14-PEOPLE-INCLUDING-FIVE-FEDERAL-POLICE-OFFICERS-AS-SUSPECTS-OVER-AN-ALLEGED-PRIVA =====
+
+```yaml
+id: IS-NEWS-2026-11-30-BRAZILS-FEDERAL-POLICE-FORMALLY-NAME-14-PEOPLE-INCLUDING-FIVE-FEDERAL-POLICE-OFFICERS-AS-SUSPECTS-OVER-AN-ALLEGED-PRIVA
+slug: 2026-11-30-brazils-federal-police-formally-name-14-people-including-five-federal-police-officers-as-suspects-over-an-alleged-priva
+title: Brazil's Federal Police formally name 14 people, including five federal police officers, as suspects over an alleged private group that spied on and intimidated people for a failed bank's former owner
+title_original: Caso Master: PF indicia [name], pai do banqueiro e cinco policiais federais em investigação sobre milícia privada 'A Turma'
+title_language: Portuguese
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: Tribuna do Sertão (republishing Agência O Globo)
+source_type: News
+issuing_office: 
+url: https://www.tribunadosertao.com.br/poder-e-governo/2026/11/30/1033605-caso-master-pf-indicia-vorcaro-pai-do-banqueiro-e-cinco-policiais-federais-em-investigacao-sobre-milicia-privada-a-turma
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Brazil
+stage: 
+related: 
+summary_status: draft
+found_via: Portuguese-language search, 1 Dec 2026; Agência O Globo story republished by a regional paper (the O Globo original was not found); title in our own words, the personal name in the original title replaced with [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Brazil's Federal Police formally name 14 people, including five federal police officers, as suspects over an alleged private group that spied on and intimidated people for a failed bank's former owner
+
+*Tribuna do Sertão (republishing Agência O Globo), 2026-11-30. Original, in Portuguese: <https://www.tribunadosertao.com.br/poder-e-governo/2026/11/30/1033605-caso-master-pf-indicia-vorcaro-pai-do-banqueiro-e-cinco-policiais-federais-em-investigacao-sobre-milicia-privada-a-turma>. Title translated from the Portuguese.*
+
+Agência O Globo, republished by Tribuna do Sertão, reports that Brazil's Federal Police delivered a final report to the Supreme Federal Court formally naming 14 people as suspects (indiciamento) in an inquiry into an alleged private group known as "A Turma". According to the report, they include the former owner of the failed Banco Master, his father, a relative said to have handled payments, and five federal police officers, two serving and three retired.
+
+Investigators describe a stable structure that allegedly obtained confidential information illegally, broke into electronic devices and carried out surveillance and intimidation; the offences listed include criminal organisation, active corruption, use of a false document and unauthorised intrusion into a computer device. Naming suspects is a police step, not a charge: prosecutors decide whether to charge, and everyone named is presumed innocent. (Summary translated from the Portuguese.)
+
+
+===== FILE: news/IS_NEWS_2026-11-30-dhs-release-dhs-condemns-sanctuary-politicians-in-virginia-for-forcing-local-authorities-to-end-287-g-cooperation-with.md · ID: IS-NEWS-2026-11-30-DHS-RELEASE-DHS-CONDEMNS-SANCTUARY-POLITICIANS-IN-VIRGINIA-FOR-FORCING-LOCAL-AUTHORITIES-TO-END-287-G-COOPERATION-WITH =====
+
+```yaml
+id: IS-NEWS-2026-11-30-DHS-RELEASE-DHS-CONDEMNS-SANCTUARY-POLITICIANS-IN-VIRGINIA-FOR-FORCING-LOCAL-AUTHORITIES-TO-END-287-G-COOPERATION-WITH
+slug: 2026-11-30-dhs-release-dhs-condemns-sanctuary-politicians-in-virginia-for-forcing-local-authorities-to-end-287-g-cooperation-with
+title: DHS release: DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 30 Nov 2026 (decision 0052); dhs.gov press-release listing gives the web version, whose headline differs from the email's ("DHS Condemns Sanctuary Politicians in Loudoun County, Virginia, for Allegedly Planning to End 287(g) Cooperation with ICE"); the web headline is used; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE
+
+*U.S. Department of Homeland Security, 2026-11-30. Original: <https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g>*
+
+DHS criticised officials in Loudoun County and Virginia's state government after reports that the county plans to end its 287(g) agreements, under which local officers work with ICE on immigration enforcement. DHS said Virginia's governor signed executive orders early in her term ending state cooperation with ICE and terminating 287(g) agreements, and called on state officials to reverse them.
+
+DHS listed recent arrests and charges in Loudoun County and elsewhere in Virginia to support its statement. The characterisations are DHS's own; anyone charged is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-robbers.md · ID: IS-NEWS-2026-11-30-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-MURDERERS-PEDOPHILES-AND-ROBBERS =====
+
+```yaml
+id: IS-NEWS-2026-11-30-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-MURDERERS-PEDOPHILES-AND-ROBBERS
+slug: 2026-11-30-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-robbers
+title: DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/11/30/worst-worst-ice-arrests-murderers-pedophiles-and-robbers
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 30 Nov 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers
+
+*U.S. Department of Homeland Security, 2026-11-30. Original: <https://www.dhs.gov/news/2026/11/30/worst-worst-ice-arrests-murderers-pedophiles-and-robbers>*
+
+DHS listed 15 people ICE arrested over the weekend after Thanksgiving, from Guinea, Cuba, Burma, Honduras, Mexico and the Dominican Republic. DHS said their prior convictions include manslaughter in New York, attempted murder and armed robbery in Nevada, sexual abuse of a child in Idaho, armed robbery in Texas, kidnapping and assault in California, and drug trafficking in several states.
+
+The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-more-than-30-ukrainian-media-and-rights-groups-ask-the-president-the-security-service-and-prosecutors-to-investigate-al.md · ID: IS-NEWS-2026-11-30-MORE-THAN-30-UKRAINIAN-MEDIA-AND-RIGHTS-GROUPS-ASK-THE-PRESIDENT-THE-SECURITY-SERVICE-AND-PROSECUTORS-TO-INVESTIGATE-AL =====
+
+```yaml
+id: IS-NEWS-2026-11-30-MORE-THAN-30-UKRAINIAN-MEDIA-AND-RIGHTS-GROUPS-ASK-THE-PRESIDENT-THE-SECURITY-SERVICE-AND-PROSECUTORS-TO-INVESTIGATE-AL
+slug: 2026-11-30-more-than-30-ukrainian-media-and-rights-groups-ask-the-president-the-security-service-and-prosecutors-to-investigate-al
+title: More than 30 Ukrainian media and rights groups ask the President, the security service and prosecutors to investigate alleged surveillance of and pressure on an independent news outlet
+title_original: Громадські організації вимагають розслідувати тиск на УП та інші медіа
+title_language: Ukrainian
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: Institute of Mass Information
+source_type: News
+issuing_office: 
+url: https://imi.org.ua/news/gromadski-organizatsiyi-vymagayut-rozsliduvaty-tysk-na-up-ta-inshi-media
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: Ukraine
+stage: 
+related: 
+summary_status: draft
+found_via: Ukrainian-language search, 1 Dec 2026; the joint statement as published by one of its signatories; also reported by Suspilne, Hromadske and Ukrainska Pravda; follows the archive item of 27 Nov on the same newsroom; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# More than 30 Ukrainian media and rights groups ask the President, the security service and prosecutors to investigate alleged surveillance of and pressure on an independent news outlet
+
+*Institute of Mass Information, 2026-11-30. Original, in Ukrainian: <https://imi.org.ua/news/gromadski-organizatsiyi-vymagayut-rozsliduvaty-tysk-na-up-ta-inshi-media>. Title translated from the Ukrainian.*
+
+The Institute of Mass Information published a joint statement by about 36 Ukrainian media, human-rights and anti-corruption organisations describing what they call systematic pressure on Ukrainska Pravda and other independent media: surveillance of journalists by cars the outlet links to the SBU security service, a discrediting campaign by a network of Telegram channels, public accusations by members of parliament, and possible misuse of mobilisation exemptions to pressure newsrooms.
+
+The signatories ask the SBU to say whether it watched the journalists, on what legal basis and on whose orders, and ask the Prosecutor General to investigate possible obstruction of journalists' work under Article 171 of the Criminal Code. These are the signatories' allegations; no official body has confirmed them. (Summary translated from the Ukrainian.)
+
+
+===== FILE: news/IS_NEWS_2026-11-30-one-in-four-us-young-adults-used-an-ai-chatbot-for-mental-health-support-in-the-past-month-and-use-is-associated-with-h.md · ID: IS-NEWS-2026-11-30-ONE-IN-FOUR-US-YOUNG-ADULTS-USED-AN-AI-CHATBOT-FOR-MENTAL-HEALTH-SUPPORT-IN-THE-PAST-MONTH-AND-USE-IS-ASSOCIATED-WITH-H =====
+
+```yaml
+id: IS-NEWS-2026-11-30-ONE-IN-FOUR-US-YOUNG-ADULTS-USED-AN-AI-CHATBOT-FOR-MENTAL-HEALTH-SUPPORT-IN-THE-PAST-MONTH-AND-USE-IS-ASSOCIATED-WITH-H
+slug: 2026-11-30-one-in-four-us-young-adults-used-an-ai-chatbot-for-mental-health-support-in-the-past-month-and-use-is-associated-with-h
+title: One in four US young adults used an AI chatbot for mental-health support in the past month, and use is associated with higher depression and anxiety symptoms, a national survey finds
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: JAMA Network Open
+source_type: Research
+issuing_office: 
+url: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148
+archived_url: 
+industry: Biotechnology & health
+event: Research & breakthroughs
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: health sources search (step 5c2), 1 Dec 2026; published online 30 Nov 2026
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# One in four US young adults used an AI chatbot for mental-health support in the past month, and use is associated with higher depression and anxiety symptoms, a national survey finds
+
+*JAMA Network Open, 2026-11-30. Original: <https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857148>*
+
+A study in JAMA Network Open reports a weighted national survey of 1,500 US adults aged 18 to 24, fielded in May and June 2026: 34.1% said they had ever used an AI chatbot for mental-health support, 27.0% in the past 30 days and 3.6% daily.
+
+The authors report that past-month use was associated with clinically significant depressive symptoms and anxiety symptoms, and with more help-seeking from friends and family but not from professionals. They note that the cross-sectional design cannot show whether chatbot use leads to symptoms or reflects them.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-spains-data-protection-authority-tells-schools-that-ai-emotion-recognition-of-pupils-is-prohibited-in-a-guide-covering.md · ID: IS-NEWS-2026-11-30-SPAINS-DATA-PROTECTION-AUTHORITY-TELLS-SCHOOLS-THAT-AI-EMOTION-RECOGNITION-OF-PUPILS-IS-PROHIBITED-IN-A-GUIDE-COVERING =====
+
+```yaml
+id: IS-NEWS-2026-11-30-SPAINS-DATA-PROTECTION-AUTHORITY-TELLS-SCHOOLS-THAT-AI-EMOTION-RECOGNITION-OF-PUPILS-IS-PROHIBITED-IN-A-GUIDE-COVERING
+slug: 2026-11-30-spains-data-protection-authority-tells-schools-that-ai-emotion-recognition-of-pupils-is-prohibited-in-a-guide-covering
+title: Spain's data-protection authority tells schools that AI emotion recognition of pupils is prohibited, in a guide covering biometrics, cameras and AI tools
+title_original: La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas
+title_language: Spanish
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: Spanish Data Protection Agency (AEPD)
+source_type: Official
+issuing_office: 
+url: https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa
+archived_url: 
+industry: Artificial intelligence
+event: Regulation & law
+country: Spain
+stage: 
+related: 
+summary_status: draft
+found_via: Spanish-language search, 1 Dec 2026; the authority's own press release; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Spain's data-protection authority tells schools that AI emotion recognition of pupils is prohibited, in a guide covering biometrics, cameras and AI tools
+
+*Spanish Data Protection Agency (AEPD), 2026-11-30. Original, in Spanish: <https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa>. Title translated from the Spanish.*
+
+Spain's Data Protection Agency (AEPD) published a guide for schools with more than 110 questions and answers. According to the release, it says AI systems that recognise pupils' emotions, and discriminatory profiling, are prohibited, that predictive analysis of academic performance needs added safeguards such as an impact assessment, and that teachers may not, on their own initiative and without a legal basis, enter pupils' data into public AI tools.
+
+The guide also covers biometric systems for attendance and canteen access, cameras in classrooms, playgrounds and canteens, and mobile phones. (Summary translated from the Spanish.)
+
+
+===== FILE: news/IS_NEWS_2026-11-30-two-investigative-television-producers-call-on-the-us-government-to-disclose-what-it-knows-about-anomalous-health-incid.md · ID: IS-NEWS-2026-11-30-TWO-INVESTIGATIVE-TELEVISION-PRODUCERS-CALL-ON-THE-US-GOVERNMENT-TO-DISCLOSE-WHAT-IT-KNOWS-ABOUT-ANOMALOUS-HEALTH-INCID =====
+
+```yaml
+id: IS-NEWS-2026-11-30-TWO-INVESTIGATIVE-TELEVISION-PRODUCERS-CALL-ON-THE-US-GOVERNMENT-TO-DISCLOSE-WHAT-IT-KNOWS-ABOUT-ANOMALOUS-HEALTH-INCID
+slug: 2026-11-30-two-investigative-television-producers-call-on-the-us-government-to-disclose-what-it-knows-about-anomalous-health-incid
+title: Two investigative television producers call on the US government to disclose what it knows about anomalous health incidents, Al Jazeera reports
+title_original: متلازمة هافانا.. ما الذي تعرفه واشنطن ولم تكشفه بعد؟
+title_language: Arabic
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: Al Jazeera Net
+source_type: News
+issuing_office: 
+url: https://www.ajnet.me/politics/2026/11/30/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86
+archived_url: 
+industry: 
+event: Espionage & foreign agents
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Arabic-language search, 1 Dec 2026; Al Jazeera's report on an opinion piece in The Washington Post of 29 Nov (https://www.washingtonpost.com/opinions/2026/11/29/havana-syndrome-doesnt-have-stay-mystery/), which refused automated requests; the claims are the op-ed authors', not an official finding; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Two investigative television producers call on the US government to disclose what it knows about anomalous health incidents, Al Jazeera reports
+
+*Al Jazeera Net, 2026-11-30. Original, in Arabic: <https://www.ajnet.me/politics/2026/11/30/%D9%85%D8%AA%D9%84%D8%A7%D8%B2%D9%85%D8%A9-%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AA%D8%B9%D8%B1%D9%81%D9%87-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86>. Title translated from the Arabic.*
+
+Al Jazeera reports on an opinion piece in The Washington Post by two CBS 60 Minutes producers who have written a book on so-called Havana syndrome, arguing that the US government owes the public a full account of what it knows about anomalous health incidents. According to Al Jazeera, they describe a US official's family in Shanghai in 2018 who reported pressure changes, strange sounds and symptoms that government doctors did not explain, and a 2021 hotel video from Hanoi that four intelligence sources reportedly saw.
+
+The authors cite the Office of the Director of National Intelligence's count of about 1,500 reports through 2023, and its withdrawal in June 2026 of two earlier assessments that had called foreign involvement highly unlikely. These are the authors' arguments as Al Jazeera reports them; no new official finding is reported. (Summary translated from the Arabic.)
+
+
+===== FILE: news/IS_NEWS_2026-11-30-white-house-release-first-lady-name-unveils-america-in-bloom-a-white-house-christmas-of-american-independence.md · ID: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-UNVEILS-AMERICA-IN-BLOOM-A-WHITE-HOUSE-CHRISTMAS-OF-AMERICAN-INDEPENDENCE =====
+
+```yaml
+id: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-UNVEILS-AMERICA-IN-BLOOM-A-WHITE-HOUSE-CHRISTMAS-OF-AMERICAN-INDEPENDENCE
+slug: 2026-11-30-white-house-release-first-lady-name-unveils-america-in-bloom-a-white-house-christmas-of-american-independence
+title: White House release: First Lady [name] Unveils "America in Bloom," a White House Christmas of American Independence
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Office of the First Lady
+url: https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov briefings and statements listing, 1 Dec 2026 (decision 0052); title is the department's own, quoted; a personal name in the headline is replaced with [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: First Lady [name] Unveils "America in Bloom," a White House Christmas of American Independence
+
+*The White House, 2026-11-30. Original: <https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/>*
+
+The White House described this year's Christmas decorations, themed on American flowers and plants for the country's 250th anniversary, with rooms on parts of the national story including tributes to Gold Star families, made with 143 volunteer decorators.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-white-house-release-first-lady-name-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house.md · ID: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-WELCOMES-CHILDREN-ADOPTED-FROM-FOSTER-CARE-AND-MILITARY-CHILDREN-TO-THE-WHITE-HOUSE =====
+
+```yaml
+id: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-WELCOMES-CHILDREN-ADOPTED-FROM-FOSTER-CARE-AND-MILITARY-CHILDREN-TO-THE-WHITE-HOUSE
+slug: 2026-11-30-white-house-release-first-lady-name-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house
+title: White House release: First Lady [name] Welcomes Children Adopted from Foster Care and Military Children to the White House
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Office of the First Lady
+url: https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov briefings and statements listing, 1 Dec 2026 (decision 0052); title is the department's own, quoted; a personal name in the headline is replaced with [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: First Lady [name] Welcomes Children Adopted from Foster Care and Military Children to the White House
+
+*The White House, 2026-11-30. Original: <https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/>*
+
+The White House said the First Lady hosted children adopted from foster care, their families, and students from a Washington school programme and a joint military base for holiday activities, including writing letters of thanks to service members.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-white-house-release-nominations-sent-to-the-senate-federal-judges.md · ID: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-FEDERAL-JUDGES =====
+
+```yaml
+id: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-FEDERAL-JUDGES
+slug: 2026-11-30-white-house-release-nominations-sent-to-the-senate-federal-judges
+title: White House release: Nominations Sent to the Senate
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential actions listing, 1 Dec 2026 (decision 0052); one of two releases with this title on 30 Nov; title is the department's own, quoted; nominees are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Nominations Sent to the Senate
+
+*The White House, 2026-11-30. Original: <https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/>*
+
+The White House announced two nominations sent to the Senate, for US District Judge in the Northern District of Texas and in the Middle District of North Carolina, and the withdrawal of one earlier nomination for a district judgeship in the Northern District of Texas.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-white-house-release-nominations-sent-to-the-senate-marshals-national-cyber-director.md · ID: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-MARSHALS-NATIONAL-CYBER-DIRECTOR =====
+
+```yaml
+id: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-MARSHALS-NATIONAL-CYBER-DIRECTOR
+slug: 2026-11-30-white-house-release-nominations-sent-to-the-senate-marshals-national-cyber-director
+title: White House release: Nominations Sent to the Senate
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential actions listing, 1 Dec 2026 (decision 0052); one of two releases with this title on 30 Nov; title is the department's own, quoted; nominees are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Nominations Sent to the Senate
+
+*The White House, 2026-11-30. Original: <https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060/>*
+
+The White House announced ten nominations sent to the Senate, among them National Cyber Director, five US Marshals, a US Attorney for the Eastern District of Texas, the Solicitor of the Interior Department, and inspectors general for the Federal Housing Finance Agency and the Social Security Administration.
+
+
+===== FILE: news/IS_NEWS_2026-11-30-white-house-release-packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data.md · ID: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-PACKED-AIRPORTS-AND-RECORD-HOLIDAY-SALES-CAP-A-WEEK-OF-BLOCKBUSTER-ECONOMIC-DATA =====
+
+```yaml
+id: IS-NEWS-2026-11-30-WHITE-HOUSE-RELEASE-PACKED-AIRPORTS-AND-RECORD-HOLIDAY-SALES-CAP-A-WEEK-OF-BLOCKBUSTER-ECONOMIC-DATA
+slug: 2026-11-30-white-house-release-packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data
+title: White House release: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-30
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov releases listing, 1 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
+
+*The White House, 2026-11-30. Original: <https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/>*
+
+The White House cited holiday travel and spending figures, including more than 3 million travellers screened by the TSA in a day and a record $13.1 billion in online Black Friday spending reported by Adobe, along with Census, Treasury, Commerce and Labor Department figures on income, poverty, tax cuts, GDP growth and jobs.
+
+The release attributes the figures to the administration's economic policies; that attribution is the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-canadas-federal-it-office-reports-weeks-of-suspected-ai-enabled-intrusions-into-government-networks-and-says-some-publi.md · ID: IS-NEWS-2026-12-01-CANADAS-FEDERAL-IT-OFFICE-REPORTS-WEEKS-OF-SUSPECTED-AI-ENABLED-INTRUSIONS-INTO-GOVERNMENT-NETWORKS-AND-SAYS-SOME-PUBLI =====
+
+```yaml
+id: IS-NEWS-2026-12-01-CANADAS-FEDERAL-IT-OFFICE-REPORTS-WEEKS-OF-SUSPECTED-AI-ENABLED-INTRUSIONS-INTO-GOVERNMENT-NETWORKS-AND-SAYS-SOME-PUBLI
+slug: 2026-12-01-canadas-federal-it-office-reports-weeks-of-suspected-ai-enabled-intrusions-into-government-networks-and-says-some-publi
+title: Canada's federal IT office reports weeks of suspected AI-enabled intrusions into government networks and says some public websites may go offline
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Al Jazeera
+source_type: News
+issuing_office: 
+url: https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks
+archived_url: 
+industry: Artificial intelligence
+event: Outages & disruptions
+country: Canada
+stage: 
+related: 
+summary_status: draft
+found_via: English search, 1 Dec 2026; CBC and NPR covered the same statement but could not be opened
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Canada's federal IT office reports weeks of suspected AI-enabled intrusions into government networks and says some public websites may go offline
+
+*Al Jazeera, 2026-12-01. Original: <https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks>*
+
+Al Jazeera reports that Canada's Office of the Chief Information Officer said late on 30 November that it had found weeks of unauthorised activity by malicious actors who appeared to be using AI-enabled tools, and that some public government web pages may be taken offline as a precaution while security patches are applied. According to the report, the foreign minister said an export-permit portal had been taken offline and restored the previous week after a breach.
+
+The government did not name an attacker or say whether data was taken, the report says, and said it would notify anyone affected.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used.md · ID: IS-NEWS-2026-12-01-POLANDS-PARLIAMENT-TAKES-THE-SPYWARE-INQUIRYS-FINAL-REPORT-IN-A-CLOSED-SESSION-AFTER-THE-REPORT-FINDS-THE-TOOL-WAS-USED =====
+
+```yaml
+id: IS-NEWS-2026-12-01-POLANDS-PARLIAMENT-TAKES-THE-SPYWARE-INQUIRYS-FINAL-REPORT-IN-A-CLOSED-SESSION-AFTER-THE-REPORT-FINDS-THE-TOOL-WAS-USED
+slug: 2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used
+title: Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation
+title_original: Dziś tajne obrady Sejmu. Posłowie bez smartfonów, ograniczony dostęp dla dziennikarzy
+title_language: Polish
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: RMF24
+source_type: News
+issuing_office: 
+url: https://www.rmf24.pl/fakty/polityka/news-dzis-tajne-obrady-sejmu-poslowie-bez-smartfonow-ograniczony-,nIdn,1028384
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: Poland
+stage: 
+related: 
+summary_status: draft
+found_via: Polish-language search, 1 Dec 2026; the report's length (about 700 pages) is from Wprost, 30 Nov (https://www.wprost.pl/kraj/12518413/afera-pegasusa-raport-w-sprawie-liczy-700-stron-sroka-wnioskowala-o-utajnienie-obrad); title in our own words; the outcome of the session was not known when this was written
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation
+
+*RMF24, 2026-12-01. Original, in Polish: <https://www.rmf24.pl/fakty/polityka/news-dzis-tajne-obrady-sejmu-poslowie-bez-smartfonow-ograniczony-,nIdn,1028384>. Title translated from the Polish.*
+
+RMF24 reports that Poland's Sejm was to take the final report of its parliamentary inquiry into the use of Pegasus spyware in a closed session on 1 December, with members leaving phones, watches and recording devices outside the chamber and journalists kept out of the main building, before an open debate on the same report.
+
+According to RMF24, the open part of the report finds that Pegasus was used without the required IT security accreditation, that data obtained with it may have left Poland, mainly to the company that makes it, and that courts were not told the software's full capabilities. Wprost reports the report runs to about 700 pages. The findings are the committee's; the vote on the report had not been reported when this was written. (Summary translated from the Polish.)
+
+
+===== FILE: news/IS_NEWS_2026-12-01-south-korea-plans-to-treat-tracking-a-partners-location-as-stalking-and-to-extend-pre-trial-electronic-location-monitor.md · ID: IS-NEWS-2026-12-01-SOUTH-KOREA-PLANS-TO-TREAT-TRACKING-A-PARTNERS-LOCATION-AS-STALKING-AND-TO-EXTEND-PRE-TRIAL-ELECTRONIC-LOCATION-MONITOR =====
+
+```yaml
+id: IS-NEWS-2026-12-01-SOUTH-KOREA-PLANS-TO-TREAT-TRACKING-A-PARTNERS-LOCATION-AS-STALKING-AND-TO-EXTEND-PRE-TRIAL-ELECTRONIC-LOCATION-MONITOR
+slug: 2026-12-01-south-korea-plans-to-treat-tracking-a-partners-location-as-stalking-and-to-extend-pre-trial-electronic-location-monitor
+title: South Korea plans to treat tracking a partner's location as stalking and to extend pre-trial electronic location monitoring to domestic-violence and child-abuse cases
+title_original: 피해자 대신 가해자 가둔다…스토킹·가정폭력 전용 격리시설 추진
+title_language: Korean
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Edaily
+source_type: News
+issuing_office: 
+url: https://www.edaily.co.kr/News/Read?newsId=03516166645674256&mediaCodeNo=257
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: South Korea
+stage: 
+related: 
+summary_status: draft
+found_via: Korean-language search, 1 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# South Korea plans to treat tracking a partner's location as stalking and to extend pre-trial electronic location monitoring to domestic-violence and child-abuse cases
+
+*Edaily, 2026-12-01. Original, in Korean: <https://www.edaily.co.kr/News/Read?newsId=03516166645674256&mediaCodeNo=257>. Title translated from the Korean.*
+
+Edaily reports that South Korea's gender-equality and justice ministries and the National Police Agency presented a plan to the cabinet on 1 December under which controlling behaviour in relationships, including tracking a partner's location, would be treated as stalking, with the law to be amended. According to the report, pre-trial electronic location monitoring, now used in stalking cases, would be extended to domestic violence and child abuse, and police and justice-ministry systems would be linked to check in real time whether a monitored offender approaches a victim.
+
+The justice ministry also plans to pilot an AI system next year to predict reoffending among people under electronic supervision for sex crimes, later extending it to violent crimes, the paper says. The measures are plans and need legislation. (Summary translated from the Korean.)
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====

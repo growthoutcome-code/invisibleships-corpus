@@ -103,7 +103,7 @@
     "geography": "US",
     "topic": "The US burglary series changes basis in 2020",
     "issue": "The FBI's Summary Reporting System produced a national burglary rate through 2019 and was then retired. Figures from 2020 onward are NIBRS-based national ESTIMATES, built from agencies covering 75.5% of the country and 87.2% of the population in 2024. They are not a continuation of the SRS run.",
-    "effect": "The 2000-2024 fall is real in both halves \u2014 53% under the SRS and 26% under the estimates \u2014 but a single percentage across the break would be quoting two different measurements as one. The chart draws the break rather than joining it.",
+    "effect": "The 2000-2025 fall is real in both halves \u2014 53% under the SRS (2000-2019) and 37% under the estimates (2020-2025) \u2014 but a single percentage across the break would be quoting two different measurements as one. The chart draws the break rather than joining it.",
     "tier": "A",
     "source_id": "bg_fbi_cde24"
   },
