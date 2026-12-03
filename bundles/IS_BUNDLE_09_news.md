@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1222
-approx_tokens: 705,353
+files: 1245
+approx_tokens: 718,758
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1222 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1245 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -924,6 +924,8 @@ This file joins 1222 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-10-uk-investigatory-powers-tribunal-finds-a-councils-covert-surveillance-of-a-familys-home-and-farm-was-unlawful.md` — UK Investigatory Powers Tribunal finds a council's covert surveillance of a family's home and farm was unlawful
 - `news/IS_NEWS_2026-11-10-us-appeals-court-rules-a-government-demand-for-journalists-records-from-a-professional-networking-site-in-a-leak-inquir.md` — US appeals court rules a government demand for journalists' records from a professional networking site in a leak inquiry is too broad
 - `news/IS_NEWS_2026-11-10-us-federal-judge-rules-police-may-not-hand-probable-cause-to-an-ai-facial-recognition-match-and-lets-a-wrongfu.md` — US federal judge rules police may not hand probable cause to an AI facial-recognition match and lets a wrongful-jailing suit proceed
+- `news/IS_NEWS_2026-11-10-white-house-release-nominations-and-withdrawals-sent-to-the-senate-counterterrorism-centre-director-ambassadors-judges.md` — White House release: Nominations and Withdrawals Sent to the Senate
+- `news/IS_NEWS_2026-11-10-white-house-release-veterans-day-2026.md` — White House release: VETERANS DAY, 2026
 - `news/IS_NEWS_2026-11-11-austrian-cabinet-approves-a-draft-law-raising-espionage-penalties-and-making-spying-on-international-organisat.md` — Austrian cabinet approves a draft law raising espionage penalties and making spying on international organisations a crime
 - `news/IS_NEWS_2026-11-11-egypt-verifies-citizens-faces-against-state-biometric-records-to-issue-powers-of-attorney-remotely.md` — Egypt verifies citizens' faces against state biometric records to issue powers of attorney remotely
 - `news/IS_NEWS_2026-11-11-indonesian-lawmakers-question-the-police-chief-over-alleged-unauthorised-wiretapping-of-the-president-and-others-now-in.md` — Indonesian lawmakers question the police chief over alleged unauthorised wiretapping of the president and others, now investigated as possible treason
@@ -958,6 +960,7 @@ This file joins 1222 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-12-ukraines-security-service-detains-a-soldier-accused-of-preparing-for-russian-intelligence-a-missile-strike-on.md` — Ukraine's security service detains a soldier accused of preparing, for Russian intelligence, a missile strike on a brigade commander after recruitment through Telegram dating channels
 - `news/IS_NEWS_2026-11-12-us-federal-judge-certifies-a-class-of-illinois-photo-storage-users-in-a-suit-alleging-their-faces-were-scanned.md` — US federal judge certifies a class of Illinois photo-storage users in a suit alleging their faces were scanned without the consent state biometric law requires
 - `news/IS_NEWS_2026-11-12-us-justice-department-seizes-north-korean-hackers-video-call-scheme-infrastructure-and-more-than-900-webcam-recordings.md` — US Justice Department seizes North Korean hackers' video-call scheme infrastructure and more than 900 webcam recordings of victims
+- `news/IS_NEWS_2026-11-12-white-house-release-nominations-sent-to-the-senate-cftc-and-sec-commissioners.md` — White House release: Nominations Sent to the Senate
 - `news/IS_NEWS_2026-11-12-who-says-bangladesh-and-india-have-banned-a-highly-toxic-pesticide-linked-to-suicide-and-parkinson-disease.md` — WHO says Bangladesh and India have banned a highly toxic pesticide linked to suicide and Parkinson disease
 - `news/IS_NEWS_2026-11-13-brain-implant-company-pauses-enrolment-in-trials-of-its-second-generation-device-after-a-signal-lead-underperf.md` — Brain-implant company pauses enrolment in trials of its second-generation device after a signal lead underperforms
 - `news/IS_NEWS_2026-11-13-chinese-report-says-about-120-people-in-china-now-live-with-implanted-brain-computer-interfaces-and-a-national-eeg-data.md` — Chinese report says about 120 people in China now live with implanted brain-computer interfaces and a national EEG data centre is to launch
@@ -999,6 +1002,7 @@ This file joins 1222 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-16-russian-state-newspaper-reports-a-kamchatka-court-sentenced-a-local-man-to-14-years-for-treason-over-alleged.md` — Russian state newspaper reports a Kamchatka court sentenced a local man to 14 years for treason over alleged help to Ukrainian intelligence
 - `news/IS_NEWS_2026-11-16-russias-security-service-says-a-young-woman-detained-over-a-moscow-car-bombing-was-steered-by-phone-scammers-i.md` — Russia's security service says a young woman detained over a Moscow car bombing was steered by phone scammers it calls Ukrainian handlers
 - `news/IS_NEWS_2026-11-16-ukrainian-court-sentences-a-man-to-15-years-for-treason-after-the-security-service-said-he-set-up-explosive-ca.md` — Ukrainian court sentences a man to 15 years for treason after the security service said he set up explosive caches in Zaporizhzhia for Russian intelligence
+- `news/IS_NEWS_2026-11-16-white-house-release-nominations-sent-to-the-senate-comptroller-general-ambassador-district-judges.md` — White House release: Nominations Sent to the Senate
 - `news/IS_NEWS_2026-11-17-analysis-addiction-is-better-understood-as-a-response-to-distress-than-as-a-brain-disease.md` — Addiction is better understood as a response to distress than as a brain disease
 - `news/IS_NEWS_2026-11-17-analysis-machines-that-could-suffer-are-a-reason-not-to-try-to-make-ai-conscious.md` — Machines that could suffer are a reason not to try to make AI conscious
 - `news/IS_NEWS_2026-11-17-canadas-house-of-commons-advances-a-bill-to-allow-advance-requests-for-assisted-dying-and-keep-mental-illness.md` — Canada's House of Commons advances a bill to allow advance requests for assisted dying and keep mental illness alone excluded
@@ -1229,6 +1233,7 @@ This file joins 1222 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-30-brazils-federal-police-formally-name-14-people-including-five-federal-police-officers-as-suspects-over-an-alleged-priva.md` — Brazil's Federal Police formally name 14 people, including five federal police officers, as suspects over an alleged private group that spied on and intimidated people for a failed bank's former owner
 - `news/IS_NEWS_2026-11-30-dhs-release-dhs-condemns-sanctuary-politicians-in-virginia-for-forcing-local-authorities-to-end-287-g-cooperation-with.md` — DHS release: DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE
 - `news/IS_NEWS_2026-11-30-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-robbers.md` — DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers
+- `news/IS_NEWS_2026-11-30-indonesias-police-ethics-commission-dismisses-a-former-national-police-chief-finding-he-abused-his-authority-and-ordered.md` — Indonesia's police ethics commission dismisses a former national police chief, finding he abused his authority and ordered illegal access to police technology systems
 - `news/IS_NEWS_2026-11-30-more-than-30-ukrainian-media-and-rights-groups-ask-the-president-the-security-service-and-prosecutors-to-investigate-al.md` — More than 30 Ukrainian media and rights groups ask the President, the security service and prosecutors to investigate alleged surveillance of and pressure on an independent news outlet
 - `news/IS_NEWS_2026-11-30-one-in-four-us-young-adults-used-an-ai-chatbot-for-mental-health-support-in-the-past-month-and-use-is-associated-with-h.md` — One in four US young adults used an AI chatbot for mental-health support in the past month, and use is associated with higher depression and anxiety symptoms, a national survey finds
 - `news/IS_NEWS_2026-11-30-spains-data-protection-authority-tells-schools-that-ai-emotion-recognition-of-pupils-is-prohibited-in-a-guide-covering.md` — Spain's data-protection authority tells schools that AI emotion recognition of pupils is prohibited, in a guide covering biometrics, cameras and AI tools
@@ -1238,9 +1243,27 @@ This file joins 1222 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-30-white-house-release-nominations-sent-to-the-senate-federal-judges.md` — White House release: Nominations Sent to the Senate
 - `news/IS_NEWS_2026-11-30-white-house-release-nominations-sent-to-the-senate-marshals-national-cyber-director.md` — White House release: Nominations Sent to the Senate
 - `news/IS_NEWS_2026-11-30-white-house-release-packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data.md` — White House release: Packed Airports and Record Holiday Sales Cap a Week of Blockbuster Economic Data
+- `news/IS_NEWS_2026-12-01-a-shanghai-science-official-proposes-a-national-brain-computer-data-platform-pooling-brain-signal-datasets-to-train-brai.md` — A Shanghai science official proposes a national brain-computer data platform pooling brain-signal datasets to train brain foundation models, a Chinese business paper reports
+- `news/IS_NEWS_2026-12-01-a-ukrainian-army-veteran-who-lived-in-finland-says-he-was-detained-in-burkina-faso-secretly-flown-to-russia-and-sentence.md` — A Ukrainian army veteran who lived in Finland says he was detained in Burkina Faso, secretly flown to Russia and sentenced there to life for treason, an exile outlet reports
+- `news/IS_NEWS_2026-12-01-australias-largest-hardware-chain-says-it-will-scan-shoppers-faces-against-an-offender-watchlist-nationally-from-februar.md` — Australia's largest hardware chain says it will scan shoppers' faces against an offender watchlist nationally from February, after a tribunal overturned the privacy regulator's finding
 - `news/IS_NEWS_2026-12-01-canadas-federal-it-office-reports-weeks-of-suspected-ai-enabled-intrusions-into-government-networks-and-says-some-publi.md` — Canada's federal IT office reports weeks of suspected AI-enabled intrusions into government networks and says some public websites may go offline
+- `news/IS_NEWS_2026-12-01-dhs-release-illegal-alien-released-into-the-country-savagely-bites-ice-officer-during-arrest-in-new-jersey.md` — DHS release: Illegal Alien Released Into the Country by [name] Administration Savagely Bites ICE Officer During Arrest in New Jersey
+- `news/IS_NEWS_2026-12-01-dhs-release-sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times-for-child-cruelty-after-los-a.md` — DHS release: SANCTUARY INSANITY: ICE Arrests and Deports Illegal Alien Convicted Three Times for Child Cruelty After Los Angeles Sanctuary Politicians Released Him
+- `news/IS_NEWS_2026-12-01-dhs-release-spring-2027-cohort-of-the-homeland-security-startup-studio-hsss.md` — DHS release: Spring 2027 Cohort of the Homeland Security Startup Studio (HSSS)
+- `news/IS_NEWS_2026-12-01-dhs-release-worst-of-the-worst-ice-arrests-sexual-predators-domestic-and-violent-assailants-and-other-public-safety-thre.md` — DHS release: WORST OF THE WORST: ICE Arrests Sexual Predators, Domestic and Violent Assailants, and Other Public Safety Threats
+- `news/IS_NEWS_2026-12-01-digital-rights-researchers-say-new-spyware-that-secretly-records-audio-keystrokes-and-screens-was-sent-to-spouses-of-aze.md` — Digital-rights researchers say new spyware that secretly records audio, keystrokes and screens was sent to spouses of Azerbaijani political prisoners and to staff of a democracy nonprofit
+- `news/IS_NEWS_2026-12-01-england-records-7-776-alcohol-specific-deaths-in-2025-a-rate-similar-to-2024-and-above-pre-pandemic-levels-health-statis.md` — England records 7,776 alcohol-specific deaths in 2025, a rate similar to 2024 and above pre-pandemic levels, health statistics show
+- `news/IS_NEWS_2026-12-01-faa-chief-tells-us-lawmakers-a-contractor-technician-forced-a-router-installation-over-a-faulty-fibre-line-setting-off-t.md` — FAA chief tells US lawmakers a contractor technician forced a router installation over a faulty fibre line, setting off the 13 November nationwide ground stop
+- `news/IS_NEWS_2026-12-01-german-federal-prosecutor-charges-two-people-with-spying-for-a-russian-intelligence-service-on-a-businessman-who-supplie.md` — German federal prosecutor charges two people with spying, for a Russian intelligence service, on a businessman who supplies drones to Ukraine, allegedly to prepare a killing
+- `news/IS_NEWS_2026-12-01-more-than-400-security-and-privacy-scientists-urge-eu-leaders-not-to-revive-scanning-of-private-and-encrypted-messages-i.md` — More than 400 security and privacy scientists urge EU leaders not to revive scanning of private and encrypted messages in the child sexual abuse regulation talks
 - `news/IS_NEWS_2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used.md` — Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation
+- `news/IS_NEWS_2026-12-01-researchers-find-spyware-from-a-vendor-that-sells-to-italian-government-customers-hidden-in-an-app-store-support-app-for.md` — Researchers find spyware from a vendor that sells to Italian government customers hidden in an App Store support app for about six months, able to switch on the microphone and track location
 - `news/IS_NEWS_2026-12-01-south-korea-plans-to-treat-tracking-a-partners-location-as-stalking-and-to-extend-pre-trial-electronic-location-monitor.md` — South Korea plans to treat tracking a partner's location as stalking and to extend pre-trial electronic location monitoring to domestic-violence and child-abuse cases
+- `news/IS_NEWS_2026-12-01-us-grand-jury-charges-a-chinese-citizen-stopped-at-detroit-airport-with-acting-as-an-unregistered-agent-of-chinas-govern.md` — US grand jury charges a Chinese citizen stopped at Detroit airport with acting as an unregistered agent of China's government and lying to federal agents
+- `news/IS_NEWS_2026-12-01-white-house-release-childrens-investment-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-s.md` — White House release: [name] Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start
+- `news/IS_NEWS_2026-12-01-white-house-release-most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-the-pres.md` — White House release: “Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President [name]’s Desk
+- `news/IS_NEWS_2026-12-01-white-house-release-presidents-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-a.md` — White House release: President [name]’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again
+- `news/IS_NEWS_2026-12-02-ukraines-prosecutors-open-criminal-proceedings-over-alleged-obstruction-of-an-independent-outlets-journalists-who-say-th.md` — Ukraine's prosecutors open criminal proceedings over alleged obstruction of an independent outlet's journalists, who say they were followed by vehicles linked to the security service, as a press-freedom group calls for an inquiry
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1259,26 +1282,26 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1221 items, 2011-09-28 to 2026-12-01: 424 official, 340 analysis, 250 news, 181 trade press, 26 research.
-- 1221 of 1221 carry a summary so far; the rest say so.
+- 1244 items, 2011-09-28 to 2026-12-02: 438 official, 340 analysis, 258 news, 182 trade press, 26 research.
+- 1244 of 1244 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 368 |
-|  | 145 |
-| Contracts & deployments | 143 |
-| Courts & litigation | 131 |
-| Espionage & foreign agents | 103 |
+| Regulation & law | 373 |
+|  | 152 |
+| Contracts & deployments | 145 |
+| Courts & litigation | 133 |
+| Espionage & foreign agents | 104 |
 | Research & breakthroughs | 89 |
 | Technology theft & export control | 61 |
-| Reports & statistics | 44 |
-| Transnational repression | 43 |
-| Murder for hire & violent plots | 24 |
+| Reports & statistics | 46 |
+| Transnational repression | 45 |
+| Murder for hire & violent plots | 25 |
 | Public health | 23 |
-| Outages & disruptions | 20 |
+| Outages & disruptions | 21 |
 | Protests | 14 |
 | Global conflict | 13 |
 
@@ -33819,6 +33842,74 @@ Bloomberg Law reports that a federal judge in the Eastern District of Kentucky r
 According to the report, the judge held that the Fourth Amendment does not allow an officer to delegate the assessment of probable cause to an AI tool, or to arrest someone on the tool's uncorroborated conclusion. The ruling lets the case go forward; the suit's claims are not proven and the officer has not been found liable.
 
 
+===== FILE: news/IS_NEWS_2026-11-10-white-house-release-nominations-and-withdrawals-sent-to-the-senate-counterterrorism-centre-director-ambassadors-judges.md · ID: IS-NEWS-2026-11-10-WHITE-HOUSE-RELEASE-NOMINATIONS-AND-WITHDRAWALS-SENT-TO-THE-SENATE-COUNTERTERRORISM-CENTRE-DIRECTOR-AMBASSADORS-JUDGES =====
+
+```yaml
+id: IS-NEWS-2026-11-10-WHITE-HOUSE-RELEASE-NOMINATIONS-AND-WITHDRAWALS-SENT-TO-THE-SENATE-COUNTERTERRORISM-CENTRE-DIRECTOR-AMBASSADORS-JUDGES
+slug: 2026-11-10-white-house-release-nominations-and-withdrawals-sent-to-the-senate-counterterrorism-centre-director-ambassadors-judges
+title: White House release: Nominations and Withdrawals Sent to the Senate
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-10
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential actions listing, 2 Dec 2026 (decision 0052); missed by earlier runs and added now; title is the department's own, quoted; nominees are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Nominations and Withdrawals Sent to the Senate
+
+*The White House, 2026-11-10. Original: <https://www.whitehouse.gov/presidential-actions/2026/11/nominations-and-withdrawals-sent-to-the-senate-b6a4/>*
+
+The White House announced 16 nominations sent to the Senate, among them Director of the National Counterterrorism Center, Federal Transit Administrator, five ambassadors, a US Attorney for Puerto Rico, the chairman and a commissioner of the Consumer Product Safety Commission, Treasury and Defense posts and two judgeships, and withdrew one earlier nomination to the Eighth Circuit Court of Appeals.
+
+
+===== FILE: news/IS_NEWS_2026-11-10-white-house-release-veterans-day-2026.md · ID: IS-NEWS-2026-11-10-WHITE-HOUSE-RELEASE-VETERANS-DAY-2026 =====
+
+```yaml
+id: IS-NEWS-2026-11-10-WHITE-HOUSE-RELEASE-VETERANS-DAY-2026
+slug: 2026-11-10-white-house-release-veterans-day-2026
+title: White House release: VETERANS DAY, 2026
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-10
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/11/veterans-day-2026/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential actions listing, 2 Dec 2026 (decision 0052); missed by earlier runs and added now; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: VETERANS DAY, 2026
+
+*The White House, 2026-11-10. Original: <https://www.whitehouse.gov/presidential-actions/2026/11/veterans-day-2026/>*
+
+A presidential proclamation designated 11 November 2026 as Veterans Day and encouraged ceremonies and flag displays. The White House used it to describe the administration's veterans' initiatives, including changes at the Department of Veterans Affairs, claims processing and housing for homeless veterans; those descriptions are its own.
+
+
 ===== FILE: news/IS_NEWS_2026-11-11-austrian-cabinet-approves-a-draft-law-raising-espionage-penalties-and-making-spying-on-international-organisat.md · ID: IS-NEWS-2026-11-11-AUSTRIAN-CABINET-APPROVES-A-DRAFT-LAW-RAISING-ESPIONAGE-PENALTIES-AND-MAKING-SPYING-ON-INTERNATIONAL-ORGANISAT =====
 
 ```yaml
@@ -35048,6 +35139,40 @@ disclaimer: meta/IS_META_terms.md
 The Justice Department says it seized cloud infrastructure used in a social-engineering scheme it calls FaceStealer, in which North Korean government hackers invite targets to video meetings from stolen accounts, record the target's webcam, play prerecorded or deepfake video of people the target knows, and then direct the target to install malware. Under a federal warrant, the FBI also seized more than 900 webcam videos recorded from victims, according to the release.
 
 The department attributes more than $400 million in thefts over 18 months to the scheme and, separately, says it has court authorisation to seize or restrain more than $1.2 billion of over $6 billion in virtual assets it says North Korean military hackers stole from an exchange around 29 October. The release announces seizures and forfeiture efforts, not criminal charges.
+
+
+===== FILE: news/IS_NEWS_2026-11-12-white-house-release-nominations-sent-to-the-senate-cftc-and-sec-commissioners.md · ID: IS-NEWS-2026-11-12-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-CFTC-AND-SEC-COMMISSIONERS =====
+
+```yaml
+id: IS-NEWS-2026-11-12-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-CFTC-AND-SEC-COMMISSIONERS
+slug: 2026-11-12-white-house-release-nominations-sent-to-the-senate-cftc-and-sec-commissioners
+title: White House release: Nominations Sent to the Senate
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-12
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-16a6/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential actions listing, 2 Dec 2026 (decision 0052); missed by earlier runs and added now; title is the department's own, quoted; nominees are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Nominations Sent to the Senate
+
+*The White House, 2026-11-12. Original: <https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-16a6/>*
+
+The White House announced four nominations sent to the Senate: two commissioners of the Commodity Futures Trading Commission and two members of the Securities and Exchange Commission.
 
 
 ===== FILE: news/IS_NEWS_2026-11-12-who-says-bangladesh-and-india-have-banned-a-highly-toxic-pesticide-linked-to-suicide-and-parkinson-disease.md · ID: IS-NEWS-2026-11-12-WHO-SAYS-BANGLADESH-AND-INDIA-HAVE-BANNED-A-HIGHLY-TOXIC-PESTICIDE-LINKED-TO-SUICIDE-AND-PARKINSON-DISEASE =====
@@ -36542,6 +36667,40 @@ disclaimer: meta/IS_META_terms.md
 LB.ua, citing Ukraine's Security Service (SBU), reports that a court sentenced a man to 15 years in prison with confiscation of property for treason under martial law and illegal handling of explosives. According to the SBU, he set up four caches of homemade explosives in Zaporizhzhia, delivered to him by drone, for use by groups linked to Russia's FSB in targeted bombings.
 
 The SBU says he was recruited through an acquaintance in occupied Tokmak who put him in contact with an FSB military counterintelligence officer, and that he was exposed in August 2025. The account is the security service's; the court is not named in the report. (Summary translated from the Ukrainian.)
+
+
+===== FILE: news/IS_NEWS_2026-11-16-white-house-release-nominations-sent-to-the-senate-comptroller-general-ambassador-district-judges.md · ID: IS-NEWS-2026-11-16-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-COMPTROLLER-GENERAL-AMBASSADOR-DISTRICT-JUDGES =====
+
+```yaml
+id: IS-NEWS-2026-11-16-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE-COMPTROLLER-GENERAL-AMBASSADOR-DISTRICT-JUDGES
+slug: 2026-11-16-white-house-release-nominations-sent-to-the-senate-comptroller-general-ambassador-district-judges
+title: White House release: Nominations Sent to the Senate
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-11-16
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential actions listing, 2 Dec 2026 (decision 0052); missed by earlier runs and added now; title is the department's own, quoted; nominees are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Nominations Sent to the Senate
+
+*The White House, 2026-11-16. Original: <https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-a864/>*
+
+The White House announced five nominations sent to the Senate: Comptroller General of the United States, Ambassador to Bolivia, and US District Judges for the Northern and Western Districts of Texas and the District of South Carolina.
 
 
 ===== FILE: news/IS_NEWS_2026-11-17-analysis-addiction-is-better-understood-as-a-response-to-distress-than-as-a-brain-disease.md · ID: IS-NEWS-2026-11-17-ANALYSIS-ADDICTION-IS-BETTER-UNDERSTOOD-AS-A-RESPONSE-TO-DISTRESS-THAN-AS-A-BRAIN-DISEASE =====
@@ -44833,6 +44992,41 @@ DHS listed 15 people ICE arrested over the weekend after Thanksgiving, from Guin
 The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
 
 
+===== FILE: news/IS_NEWS_2026-11-30-indonesias-police-ethics-commission-dismisses-a-former-national-police-chief-finding-he-abused-his-authority-and-ordered.md · ID: IS-NEWS-2026-11-30-INDONESIAS-POLICE-ETHICS-COMMISSION-DISMISSES-A-FORMER-NATIONAL-POLICE-CHIEF-FINDING-HE-ABUSED-HIS-AUTHORITY-AND-ORDERED =====
+
+```yaml
+id: IS-NEWS-2026-11-30-INDONESIAS-POLICE-ETHICS-COMMISSION-DISMISSES-A-FORMER-NATIONAL-POLICE-CHIEF-FINDING-HE-ABUSED-HIS-AUTHORITY-AND-ORDERED
+slug: 2026-11-30-indonesias-police-ethics-commission-dismisses-a-former-national-police-chief-finding-he-abused-his-authority-and-ordered
+title: Indonesia's police ethics commission dismisses a former national police chief, finding he abused his authority and ordered illegal access to police technology systems
+collection: news
+doc_type: news-item
+date: 2026-11-30
+date_precision: day
+publisher: The Jakarta Post
+source_type: News
+issuing_office: 
+url: https://www.thejakartapost.com/indonesia/2026/11/30/listyo-sacked-from-police-force
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Indonesia
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 2 Dec 2026; title in our own words, the former chief is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Indonesia's police ethics commission dismisses a former national police chief, finding he abused his authority and ordered illegal access to police technology systems
+
+*The Jakarta Post, 2026-11-30. Original: <https://www.thejakartapost.com/indonesia/2026/11/30/listyo-sacked-from-police-force>*
+
+The Jakarta Post reports that Indonesia's National Police ethics commission dishonourably discharged a former national police chief on 30 November, at a hearing he did not attend, after allegations of treason and illegal wiretapping. A police spokesperson told reporters the commission found he had abused his authority and ordered illegal access to the force's technological systems in non-procedural ways; under police rules the decision is binding and cannot be appealed, the paper says.
+
+According to the report, he had been named a suspect in an alleged treason plot the week before, with three police generals and a senior officer. Being named a suspect is not a charge or a conviction, and everyone named is presumed innocent.
+
+
 ===== FILE: news/IS_NEWS_2026-11-30-more-than-30-ukrainian-media-and-rights-groups-ask-the-president-the-security-service-and-prosecutors-to-investigate-al.md · ID: IS-NEWS-2026-11-30-MORE-THAN-30-UKRAINIAN-MEDIA-AND-RIGHTS-GROUPS-ASK-THE-PRESIDENT-THE-SECURITY-SERVICE-AND-PROSECUTORS-TO-INVESTIGATE-AL =====
 
 ```yaml
@@ -45151,6 +45345,115 @@ The White House cited holiday travel and spending figures, including more than 3
 The release attributes the figures to the administration's economic policies; that attribution is the White House's own.
 
 
+===== FILE: news/IS_NEWS_2026-12-01-a-shanghai-science-official-proposes-a-national-brain-computer-data-platform-pooling-brain-signal-datasets-to-train-brai.md · ID: IS-NEWS-2026-12-01-A-SHANGHAI-SCIENCE-OFFICIAL-PROPOSES-A-NATIONAL-BRAIN-COMPUTER-DATA-PLATFORM-POOLING-BRAIN-SIGNAL-DATASETS-TO-TRAIN-BRAI =====
+
+```yaml
+id: IS-NEWS-2026-12-01-A-SHANGHAI-SCIENCE-OFFICIAL-PROPOSES-A-NATIONAL-BRAIN-COMPUTER-DATA-PLATFORM-POOLING-BRAIN-SIGNAL-DATASETS-TO-TRAIN-BRAI
+slug: 2026-12-01-a-shanghai-science-official-proposes-a-national-brain-computer-data-platform-pooling-brain-signal-datasets-to-train-brai
+title: A Shanghai science official proposes a national brain-computer data platform pooling brain-signal datasets to train brain foundation models, a Chinese business paper reports
+title_original: 上海：鼓励脑机接口与人形机器人融合的产品解决方案
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: 21st Century Business Herald
+source_type: News
+issuing_office: 
+url: https://m.21jingji.com/article/20261201/herald/687c3c5789002d791dd7240c596b11d8.html
+archived_url: 
+industry: Neurotechnology
+event: Regulation & law
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language search, 2 Dec 2026; title in our own words; 21jingji returned an error when checked, so date and facts were confirmed on a republication at news.17173.com crediting IT Home
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A Shanghai science official proposes a national brain-computer data platform pooling brain-signal datasets to train brain foundation models, a Chinese business paper reports
+
+*21st Century Business Herald, 2026-12-01. Original, in Chinese: <https://m.21jingji.com/article/20261201/herald/687c3c5789002d791dd7240c596b11d8.html>. Title translated from the Chinese.*
+
+The 21st Century Business Herald reports that the deputy director of Shanghai's science and technology commission, in a journal article, proposes building a national brain-computer data platform that would gather many kinds of brain-signal datasets to train brain-computer foundation models that work across different people and settings, and proposes support for testing standards on electrode-material biocompatibility.
+
+According to the report, the proposal gives no detail on consent, privacy or governance for the pooled neural data. It is a proposal by an official, not an adopted policy. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-01-a-ukrainian-army-veteran-who-lived-in-finland-says-he-was-detained-in-burkina-faso-secretly-flown-to-russia-and-sentence.md · ID: IS-NEWS-2026-12-01-A-UKRAINIAN-ARMY-VETERAN-WHO-LIVED-IN-FINLAND-SAYS-HE-WAS-DETAINED-IN-BURKINA-FASO-SECRETLY-FLOWN-TO-RUSSIA-AND-SENTENCE =====
+
+```yaml
+id: IS-NEWS-2026-12-01-A-UKRAINIAN-ARMY-VETERAN-WHO-LIVED-IN-FINLAND-SAYS-HE-WAS-DETAINED-IN-BURKINA-FASO-SECRETLY-FLOWN-TO-RUSSIA-AND-SENTENCE
+slug: 2026-12-01-a-ukrainian-army-veteran-who-lived-in-finland-says-he-was-detained-in-burkina-faso-secretly-flown-to-russia-and-sentence
+title: A Ukrainian army veteran who lived in Finland says he was detained in Burkina Faso, secretly flown to Russia and sentenced there to life for treason, an exile outlet reports
+title_original: Жителя Финляндии [name], воевавшего в ВСУ, похитили в Африке и тайно вывезли в Россию. А потом приговорили к пожизненному по делу о госизмене
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Meduza (exile media, republishing Novaya Gazeta Europe)
+source_type: News
+issuing_office: 
+url: https://meduza.io/feature/2026/12/01/zhitelya-finlyandii-danielya-grekina-voevavshego-v-vsu-pohitili-v-afrike-i-tayno-vyvezli-v-rossiyu-a-potom-prigovorili-k-pozhiznennomu-po-delu-o-gosizmene
+archived_url: 
+industry: 
+event: Transnational repression
+country: Russia
+stage: 
+related: 
+summary_status: draft
+found_via: Russian-language search, 2 Dec 2026; title in our own words; the man's name in the original headline is replaced by [name]; Novaya Gazeta Europe's original page was not found, so Meduza's republication is the source
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A Ukrainian army veteran who lived in Finland says he was detained in Burkina Faso, secretly flown to Russia and sentenced there to life for treason, an exile outlet reports
+
+*Meduza (exile media, republishing Novaya Gazeta Europe), 2026-12-01. Original, in Russian: <https://meduza.io/feature/2026/12/01/zhitelya-finlyandii-danielya-grekina-voevavshego-v-vsu-pohitili-v-afrike-i-tayno-vyvezli-v-rossiyu-a-potom-prigovorili-k-pozhiznennomu-po-delu-o-gosizmene>. Title translated from the Russian.*
+
+Meduza, republishing Novaya Gazeta Europe, reports that a Ukrainian army veteran living in Finland was detained in Burkina Faso in April 2025, held for months without charge in a private house and flown to Russia in November 2025, according to a letter he wrote to relatives; he says he was tortured in Moscow, an account the outlet relays and that has not been independently verified.
+
+According to the report, journalists linked him to a case in a Samara court whose online record hides the defendant's name and charges, and the court sentenced him to life in September 2026 for treason and mercenarism. Finnish police listed him as missing after his family's appeal, the outlet says; no comment from Finnish or Russian authorities is reported. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-01-australias-largest-hardware-chain-says-it-will-scan-shoppers-faces-against-an-offender-watchlist-nationally-from-februar.md · ID: IS-NEWS-2026-12-01-AUSTRALIAS-LARGEST-HARDWARE-CHAIN-SAYS-IT-WILL-SCAN-SHOPPERS-FACES-AGAINST-AN-OFFENDER-WATCHLIST-NATIONALLY-FROM-FEBRUAR =====
+
+```yaml
+id: IS-NEWS-2026-12-01-AUSTRALIAS-LARGEST-HARDWARE-CHAIN-SAYS-IT-WILL-SCAN-SHOPPERS-FACES-AGAINST-AN-OFFENDER-WATCHLIST-NATIONALLY-FROM-FEBRUAR
+slug: 2026-12-01-australias-largest-hardware-chain-says-it-will-scan-shoppers-faces-against-an-offender-watchlist-nationally-from-februar
+title: Australia's largest hardware chain says it will scan shoppers' faces against an offender watchlist nationally from February, after a tribunal overturned the privacy regulator's finding
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: ABC News (Australia), carrying AAP
+source_type: News
+issuing_office: 
+url: https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Contracts & deployments
+country: Australia
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 2 Dec 2026; title in our own words, the retailer is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Australia's largest hardware chain says it will scan shoppers' faces against an offender watchlist nationally from February, after a tribunal overturned the privacy regulator's finding
+
+*ABC News (Australia), carrying AAP, 2026-12-01. Original: <https://www.abc.net.au/news/2026-12-01/bunnings-to-scan-customers-with-facial-recognition-technology/107447818>*
+
+ABC News, carrying AAP, reports that the retailer said on 1 December that cameras will build biometric templates of shoppers and compare them with a watchlist of offenders, starting in South Australia in February, with non-matches deleted within two seconds and alerts after 72 hours.
+
+According to the report, Australia's Information Commissioner had found the company's earlier trial breached the Privacy Act, but the Administrative Review Tribunal later allowed the use. Privacy advocates and a union criticised the plan, other outlets report.
+
+
 ===== FILE: news/IS_NEWS_2026-12-01-canadas-federal-it-office-reports-weeks-of-suspected-ai-enabled-intrusions-into-government-networks-and-says-some-publi.md · ID: IS-NEWS-2026-12-01-CANADAS-FEDERAL-IT-OFFICE-REPORTS-WEEKS-OF-SUSPECTED-AI-ENABLED-INTRUSIONS-INTO-GOVERNMENT-NETWORKS-AND-SAYS-SOME-PUBLI =====
 
 ```yaml
@@ -45184,6 +45487,329 @@ disclaimer: meta/IS_META_terms.md
 Al Jazeera reports that Canada's Office of the Chief Information Officer said late on 30 November that it had found weeks of unauthorised activity by malicious actors who appeared to be using AI-enabled tools, and that some public government web pages may be taken offline as a precaution while security patches are applied. According to the report, the foreign minister said an export-permit portal had been taken offline and restored the previous week after a breach.
 
 The government did not name an attacker or say whether data was taken, the report says, and said it would notify anyone affected.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-dhs-release-illegal-alien-released-into-the-country-savagely-bites-ice-officer-during-arrest-in-new-jersey.md · ID: IS-NEWS-2026-12-01-DHS-RELEASE-ILLEGAL-ALIEN-RELEASED-INTO-THE-COUNTRY-SAVAGELY-BITES-ICE-OFFICER-DURING-ARREST-IN-NEW-JERSEY =====
+
+```yaml
+id: IS-NEWS-2026-12-01-DHS-RELEASE-ILLEGAL-ALIEN-RELEASED-INTO-THE-COUNTRY-SAVAGELY-BITES-ICE-OFFICER-DURING-ARREST-IN-NEW-JERSEY
+slug: 2026-12-01-dhs-release-illegal-alien-released-into-the-country-savagely-bites-ice-officer-during-arrest-in-new-jersey
+title: DHS release: Illegal Alien Released Into the Country by [name] Administration Savagely Bites ICE Officer During Arrest in New Jersey
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/01/illegal-alien-released-country-biden-administration-savagely-bites-ice-officer
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 1 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted, with a former president's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: Illegal Alien Released Into the Country by [name] Administration Savagely Bites ICE Officer During Arrest in New Jersey
+
+*U.S. Department of Homeland Security, 2026-12-01. Original: <https://www.dhs.gov/news/2026/12/01/illegal-alien-released-country-biden-administration-savagely-bites-ice-officer>*
+
+DHS said a Guatemalan national resisted arrest during an ICE operation in Trenton, New Jersey, on 29 November and bit an officer, and that Homeland Security Investigations will present the case for federal prosecution on charges of assaulting, resisting or impeding federal officers.
+
+DHS said he had been released into the country after crossing the border in 2023. He has not been charged in court as far as the release says, and is presumed innocent; the descriptions are DHS's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-dhs-release-sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times-for-child-cruelty-after-los-a.md · ID: IS-NEWS-2026-12-01-DHS-RELEASE-SANCTUARY-INSANITY-ICE-ARRESTS-AND-DEPORTS-ILLEGAL-ALIEN-CONVICTED-THREE-TIMES-FOR-CHILD-CRUELTY-AFTER-LOS-A =====
+
+```yaml
+id: IS-NEWS-2026-12-01-DHS-RELEASE-SANCTUARY-INSANITY-ICE-ARRESTS-AND-DEPORTS-ILLEGAL-ALIEN-CONVICTED-THREE-TIMES-FOR-CHILD-CRUELTY-AFTER-LOS-A
+slug: 2026-12-01-dhs-release-sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times-for-child-cruelty-after-los-a
+title: DHS release: SANCTUARY INSANITY: ICE Arrests and Deports Illegal Alien Convicted Three Times for Child Cruelty After Los Angeles Sanctuary Politicians Released Him
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/01/sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 1 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: SANCTUARY INSANITY: ICE Arrests and Deports Illegal Alien Convicted Three Times for Child Cruelty After Los Angeles Sanctuary Politicians Released Him
+
+*U.S. Department of Homeland Security, 2026-12-01. Original: <https://www.dhs.gov/news/2026/12/01/sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times>*
+
+DHS said the Los Angeles County Sheriff's Department arrested a Mexican national on 14 November and released him without honouring an ICE detainer, that ICE arrested him the next day and deported him on 20 November, and that he had three earlier convictions for child cruelty and had been deported three times before.
+
+DHS used the release to criticise California's sanctuary policies and listed other cases from the state. The characterisations are DHS's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-dhs-release-spring-2027-cohort-of-the-homeland-security-startup-studio-hsss.md · ID: IS-NEWS-2026-12-01-DHS-RELEASE-SPRING-2027-COHORT-OF-THE-HOMELAND-SECURITY-STARTUP-STUDIO-HSSS =====
+
+```yaml
+id: IS-NEWS-2026-12-01-DHS-RELEASE-SPRING-2027-COHORT-OF-THE-HOMELAND-SECURITY-STARTUP-STUDIO-HSSS
+slug: 2026-12-01-dhs-release-spring-2027-cohort-of-the-homeland-security-startup-studio-hsss
+title: DHS release: Spring 2027 Cohort of the Homeland Security Startup Studio (HSSS)
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Science and Technology Directorate
+url: https://www.fedtech.io/programs/homeland-security-startup-studio
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Contracts & deployments
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 1 Dec 2026 (decision 0052); emailed release with no web version found on dhs.gov; the link is the programme page the email points to, run by the operator named in the email; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: Spring 2027 Cohort of the Homeland Security Startup Studio (HSSS)
+
+*U.S. Department of Homeland Security, 2026-12-01 (emailed release). Programme page the email links to: <https://www.fedtech.io/programs/homeland-security-startup-studio>*
+
+DHS's Science and Technology Directorate announced that applications are open, until 8 January 2027, for the spring cohort of its startup studio, which forms teams of entrepreneurs around technologies from federal labs and universities and is operated by a contractor under the directorate's technology-transfer programme.
+
+DHS said the technologies come from its research areas, including counter-drone systems, disaster resilience and chemical, biological and explosive defence, and that the studio has formed 30 companies since 2020.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-dhs-release-worst-of-the-worst-ice-arrests-sexual-predators-domestic-and-violent-assailants-and-other-public-safety-thre.md · ID: IS-NEWS-2026-12-01-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-SEXUAL-PREDATORS-DOMESTIC-AND-VIOLENT-ASSAILANTS-AND-OTHER-PUBLIC-SAFETY-THRE =====
+
+```yaml
+id: IS-NEWS-2026-12-01-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-SEXUAL-PREDATORS-DOMESTIC-AND-VIOLENT-ASSAILANTS-AND-OTHER-PUBLIC-SAFETY-THRE
+slug: 2026-12-01-dhs-release-worst-of-the-worst-ice-arrests-sexual-predators-domestic-and-violent-assailants-and-other-public-safety-thre
+title: DHS release: WORST OF THE WORST: ICE Arrests Sexual Predators, Domestic and Violent Assailants, and Other Public Safety Threats
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/01/worst-worst-ice-arrests-sexual-predators-domestic-and-violent-assailants-and-other
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 1 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: WORST OF THE WORST: ICE Arrests Sexual Predators, Domestic and Violent Assailants, and Other Public Safety Threats
+
+*U.S. Department of Homeland Security, 2026-12-01. Original: <https://www.dhs.gov/news/2026/12/01/worst-worst-ice-arrests-sexual-predators-domestic-and-violent-assailants-and-other>*
+
+DHS listed five people ICE arrested the previous day, from Mexico, Guatemala and Honduras. DHS said their prior convictions include attempted sexual assault and attempted kidnapping in Arizona, domestic violence and battery in Florida, aggravated assault in Tennessee, assault and harassment in Pennsylvania, and drug possession in Texas.
+
+The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-digital-rights-researchers-say-new-spyware-that-secretly-records-audio-keystrokes-and-screens-was-sent-to-spouses-of-aze.md · ID: IS-NEWS-2026-12-01-DIGITAL-RIGHTS-RESEARCHERS-SAY-NEW-SPYWARE-THAT-SECRETLY-RECORDS-AUDIO-KEYSTROKES-AND-SCREENS-WAS-SENT-TO-SPOUSES-OF-AZE =====
+
+```yaml
+id: IS-NEWS-2026-12-01-DIGITAL-RIGHTS-RESEARCHERS-SAY-NEW-SPYWARE-THAT-SECRETLY-RECORDS-AUDIO-KEYSTROKES-AND-SCREENS-WAS-SENT-TO-SPOUSES-OF-AZE
+slug: 2026-12-01-digital-rights-researchers-say-new-spyware-that-secretly-records-audio-keystrokes-and-screens-was-sent-to-spouses-of-aze
+title: Digital-rights researchers say new spyware that secretly records audio, keystrokes and screens was sent to spouses of Azerbaijani political prisoners and to staff of a democracy nonprofit
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: The Record (Recorded Future News)
+source_type: News
+issuing_office: 
+url: https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Azerbaijan
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 2 Dec 2026; title in our own words, targets not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Digital-rights researchers say new spyware that secretly records audio, keystrokes and screens was sent to spouses of Azerbaijani political prisoners and to staff of a democracy nonprofit
+
+*The Record (Recorded Future News), 2026-12-01. Original: <https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities>*
+
+The Record reports that a coalition led by Access Now disclosed a campaign in which the spouses of two Azerbaijani political prisoners and staff of a Czech-based nonprofit were sent lures impersonating press-freedom and democracy organisations and offering legal and financial help. According to the report, the lures installed Windows malware the researchers call Protopterus, which can take screenshots, log keystrokes and make audio recordings without the victim's knowledge; Citizen Lab confirmed the findings in its own report.
+
+The researchers believe the intrusions were carried out on behalf of Azerbaijan's government, based on resemblance to earlier campaigns against Azerbaijani civil society; The Record does not report a government response, and the attribution is the researchers', not an official finding.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-england-records-7-776-alcohol-specific-deaths-in-2025-a-rate-similar-to-2024-and-above-pre-pandemic-levels-health-statis.md · ID: IS-NEWS-2026-12-01-ENGLAND-RECORDS-7-776-ALCOHOL-SPECIFIC-DEATHS-IN-2025-A-RATE-SIMILAR-TO-2024-AND-ABOVE-PRE-PANDEMIC-LEVELS-HEALTH-STATIS =====
+
+```yaml
+id: IS-NEWS-2026-12-01-ENGLAND-RECORDS-7-776-ALCOHOL-SPECIFIC-DEATHS-IN-2025-A-RATE-SIMILAR-TO-2024-AND-ABOVE-PRE-PANDEMIC-LEVELS-HEALTH-STATIS
+slug: 2026-12-01-england-records-7-776-alcohol-specific-deaths-in-2025-a-rate-similar-to-2024-and-above-pre-pandemic-levels-health-statis
+title: England records 7,776 alcohol-specific deaths in 2025, a rate similar to 2024 and above pre-pandemic levels, health statistics show
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Office for Health Improvement and Disparities (GOV.UK)
+source_type: Official
+issuing_office: Office for Health Improvement and Disparities
+url: https://www.gov.uk/government/statistics/alcohol-profile-december-2026-update/alcohol-profile-short-statistical-commentary-december-2026
+archived_url: 
+industry: Biotechnology & health
+event: Reports & statistics
+country: United Kingdom
+stage: 
+related: 
+summary_status: draft
+found_via: Health-source search (GOV.UK statistics), 2 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# England records 7,776 alcohol-specific deaths in 2025, a rate similar to 2024 and above pre-pandemic levels, health statistics show
+
+*Office for Health Improvement and Disparities (GOV.UK), 2026-12-01. Original: <https://www.gov.uk/government/statistics/alcohol-profile-december-2026-update/alcohol-profile-short-statistical-commentary-december-2026>*
+
+The Office for Health Improvement and Disparities reports that England had 7,776 alcohol-specific deaths in 2025, a rate of 13.8 per 100,000, which it describes as similar to 2024, below the 2023 peak of 14.9 and above 2019's 11.2.
+
+It also reports 21,988 alcohol-related deaths, a rate of 38.2 per 100,000, and 344,837 alcohol-specific hospital admissions in 2024/25, based on Office for National Statistics and hospital data.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-faa-chief-tells-us-lawmakers-a-contractor-technician-forced-a-router-installation-over-a-faulty-fibre-line-setting-off-t.md · ID: IS-NEWS-2026-12-01-FAA-CHIEF-TELLS-US-LAWMAKERS-A-CONTRACTOR-TECHNICIAN-FORCED-A-ROUTER-INSTALLATION-OVER-A-FAULTY-FIBRE-LINE-SETTING-OFF-T =====
+
+```yaml
+id: IS-NEWS-2026-12-01-FAA-CHIEF-TELLS-US-LAWMAKERS-A-CONTRACTOR-TECHNICIAN-FORCED-A-ROUTER-INSTALLATION-OVER-A-FAULTY-FIBRE-LINE-SETTING-OFF-T
+slug: 2026-12-01-faa-chief-tells-us-lawmakers-a-contractor-technician-forced-a-router-installation-over-a-faulty-fibre-line-setting-off-t
+title: FAA chief tells US lawmakers a contractor technician forced a router installation over a faulty fibre line, setting off the 13 November nationwide ground stop
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: CNBC
+source_type: News
+issuing_office: 
+url: https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Outages & disruptions
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 2 Dec 2026; title in our own words; follows the contractor's 30 Nov account already in the archive
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# FAA chief tells US lawmakers a contractor technician forced a router installation over a faulty fibre line, setting off the 13 November nationwide ground stop
+
+*CNBC, 2026-12-01. Original: <https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html>*
+
+CNBC reports that at a House Transportation and Infrastructure Committee hearing on 1 December, the FAA Administrator named two suspected root causes of the 13 November nationwide ground stop: a bad router installation and a faulty fibre-optic cable. According to the report, he said a contractor technician who had trouble installing the router in El Dorado, Arkansas, from 21 October resumed on 13 November and forced it through, causing a cascading failure on a backup copper system.
+
+The contractor has separately blamed an incompatibility between two router types and declined to comment on the testimony, CNBC says. The FAA's root-cause report is still pending.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-german-federal-prosecutor-charges-two-people-with-spying-for-a-russian-intelligence-service-on-a-businessman-who-supplie.md · ID: IS-NEWS-2026-12-01-GERMAN-FEDERAL-PROSECUTOR-CHARGES-TWO-PEOPLE-WITH-SPYING-FOR-A-RUSSIAN-INTELLIGENCE-SERVICE-ON-A-BUSINESSMAN-WHO-SUPPLIE =====
+
+```yaml
+id: IS-NEWS-2026-12-01-GERMAN-FEDERAL-PROSECUTOR-CHARGES-TWO-PEOPLE-WITH-SPYING-FOR-A-RUSSIAN-INTELLIGENCE-SERVICE-ON-A-BUSINESSMAN-WHO-SUPPLIE
+slug: 2026-12-01-german-federal-prosecutor-charges-two-people-with-spying-for-a-russian-intelligence-service-on-a-businessman-who-supplie
+title: German federal prosecutor charges two people with spying, for a Russian intelligence service, on a businessman who supplies drones to Ukraine, allegedly to prepare a killing
+title_original: Anklage wegen geheimdienstlicher Agententätigkeit erhoben
+title_language: German
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Federal Public Prosecutor General (Germany)
+source_type: Official
+issuing_office: Der Generalbundesanwalt beim Bundesgerichtshof
+url: https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-01-12-2026.html
+archived_url: 
+industry: 
+event: Murder for hire & violent plots
+country: Germany
+stage: 
+related: 
+summary_status: draft
+found_via: German-language and English-language search, 2 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# German federal prosecutor charges two people with spying, for a Russian intelligence service, on a businessman who supplies drones to Ukraine, allegedly to prepare a killing
+
+*Federal Public Prosecutor General (Germany), 2026-12-01. Original, in German: <https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-01-12-2026.html>. Title translated from the German.*
+
+Germany's Federal Public Prosecutor General says it filed charges on 12 November with the state-security senate of the Higher Regional Court in Munich against two people accused of working for a foreign intelligence service, and announced them on 1 December. According to the prosecutor, one defendant gathered information on and filmed the company premises of a businessman who supplies drones and drone parts to Ukraine in December 2025, and the other filmed his home address in March 2026, both on behalf of a Russian intelligence service.
+
+The prosecutor says the surveillance was meant to prepare a killing operation directed by that service. The court has not yet decided whether to admit the charges, and both defendants are presumed innocent. (Summary translated from the German.)
+
+
+===== FILE: news/IS_NEWS_2026-12-01-more-than-400-security-and-privacy-scientists-urge-eu-leaders-not-to-revive-scanning-of-private-and-encrypted-messages-i.md · ID: IS-NEWS-2026-12-01-MORE-THAN-400-SECURITY-AND-PRIVACY-SCIENTISTS-URGE-EU-LEADERS-NOT-TO-REVIVE-SCANNING-OF-PRIVATE-AND-ENCRYPTED-MESSAGES-I =====
+
+```yaml
+id: IS-NEWS-2026-12-01-MORE-THAN-400-SECURITY-AND-PRIVACY-SCIENTISTS-URGE-EU-LEADERS-NOT-TO-REVIVE-SCANNING-OF-PRIVATE-AND-ENCRYPTED-MESSAGES-I
+slug: 2026-12-01-more-than-400-security-and-privacy-scientists-urge-eu-leaders-not-to-revive-scanning-of-private-and-encrypted-messages-i
+title: More than 400 security and privacy scientists urge EU leaders not to revive scanning of private and encrypted messages in the child sexual abuse regulation talks
+title_original: Appello all'Ue di oltre 400 scienziati ed esperti contro Chat control
+title_language: Italian
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: ANSA
+source_type: News
+issuing_office: 
+url: https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/01/appello-allue-di-oltre-400-scienziati-ed-esperti-contro-chat-control_2d1fef26-88e2-4074-8569-65ef1183ce75.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: European Union
+stage: 
+related: 
+summary_status: draft
+found_via: Italian-language search, 2 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# More than 400 security and privacy scientists urge EU leaders not to revive scanning of private and encrypted messages in the child sexual abuse regulation talks
+
+*ANSA, 2026-12-01. Original, in Italian: <https://www.ansa.it/canale_tecnologia/notizie/tecnologia/2026/12/01/appello-allue-di-oltre-400-scienziati-ed-esperti-contro-chat-control_2d1fef26-88e2-4074-8569-65ef1183ce75.html>. Title translated from the Italian.*
+
+ANSA reports that more than 400 computer-security and privacy experts from 32 countries wrote to EU leaders saying the EU Council Presidency has again proposed, in negotiations with Parliament on the child sexual abuse regulation, detection technology that would scan private messages, including end-to-end encrypted ones.
+
+According to ANSA, the signatories argue that such scanning would be indiscriminate, that current detection tools are unreliable, and that client-side scanning would weaken encryption and could be misused by less democratic governments; they back the European Parliament's position that scanning be limited to suspects identified by a judicial authority. (Summary translated from the Italian.)
 
 
 ===== FILE: news/IS_NEWS_2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used.md · ID: IS-NEWS-2026-12-01-POLANDS-PARLIAMENT-TAKES-THE-SPYWARE-INQUIRYS-FINAL-REPORT-IN-A-CLOSED-SESSION-AFTER-THE-REPORT-FINDS-THE-TOOL-WAS-USED =====
@@ -45223,6 +45849,41 @@ RMF24 reports that Poland's Sejm was to take the final report of its parliamenta
 According to RMF24, the open part of the report finds that Pegasus was used without the required IT security accreditation, that data obtained with it may have left Poland, mainly to the company that makes it, and that courts were not told the software's full capabilities. Wprost reports the report runs to about 700 pages. The findings are the committee's; the vote on the report had not been reported when this was written. (Summary translated from the Polish.)
 
 
+===== FILE: news/IS_NEWS_2026-12-01-researchers-find-spyware-from-a-vendor-that-sells-to-italian-government-customers-hidden-in-an-app-store-support-app-for.md · ID: IS-NEWS-2026-12-01-RESEARCHERS-FIND-SPYWARE-FROM-A-VENDOR-THAT-SELLS-TO-ITALIAN-GOVERNMENT-CUSTOMERS-HIDDEN-IN-AN-APP-STORE-SUPPORT-APP-FOR =====
+
+```yaml
+id: IS-NEWS-2026-12-01-RESEARCHERS-FIND-SPYWARE-FROM-A-VENDOR-THAT-SELLS-TO-ITALIAN-GOVERNMENT-CUSTOMERS-HIDDEN-IN-AN-APP-STORE-SUPPORT-APP-FOR
+slug: 2026-12-01-researchers-find-spyware-from-a-vendor-that-sells-to-italian-government-customers-hidden-in-an-app-store-support-app-for
+title: Researchers find spyware from a vendor that sells to Italian government customers hidden in an App Store support app for about six months, able to switch on the microphone and track location
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Security Affairs (reporting 404 Media)
+source_type: Trade press
+issuing_office: 
+url: https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: Italy
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 2 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Researchers find spyware from a vendor that sells to Italian government customers hidden in an App Store support app for about six months, able to switch on the microphone and track location
+
+*Security Affairs (reporting 404 Media), 2026-12-01. Original: <https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html>*
+
+Security Affairs, citing 404 Media and a report by the Italian digital-rights group Osservatorio Nessuno, says researchers found spyware they call UltraMob inside an iOS app named MySupport and linked it to a little-known Italian surveillance company that appears to sell to government customers in Italy.
+
+According to the researchers, the app could activate the microphone, track location, take photos and video and, on some iPhones, read WhatsApp messages. Apple removed it after being warned, about six months after it appeared, the report says. Who used the app, and against whom, is not reported.
+
+
 ===== FILE: news/IS_NEWS_2026-12-01-south-korea-plans-to-treat-tracking-a-partners-location-as-stalking-and-to-extend-pre-trial-electronic-location-monitor.md · ID: IS-NEWS-2026-12-01-SOUTH-KOREA-PLANS-TO-TREAT-TRACKING-A-PARTNERS-LOCATION-AS-STALKING-AND-TO-EXTEND-PRE-TRIAL-ELECTRONIC-LOCATION-MONITOR =====
 
 ```yaml
@@ -45258,6 +45919,186 @@ disclaimer: meta/IS_META_terms.md
 Edaily reports that South Korea's gender-equality and justice ministries and the National Police Agency presented a plan to the cabinet on 1 December under which controlling behaviour in relationships, including tracking a partner's location, would be treated as stalking, with the law to be amended. According to the report, pre-trial electronic location monitoring, now used in stalking cases, would be extended to domestic violence and child abuse, and police and justice-ministry systems would be linked to check in real time whether a monitored offender approaches a victim.
 
 The justice ministry also plans to pilot an AI system next year to predict reoffending among people under electronic supervision for sex crimes, later extending it to violent crimes, the paper says. The measures are plans and need legislation. (Summary translated from the Korean.)
+
+
+===== FILE: news/IS_NEWS_2026-12-01-us-grand-jury-charges-a-chinese-citizen-stopped-at-detroit-airport-with-acting-as-an-unregistered-agent-of-chinas-govern.md · ID: IS-NEWS-2026-12-01-US-GRAND-JURY-CHARGES-A-CHINESE-CITIZEN-STOPPED-AT-DETROIT-AIRPORT-WITH-ACTING-AS-AN-UNREGISTERED-AGENT-OF-CHINAS-GOVERN =====
+
+```yaml
+id: IS-NEWS-2026-12-01-US-GRAND-JURY-CHARGES-A-CHINESE-CITIZEN-STOPPED-AT-DETROIT-AIRPORT-WITH-ACTING-AS-AN-UNREGISTERED-AGENT-OF-CHINAS-GOVERN
+slug: 2026-12-01-us-grand-jury-charges-a-chinese-citizen-stopped-at-detroit-airport-with-acting-as-an-unregistered-agent-of-chinas-govern
+title: US grand jury charges a Chinese citizen stopped at Detroit airport with acting as an unregistered agent of China's government and lying to federal agents
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: U.S. Department of Justice
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements
+archived_url: 
+industry: 
+event: Espionage & foreign agents
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: justice.gov press-release feed, 2 Dec 2026; title in our own words, the defendant is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US grand jury charges a Chinese citizen stopped at Detroit airport with acting as an unregistered agent of China's government and lying to federal agents
+
+*U.S. Department of Justice, 2026-12-01. Original: <https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements>*
+
+The Justice Department said a federal grand jury returned an indictment on 1 December charging a Chinese citizen, stopped by Customs and Border Protection at Detroit Metropolitan Airport in September, with acting as an unregistered agent of the Chinese government and making false statements.
+
+Prosecutors allege that from about 2022 to September 2026 she met current and former US officials to obtain information at the direction of Chinese intelligence, using a Beijing think tank as cover. An indictment is an allegation, and she is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-white-house-release-childrens-investment-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-s.md · ID: IS-NEWS-2026-12-01-WHITE-HOUSE-RELEASE-CHILDRENS-INVESTMENT-ACCOUNTS-TOP-9-BILLION-AS-MILLIONS-OF-AMERICAN-CHILDREN-GAIN-A-FINANCIAL-HEAD-S =====
+
+```yaml
+id: IS-NEWS-2026-12-01-WHITE-HOUSE-RELEASE-CHILDRENS-INVESTMENT-ACCOUNTS-TOP-9-BILLION-AS-MILLIONS-OF-AMERICAN-CHILDREN-GAIN-A-FINANCIAL-HEAD-S
+slug: 2026-12-01-white-house-release-childrens-investment-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-s
+title: White House release: [name] Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 2 Dec 2026 (decision 0052); title is the department's own, quoted, with the President's name, which is part of the programme's name, replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: [name] Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start
+
+*The White House, 2026-12-01. Original: <https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/>*
+
+The White House said the federal children's investment accounts launched on 4 July 2026 hold more than $9 billion across nearly 70 million accounts, most opened by automatic enrolment, with contributions from family members, private donors and more than 100 employers.
+
+The figures are the White House's own. The release also criticised governors who have not joined a related programme for foster youth.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-white-house-release-most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-the-pres.md · ID: IS-NEWS-2026-12-01-WHITE-HOUSE-RELEASE-MOST-SIGNIFICANT-BIPARTISAN-VICTORY-IN-DECADES-CONGRESS-SENDS-LANDMARK-PERMITTING-REFORM-TO-THE-PRES =====
+
+```yaml
+id: IS-NEWS-2026-12-01-WHITE-HOUSE-RELEASE-MOST-SIGNIFICANT-BIPARTISAN-VICTORY-IN-DECADES-CONGRESS-SENDS-LANDMARK-PERMITTING-REFORM-TO-THE-PRES
+slug: 2026-12-01-white-house-release-most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-the-pres
+title: White House release: “Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President [name]’s Desk
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 2 Dec 2026 (decision 0052); title is the department's own, quoted, with the President's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: “Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President [name]’s Desk
+
+*The White House, 2026-12-01. Original: <https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/>*
+
+The White House said Congress has passed the Bipartisan American Affordability and Jobs Act of 2026, a permitting-reform bill, and sent it to the President, and quoted administration officials, members of Congress, governors and industry and labour groups praising it.
+
+According to the release, the bill sets deadlines for federal reviews, limits litigation that delays projects and requires data centres, rather than ratepayers, to cover certain utility costs. The cost and investment figures it gives are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-01-white-house-release-presidents-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-a.md · ID: IS-NEWS-2026-12-01-WHITE-HOUSE-RELEASE-PRESIDENTS-HISTORIC-PERMITTING-REFORM-LEGISLATION-WILL-LOWER-COSTS-UNLEASH-AMERICAN-ENERGY-AND-GET-A =====
+
+```yaml
+id: IS-NEWS-2026-12-01-WHITE-HOUSE-RELEASE-PRESIDENTS-HISTORIC-PERMITTING-REFORM-LEGISLATION-WILL-LOWER-COSTS-UNLEASH-AMERICAN-ENERGY-AND-GET-A
+slug: 2026-12-01-white-house-release-presidents-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-a
+title: White House release: President [name]’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-01
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 2 Dec 2026 (decision 0052); title is the department's own, quoted, with the President's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: President [name]’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again
+
+*The White House, 2026-12-01. Original: <https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/>*
+
+The White House described the Bipartisan American Affordability and Jobs Act as speeding permits for pipelines, mines, power plants and transmission lines, setting timelines for environmental reviews and curbing litigation it calls bad-faith.
+
+It said the bill would write into law a pledge that data-centre developers pay for the power generation and transmission their facilities need, and cited estimates of wage gains, household savings and new investment; those estimates are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-ukraines-prosecutors-open-criminal-proceedings-over-alleged-obstruction-of-an-independent-outlets-journalists-who-say-th.md · ID: IS-NEWS-2026-12-02-UKRAINES-PROSECUTORS-OPEN-CRIMINAL-PROCEEDINGS-OVER-ALLEGED-OBSTRUCTION-OF-AN-INDEPENDENT-OUTLETS-JOURNALISTS-WHO-SAY-TH =====
+
+```yaml
+id: IS-NEWS-2026-12-02-UKRAINES-PROSECUTORS-OPEN-CRIMINAL-PROCEEDINGS-OVER-ALLEGED-OBSTRUCTION-OF-AN-INDEPENDENT-OUTLETS-JOURNALISTS-WHO-SAY-TH
+slug: 2026-12-02-ukraines-prosecutors-open-criminal-proceedings-over-alleged-obstruction-of-an-independent-outlets-journalists-who-say-th
+title: Ukraine's prosecutors open criminal proceedings over alleged obstruction of an independent outlet's journalists, who say they were followed by vehicles linked to the security service, as a press-freedom group calls for an inquiry
+title_original: «Репортери без кордонів» закликали розслідувати тиск на журналістів «Української правди»
+title_language: Ukrainian
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Detector Media
+source_type: News
+issuing_office: 
+url: https://detector.media/infospace/article/254413/2026-12-02-reportery-bez-kordoniv-zaklykaly-rozsliduvaty-tysk-na-zhurnalistiv-ukrainskoi-pravdy/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Ukraine
+stage: 
+related: 
+summary_status: draft
+found_via: Ukrainian-language search, 2 Dec 2026; title in our own words; follows the 30 Nov joint appeal already in the archive
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Ukraine's prosecutors open criminal proceedings over alleged obstruction of an independent outlet's journalists, who say they were followed by vehicles linked to the security service, as a press-freedom group calls for an inquiry
+
+*Detector Media, 2026-12-02. Original, in Ukrainian: <https://detector.media/infospace/article/254413/2026-12-02-reportery-bez-kordoniv-zaklykaly-rozsliduvaty-tysk-na-zhurnalistiv-ukrainskoi-pravdy/>. Title translated from the Ukrainian.*
+
+Detector Media reports that Reporters Without Borders has called for an independent investigation into surveillance and intimidation of Ukrainska Pravda's journalists, after the outlet's editor-in-chief said on 27 November that cars the newsroom links to the SBU security service had followed its reporters, alongside a coordinated discrediting campaign on Telegram.
+
+Citing the public broadcaster Suspilne, Detector Media says the Prosecutor General's Office registered criminal proceedings on 1 December over possible obstruction of journalists' work, with the national police investigating. No response from the security service is reported, and a spokesperson for a governing-party faction leader the newsroom connects to the campaign denied any contact with security-service staff about the journalists. These are allegations under investigation; no one has been charged. (Summary translated from the Ukrainian.)
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====

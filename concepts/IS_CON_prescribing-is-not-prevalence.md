@@ -11,7 +11,7 @@ topics: [health-effects]
 verification: verified
 series: [public-health-numbers, how-to-read-this-archive]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 569
+word_count: 573
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -44,9 +44,9 @@ It is tempting to read prescription volume as a thermometer for how ill a popula
 
 ## References
 
-- [The prescribing and diagnosis series](/data)
+- [The prescribing and diagnosis series](/research/public-health/prescriptions)
 
-*Every figure above is a row in the Public Health indicator table, with its source.*
+*Every figure above is in the indicator register on the public health Sources page, with its source.*
 
 ---
 

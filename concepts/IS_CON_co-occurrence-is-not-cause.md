@@ -11,7 +11,7 @@ topics: []
 verification: verified
 series: [how-to-read-this-archive]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 497
+word_count: 499
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -42,7 +42,7 @@ This site puts a procurement record and a public-health record on one clock. Tha
 
 ## References
 
-- [The overlaps register](/data)
+- [The overlaps register](/research/public-health/reading-the-evidence)
 
 *Each row states the structural observation and, separately, what it does not establish.*
 

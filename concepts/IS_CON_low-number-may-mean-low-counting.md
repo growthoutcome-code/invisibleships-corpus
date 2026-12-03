@@ -11,7 +11,7 @@ topics: [law-government, health-effects]
 verification: verified
 series: [public-health-numbers, how-to-read-this-archive]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 560
+word_count: 562
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -45,7 +45,7 @@ A country reporting few suicides may have few suicides, or may not be counting t
 
 ## References
 
-- [How much the numbers can be trusted](/data)
+- [How much the numbers can be trusted](/research/public-health/reading-the-evidence)
 
 *The data-quality register lists every mechanism with its source.*
 

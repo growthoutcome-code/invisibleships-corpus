@@ -11,7 +11,7 @@ topics: [health-effects]
 verification: verified
 series: [public-health-numbers]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 437
+word_count: 439
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -43,7 +43,7 @@ Between 2000 and 2021, on the one basis that allows countries to be compared at 
 
 ## References
 
-- [The suicide comparison chart](/data)
+- [The suicide comparison chart](/research/public-health/suicide)
 
 *The chart carries the per-country method, caveats and source behind each line.*
 

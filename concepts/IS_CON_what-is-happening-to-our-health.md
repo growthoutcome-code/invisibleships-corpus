@@ -11,7 +11,7 @@ topics: [health-effects]
 verification: unverified
 series: [public-health-numbers]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1260
+word_count: 1389
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -33,7 +33,7 @@ Overall, people are not dying sooner: in every country checked, death rates are 
 
 ## What people die of
 
-On WHO's estimates, which put every country on one method, the US death rate fell from 568 per 100,000 in 2000 to 472 in 2019, but almost all of that fall came before 2010. Canada, the UK and Japan kept falling. Cancer deaths in the US fell 31% from 2000 to 2021, and brain cancer deaths held flat at about 4 per 100,000. In the same years the US recorded large rises in deaths from drug use disorders (4.6 to 19.0 per 100,000 by 2019), dementia (up 129%; part of that is a change in how certificates are written), kidney disease linked to diabetes (up 98%), falls (up 91%), hypertensive heart disease and Parkinson's disease. Colorectal cancer is now the leading cancer death in Americans under 50, and new cases in that age group rise about 3% a year. [See the charts](/research/public-health/death-rates).
+On WHO's estimates, which put every country on one method, the US death rate fell from 568 per 100,000 in 2000 to 472 in 2019, but almost all of that fall came before 2010. Canada, the UK and Japan kept falling. Cancer deaths in the US fell 31% from 2000 to 2021, and brain cancer deaths held flat at about 4 per 100,000. In the same years the US recorded large rises in deaths from drug use disorders (4.6 to 19.0 per 100,000 by 2019), dementia (up 129%; part of that is a change in how certificates are written), kidney disease linked to diabetes (up 98%), falls (up 91%), hypertensive heart disease and Parkinson's disease. Deaths from diarrhoeal diseases more than doubled, from 0.57 to 1.26 per 100,000 (up 121%). That rate is age-standardized, so an older population does not explain it, and it rose in every adult age group, five to six times over among people under 70; most of these deaths are still among people aged 70 and over (71% in 2019). [See what is rising](/research/public-health/rising-and-falling). Colorectal cancer is now the leading cancer death in Americans under 50, and new cases in that age group rise about 3% a year. [See the charts](/research/public-health/death-rates).
 
 ## Sepsis
 
@@ -41,7 +41,7 @@ Sepsis is not rising as a recorded cause of death. About 40,000 US deaths a year
 
 ## What people are prescribed
 
-Prescribing has risen faster than any death rate. In England the number of people prescribed ADHD drugs rose from 116,000 in 2016/17 to 427,000 in 2025/26, and antidepressants reached 9.1 million people. Sleeping pills and anxiolytics went the other way. In the US, the share of people taking three or more prescription medicines at once rose from 11.8% (1988–1994) to 24.8% (2021–2023). Prescription records say which medicine was given, not why. [See the charts](/research/public-health/prescriptions).
+Prescribing has risen faster than almost every death rate on these pages; only deaths from drug use rose faster. In England the number of people prescribed ADHD drugs rose from 116,000 in 2016/17 to 427,000 in 2025/26, and antidepressants reached 9.1 million people. Sleeping pills and anxiolytics went the other way. In the US, the share of people taking three or more prescription medicines at once rose from 11.8% (1988–1994) to 24.8% (2021–2023). Prescription records say which medicine was given, not why. [See the charts](/research/public-health/prescriptions).
 
 ## What people are diagnosed with
 
@@ -49,7 +49,7 @@ Adults on GP depression registers in England rose from 5.8% in 2012/13 to 14.3% 
 
 ## What people report
 
-The fastest-moving line is not a death rate or a diagnosis. US adults reporting difficulty remembering or concentrating rose from 16.4% in 2019 to 25.4% in 2025 in the national health survey, up in every year but one. Taking medication for depression rose only from 9.8% to 11.0% over the same years. The survey records what people report; it does not record why. [See the charts](/research/public-health/symptoms).
+In the surveys, the fastest-moving line is a symptom, not a diagnosis. US adults reporting difficulty remembering or concentrating rose from 16.4% in 2019 to 25.4% in 2025 in the national health survey, up in every year but one. Taking medication for depression rose only from 9.8% to 11.0% over the same years. The survey records what people report; it does not record why. [See the charts](/research/public-health/symptoms).
 
 ## Why the newest years are missing
 
@@ -62,6 +62,7 @@ These records sit next to each other; they do not explain each other. A rise in 
 ## Evidence
 
 - US death rate, all causes, age-standardized: 568 (2000), 472 (2019) per 100,000 (WHO Global Health Estimates 2021)
+- US diarrhoeal diseases, age-standardized: 0.57 (2000) to 1.26 (2019) per 100,000; 71% of 2019 deaths at ages 70 and over (WHO Global Health Estimates 2021)
 - US septicemia, underlying cause: 41,710 deaths in 2023, age-adjusted rate 9.9 (NCHS, Deaths: Final Data for 2023)
 - England, people prescribed ADHD drugs: 115,945 (2016/17) to 426,504 (2025/26) (NHSBSA, Medicines Used in Mental Health, July 2026)
 - England, adults on GP depression registers: 5.8% (2012/13) to 14.3% (2024/25) (NHS England QOF via OHID Fingertips)
@@ -71,6 +72,7 @@ These records sit next to each other; they do not explain each other. A rise in 
 ## What this does not answer
 
 - Why does the symptom line rise so much faster than the diagnosis and medication lines?
+- What changed in the infections behind the rise in diarrhoeal deaths, or in how they are written on death certificates?
 - What diagnoses lie behind England's rise in ADHD prescribing? Prescription records do not say.
 - Will the US death rate return to its pre-2010 rate of improvement once the COVID-19 years pass out of the data?
 

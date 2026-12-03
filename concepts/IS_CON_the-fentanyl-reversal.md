@@ -11,7 +11,7 @@ topics: [proposed-solutions, health-effects]
 verification: verified
 series: [public-health-numbers]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 452
+word_count: 454
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -42,7 +42,7 @@ American overdose deaths went from 16,849 in 1999 to 107,941 in 2022 — more th
 
 ## References
 
-- [The overdose series](/data)
+- [The overdose series](/research/public-health/overdose)
 
 *The chart draws the full 1999–2025 record, rise and fall together.*
 

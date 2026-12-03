@@ -1,0 +1,59 @@
+{
+ "source": "WHO Global Health Estimates 2021, via Our World in Data",
+ "unit": "Deaths per 100,000; the overall figure is age-standardized, the bands are rates within each age group",
+ "highlights": [
+  {
+   "place": "United States",
+   "cause": "diarrhoeal_diseases",
+   "label": "Diarrhoeal diseases",
+   "age_standardized": {
+    "2000": 0.57,
+    "2019": 1.26,
+    "2021": 1.22
+   },
+   "pct_2000_2019": 121,
+   "bands": [
+    {
+     "band": "Under 5",
+     "rate_2000": 3.3,
+     "rate_2019": 1.8,
+     "times": 0.5,
+     "deaths_2019": 355,
+     "share_2019": 5
+    },
+    {
+     "band": "5 to 14",
+     "rate_2000": 0.0,
+     "rate_2019": 0.02,
+     "times": null,
+     "deaths_2019": 11,
+     "share_2019": 0
+    },
+    {
+     "band": "15 to 49",
+     "rate_2000": 0.03,
+     "rate_2019": 0.16,
+     "times": 6.1,
+     "deaths_2019": 244,
+     "share_2019": 3
+    },
+    {
+     "band": "50 to 69",
+     "rate_2000": 0.35,
+     "rate_2019": 1.93,
+     "times": 5.6,
+     "deaths_2019": 1585,
+     "share_2019": 21
+    },
+    {
+     "band": "70 and over",
+     "rate_2000": 4.55,
+     "rate_2019": 15.42,
+     "times": 3.4,
+     "deaths_2019": 5471,
+     "share_2019": 71
+    }
+   ]
+  }
+ ]
+}
