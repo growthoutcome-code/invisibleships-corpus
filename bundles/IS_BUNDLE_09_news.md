@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1245
-approx_tokens: 718,758
+files: 1266
+approx_tokens: 731,066
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1245 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1266 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1230,6 +1230,7 @@ This file joins 1245 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-11-29-us-and-uk-court-papers-describe-a-failed-plot-allegedly-directed-from-iran-against-a-british-air-base-used-by-us-bomber.md` — US and UK court papers describe a failed plot, allegedly directed from Iran, against a British air base used by US bombers, a Persian-language outlet reports, citing The Washington Post
 - `news/IS_NEWS_2026-11-30-air-traffic-telecom-contractor-says-incompatible-network-routers-caused-the-november-nationwide-us-flight-halt-reuters.md` — Air-traffic telecom contractor says incompatible network routers caused the November nationwide US flight halt, Reuters reports
 - `news/IS_NEWS_2026-11-30-analysis-how-many-eu-laws-reach-one-ai-company-and-what-the-push-to-simplify-the-ai-act-changed-a-class-on-the-eu-appro.md` — How many EU laws reach one AI company, and what the push to simplify the AI Act changed: a class on the EU approach
+- `news/IS_NEWS_2026-11-30-analysis-privacy-notices-as-contracts-two-law-professors-argue-contract-law-fits-consumer-privacy-badly-and-propose-non-waivabl.md` — Privacy notices as contracts: two law professors argue contract law fits consumer privacy badly, and propose non-waivable baseline protections
 - `news/IS_NEWS_2026-11-30-brazils-federal-police-formally-name-14-people-including-five-federal-police-officers-as-suspects-over-an-alleged-priva.md` — Brazil's Federal Police formally name 14 people, including five federal police officers, as suspects over an alleged private group that spied on and intimidated people for a failed bank's former owner
 - `news/IS_NEWS_2026-11-30-dhs-release-dhs-condemns-sanctuary-politicians-in-virginia-for-forcing-local-authorities-to-end-287-g-cooperation-with.md` — DHS release: DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE
 - `news/IS_NEWS_2026-11-30-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-robbers.md` — DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers
@@ -1255,6 +1256,7 @@ This file joins 1245 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-01-england-records-7-776-alcohol-specific-deaths-in-2025-a-rate-similar-to-2024-and-above-pre-pandemic-levels-health-statis.md` — England records 7,776 alcohol-specific deaths in 2025, a rate similar to 2024 and above pre-pandemic levels, health statistics show
 - `news/IS_NEWS_2026-12-01-faa-chief-tells-us-lawmakers-a-contractor-technician-forced-a-router-installation-over-a-faulty-fibre-line-setting-off-t.md` — FAA chief tells US lawmakers a contractor technician forced a router installation over a faulty fibre line, setting off the 13 November nationwide ground stop
 - `news/IS_NEWS_2026-12-01-german-federal-prosecutor-charges-two-people-with-spying-for-a-russian-intelligence-service-on-a-businessman-who-supplie.md` — German federal prosecutor charges two people with spying, for a Russian intelligence service, on a businessman who supplies drones to Ukraine, allegedly to prepare a killing
+- `news/IS_NEWS_2026-12-01-italys-data-protection-authority-fines-a-private-security-company-more-than-2-million-euros-for-tracking-its-guards-loca.md` — Italy's data-protection authority fines a private security company more than 2 million euros for tracking its guards' locations every two minutes for nine years without the required safeguards
 - `news/IS_NEWS_2026-12-01-more-than-400-security-and-privacy-scientists-urge-eu-leaders-not-to-revive-scanning-of-private-and-encrypted-messages-i.md` — More than 400 security and privacy scientists urge EU leaders not to revive scanning of private and encrypted messages in the child sexual abuse regulation talks
 - `news/IS_NEWS_2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used.md` — Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation
 - `news/IS_NEWS_2026-12-01-researchers-find-spyware-from-a-vendor-that-sells-to-italian-government-customers-hidden-in-an-app-store-support-app-for.md` — Researchers find spyware from a vendor that sells to Italian government customers hidden in an App Store support app for about six months, able to switch on the microphone and track location
@@ -1263,7 +1265,26 @@ This file joins 1245 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-01-white-house-release-childrens-investment-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-s.md` — White House release: [name] Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start
 - `news/IS_NEWS_2026-12-01-white-house-release-most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-the-pres.md` — White House release: “Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President [name]’s Desk
 - `news/IS_NEWS_2026-12-01-white-house-release-presidents-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-a.md` — White House release: President [name]’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again
+- `news/IS_NEWS_2026-12-02-a-leaked-eu-council-presidency-paper-sets-out-terms-for-scanning-private-messages-ahead-of-the-final-round-of-talks-on-t.md` — A leaked EU Council presidency paper sets out terms for scanning private messages ahead of the final round of talks on the child sexual abuse regulation
+- `news/IS_NEWS_2026-12-02-a-russian-emigrant-living-in-serbia-disappears-after-border-guards-detain-him-at-a-moscow-airport-and-police-tell-his-mo.md` — A Russian emigrant living in Serbia disappears after border guards detain him at a Moscow airport, and police tell his mother he was handed to the security service, an exile outlet reports
+- `news/IS_NEWS_2026-12-02-chinese-state-science-daily-reports-an-implanted-brain-computer-interface-that-decoded-a-patients-silent-mandarin-speech.md` — Chinese state science daily reports an implanted brain-computer interface that decoded a patient's silent Mandarin speech, tones included, at more than 90% accuracy
+- `news/IS_NEWS_2026-12-02-dhs-release-dhs-calls-out-governor-name-and-virginia-sanctuary-politicians-for-allowing-fairfax-county-to-become-a-hotbe.md` — DHS release: DHS Calls Out Governor [name] and Virginia Sanctuary Politicians for Allowing Fairfax County to Become a Hotbed of Illegal Alien Crime
+- `news/IS_NEWS_2026-12-02-dhs-release-sanctuary-insanity-dhs-deports-illegal-alien-released-by-illinois-sanctuary-politicians-despite-being-charge.md` — DHS release: SANCTUARY INSANITY: DHS Deports Illegal Alien Released by Illinois Sanctuary Politicians Despite Being Charged with Aggravated Assault
+- `news/IS_NEWS_2026-12-02-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-sexual-predators.md` — DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators
+- `news/IS_NEWS_2026-12-02-former-interpol-presidents-wife-asks-the-police-organisation-to-demand-proof-of-life-from-china-as-its-general-assembly.md` — Former Interpol president's wife asks the police organisation to demand proof of life from China, as its general assembly meets in Hong Kong
+- `news/IS_NEWS_2026-12-02-japans-parliament-passes-a-law-letting-police-remotely-analyse-data-on-phones-used-by-fluid-criminal-groups-under-a-judg.md` — Japan's parliament passes a law letting police remotely analyse data on phones used by fluid criminal groups, under a judge's warrant
+- `news/IS_NEWS_2026-12-02-polands-prosecutor-general-tells-parliament-the-spyware-investigation-has-44-injured-parties-and-nine-suspects-as-the-pr.md` — Poland's prosecutor general tells parliament the spyware investigation has 44 injured parties and nine suspects, as the prime minister says he, his family and his lawyer were surveilled
+- `news/IS_NEWS_2026-12-02-relatives-of-belarusians-abroad-receive-calls-from-people-presenting-as-security-officials-urging-emigrants-to-visit-emb.md` — Relatives of Belarusians abroad receive calls from people presenting as security officials, urging emigrants to visit embassies for an amnesty, an exile outlet reports
+- `news/IS_NEWS_2026-12-02-uk-counter-terrorism-police-arrest-two-people-on-suspicion-of-assisting-irans-intelligence-services-a-persian-language-o.md` — UK counter-terrorism police arrest two people on suspicion of assisting Iran's intelligence services, a Persian-language outlet reports
 - `news/IS_NEWS_2026-12-02-ukraines-prosecutors-open-criminal-proceedings-over-alleged-obstruction-of-an-independent-outlets-journalists-who-say-th.md` — Ukraine's prosecutors open criminal proceedings over alleged obstruction of an independent outlet's journalists, who say they were followed by vehicles linked to the security service, as a press-freedom group calls for an inquiry
+- `news/IS_NEWS_2026-12-02-us-drug-agency-finalises-a-special-registration-that-will-let-practitioners-prescribe-controlled-medicines-by-telemedici.md` — US drug agency finalises a special registration that will let practitioners prescribe controlled medicines by telemedicine without an in-person visit, from 2027
+- `news/IS_NEWS_2026-12-02-us-health-statistics-agency-finds-7-7-of-adults-reported-a-diagnosis-of-adhd-in-2025-and-about-half-received-treatment-i.md` — US health statistics agency finds 7.7% of adults reported a diagnosis of ADHD in 2025, and about half received treatment in the past year
+- `news/IS_NEWS_2026-12-02-white-house-release-congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law.md` — White House release: Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law
+- `news/IS_NEWS_2026-12-02-white-house-release-first-lady-name-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace.md` — White House release: First Lady [name] Honors the Spirit of Blair House and the Enduring Pursuit of World Peace
+- `news/IS_NEWS_2026-12-02-white-house-release-first-lady-name-todays-acts-of-generosity-can-inspire-tomorrows-innovators.md` — White House release: First Lady [name]: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators
+- `news/IS_NEWS_2026-12-02-white-house-release-presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine.md` — White House release: Presidential Message on the 203rd Anniversary of the Monroe Doctrine
+- `news/IS_NEWS_2026-12-02-white-house-release-tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings.md` — White House release: TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings
+- `news/IS_NEWS_2026-12-03-taiwanese-legislators-and-scholars-call-for-security-law-changes-so-that-cross-border-intimidation-by-china-can-be-prose.md` — Taiwanese legislators and scholars call for security-law changes so that cross-border intimidation by China can be prosecuted, citing a surveillance case charged only as a data offence
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1282,23 +1303,23 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1244 items, 2011-09-28 to 2026-12-02: 438 official, 340 analysis, 258 news, 182 trade press, 26 research.
-- 1244 of 1244 carry a summary so far; the rest say so.
+- 1265 items, 2011-09-28 to 2026-12-03: 449 official, 341 analysis, 266 news, 183 trade press, 26 research.
+- 1265 of 1265 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 373 |
-|  | 152 |
+| Regulation & law | 381 |
+|  | 157 |
 | Contracts & deployments | 145 |
-| Courts & litigation | 133 |
-| Espionage & foreign agents | 104 |
-| Research & breakthroughs | 89 |
+| Courts & litigation | 134 |
+| Espionage & foreign agents | 105 |
+| Research & breakthroughs | 90 |
 | Technology theft & export control | 61 |
-| Reports & statistics | 46 |
-| Transnational repression | 45 |
+| Transnational repression | 49 |
+| Reports & statistics | 47 |
 | Murder for hire & violent plots | 25 |
 | Public health | 23 |
 | Outages & disruptions | 21 |
@@ -44883,6 +44904,43 @@ Nita Farahany, a Duke law professor, uses class 21 of her AI law course to argue
 She describes the 2026 Digital Omnibus as mostly delaying deadlines, with most high-risk duties now due from December 2027 and August 2028, while adding prohibited practices and widening the AI Office's powers, and notes that Italy now requires a human, not an algorithm, to make dismissal and other employment decisions. In her reading, the simplification moved requirements down the scale of values Europe professes, toward markets and innovation, while leaving GDPR changes, including whether models may be trained on personal data under legitimate interest, still to be negotiated.
 
 
+===== FILE: news/IS_NEWS_2026-11-30-analysis-privacy-notices-as-contracts-two-law-professors-argue-contract-law-fits-consumer-privacy-badly-and-propose-non-waivabl.md · ID: IS-NEWS-2026-11-30-ANALYSIS-PRIVACY-NOTICES-AS-CONTRACTS-TWO-LAW-PROFESSORS-ARGUE-CONTRACT-LAW-FITS-CONSUMER-PRIVACY-BADLY-AND-PROPOSE-NON-WAIVABL =====
+
+```yaml
+id: IS-NEWS-2026-11-30-ANALYSIS-PRIVACY-NOTICES-AS-CONTRACTS-TWO-LAW-PROFESSORS-ARGUE-CONTRACT-LAW-FITS-CONSUMER-PRIVACY-BADLY-AND-PROPOSE-NON-WAIVABL
+slug: 2026-11-30-analysis-privacy-notices-as-contracts-two-law-professors-argue-contract-law-fits-consumer-privacy-badly-and-propose-non-waivabl
+title: Privacy notices as contracts: two law professors argue contract law fits consumer privacy badly, and propose non-waivable baseline protections
+collection: news
+doc_type: analysis-item
+date: 2026-11-30
+date_precision: day
+publisher: Solove on Tech (Substack)
+source_type: Analysis
+issuing_office: 
+url: https://danielsolove.substack.com/p/privacy-as-contract-739
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: United States
+stage: 
+related: 
+kind: analysis
+commentator: Daniel J. Solove
+summary_status: draft
+found_via: thought-leader analysis (decision 0031), new post, 3 Dec 2026; read on the web (free); the post announces an article written with Woodrow Hartzog, also a followed voice; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Privacy notices as contracts: two law professors argue contract law fits consumer privacy badly, and propose non-waivable baseline protections
+
+*Daniel J. Solove, Solove on Tech (Substack), 2026-11-30. Original: <https://danielsolove.substack.com/p/privacy-as-contract-739>*
+
+Daniel J. Solove introduces "Privacy as Contract?", an article written with Woodrow Hartzog for the Iowa Law Review, which asks whether companies' privacy notices work as binding contracts and whether they should.
+
+The authors argue that contract law fits consumer privacy badly because it overlooks unequal bargaining power, treats people one at a time rather than as groups, and rests on doubtful consent. In their view, courts apply contract theories to privacy notices inconsistently, and stricter enforcement would likely help companies more than consumers; they propose consumer-protection rules with baseline protections that people cannot sign away.
+
+
 ===== FILE: news/IS_NEWS_2026-11-30-brazils-federal-police-formally-name-14-people-including-five-federal-police-officers-as-suspects-over-an-alleged-priva.md · ID: IS-NEWS-2026-11-30-BRAZILS-FEDERAL-POLICE-FORMALLY-NAME-14-PEOPLE-INCLUDING-FIVE-FEDERAL-POLICE-OFFICERS-AS-SUSPECTS-OVER-AN-ALLEGED-PRIVA =====
 
 ```yaml
@@ -45775,6 +45833,43 @@ Germany's Federal Public Prosecutor General says it filed charges on 12 November
 The prosecutor says the surveillance was meant to prepare a killing operation directed by that service. The court has not yet decided whether to admit the charges, and both defendants are presumed innocent. (Summary translated from the German.)
 
 
+===== FILE: news/IS_NEWS_2026-12-01-italys-data-protection-authority-fines-a-private-security-company-more-than-2-million-euros-for-tracking-its-guards-loca.md · ID: IS-NEWS-2026-12-01-ITALYS-DATA-PROTECTION-AUTHORITY-FINES-A-PRIVATE-SECURITY-COMPANY-MORE-THAN-2-MILLION-EUROS-FOR-TRACKING-ITS-GUARDS-LOCA =====
+
+```yaml
+id: IS-NEWS-2026-12-01-ITALYS-DATA-PROTECTION-AUTHORITY-FINES-A-PRIVATE-SECURITY-COMPANY-MORE-THAN-2-MILLION-EUROS-FOR-TRACKING-ITS-GUARDS-LOCA
+slug: 2026-12-01-italys-data-protection-authority-fines-a-private-security-company-more-than-2-million-euros-for-tracking-its-guards-loca
+title: Italy's data-protection authority fines a private security company more than 2 million euros for tracking its guards' locations every two minutes for nine years without the required safeguards
+title_original: Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro
+title_language: Italian
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Garante per la protezione dei dati personali
+source_type: Official
+issuing_office: 
+url: https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Italy
+stage: 
+related: 
+summary_status: draft
+found_via: Italian-language search (Garante press page), 3 Dec 2026; title translated, company not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Italy's data-protection authority fines a private security company more than 2 million euros for tracking its guards' locations every two minutes for nine years without the required safeguards
+
+*Garante per la protezione dei dati personali, 2026-12-01. Original, in Italian: <https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064>. Title translated from the Italian.*
+
+Italy's data-protection authority says it fined a private security company 2,055,000 euros, by a decision of 25 November 2026, after finding that an app on company phones and tablets recorded armed guards' positions automatically every two minutes from July 2017 to June 2026.
+
+The authority found that the company had neither the union agreement nor the labour inspectorate's authorisation that Italian law requires for remote monitoring of workers, and that the guards were not given adequate information. The investigation followed complaints from three employees, it says. (Summary translated from the Italian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-01-more-than-400-security-and-privacy-scientists-urge-eu-leaders-not-to-revive-scanning-of-private-and-encrypted-messages-i.md · ID: IS-NEWS-2026-12-01-MORE-THAN-400-SECURITY-AND-PRIVACY-SCIENTISTS-URGE-EU-LEADERS-NOT-TO-REVIVE-SCANNING-OF-PRIVATE-AND-ENCRYPTED-MESSAGES-I =====
 
 ```yaml
@@ -46064,6 +46159,410 @@ The White House described the Bipartisan American Affordability and Jobs Act as 
 It said the bill would write into law a pledge that data-centre developers pay for the power generation and transmission their facilities need, and cited estimates of wage gains, household savings and new investment; those estimates are the White House's own.
 
 
+===== FILE: news/IS_NEWS_2026-12-02-a-leaked-eu-council-presidency-paper-sets-out-terms-for-scanning-private-messages-ahead-of-the-final-round-of-talks-on-t.md · ID: IS-NEWS-2026-12-02-A-LEAKED-EU-COUNCIL-PRESIDENCY-PAPER-SETS-OUT-TERMS-FOR-SCANNING-PRIVATE-MESSAGES-AHEAD-OF-THE-FINAL-ROUND-OF-TALKS-ON-T =====
+
+```yaml
+id: IS-NEWS-2026-12-02-A-LEAKED-EU-COUNCIL-PRESIDENCY-PAPER-SETS-OUT-TERMS-FOR-SCANNING-PRIVATE-MESSAGES-AHEAD-OF-THE-FINAL-ROUND-OF-TALKS-ON-T
+slug: 2026-12-02-a-leaked-eu-council-presidency-paper-sets-out-terms-for-scanning-private-messages-ahead-of-the-final-round-of-talks-on-t
+title: A leaked EU Council presidency paper sets out terms for scanning private messages ahead of the final round of talks on the child sexual abuse regulation
+title_original: CSA-Verordnung: Leak enthüllt Pläne des EU-Rats vor Trilog
+title_language: German
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: heise online
+source_type: Trade press
+issuing_office: 
+url: https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: European Union
+stage: 
+related: 
+summary_status: draft
+found_via: German-language search, 3 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A leaked EU Council presidency paper sets out terms for scanning private messages ahead of the final round of talks on the child sexual abuse regulation
+
+*heise online, 2026-12-02. Original, in German: <https://www.heise.de/news/Chatkontrolle-EU-Ratspraesidentschaft-will-Massenueberwachung-noch-ausweiten-11546831.html>. Title translated from the German.*
+
+heise online reports on a confidential paper from the EU Council presidency, dated 27 November and published by a specialist news service, setting out its terms for the child sexual abuse regulation. According to heise, the paper would extend indefinitely the exemption that lets providers voluntarily scan messages for abuse material and grooming, and would accept detection orders for non-public content aimed at individual users or parts of a service.
+
+heise reports that EU ambassadors were to discuss the Council's position on 3 December, before the final scheduled negotiation with Parliament on 8 December, and quotes a digital-rights campaigner who says the offer contradicts Parliament's call for targeted measures only. (Summary translated from the German.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-a-russian-emigrant-living-in-serbia-disappears-after-border-guards-detain-him-at-a-moscow-airport-and-police-tell-his-mo.md · ID: IS-NEWS-2026-12-02-A-RUSSIAN-EMIGRANT-LIVING-IN-SERBIA-DISAPPEARS-AFTER-BORDER-GUARDS-DETAIN-HIM-AT-A-MOSCOW-AIRPORT-AND-POLICE-TELL-HIS-MO =====
+
+```yaml
+id: IS-NEWS-2026-12-02-A-RUSSIAN-EMIGRANT-LIVING-IN-SERBIA-DISAPPEARS-AFTER-BORDER-GUARDS-DETAIN-HIM-AT-A-MOSCOW-AIRPORT-AND-POLICE-TELL-HIS-MO
+slug: 2026-12-02-a-russian-emigrant-living-in-serbia-disappears-after-border-guards-detain-him-at-a-moscow-airport-and-police-tell-his-mo
+title: A Russian emigrant living in Serbia disappears after border guards detain him at a Moscow airport, and police tell his mother he was handed to the security service, an exile outlet reports
+title_original: «Вашего сына забрал конвой ФСБ». Эмигрировавший в Сербию стоматолог прилетел в Москву — и пропал в аэропорту
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Mediazona (exile media)
+source_type: News
+issuing_office: 
+url: https://zona.media/article/2026/12/02/akopyan
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Russia
+stage: 
+related: 
+summary_status: draft
+found_via: Russian-language search (exile media), 3 Dec 2026; title translated, the man is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A Russian emigrant living in Serbia disappears after border guards detain him at a Moscow airport, and police tell his mother he was handed to the security service, an exile outlet reports
+
+*Mediazona (exile media), 2026-12-02. Original, in Russian: <https://zona.media/article/2026/12/02/akopyan>. Title translated from the Russian.*
+
+Mediazona reports that a dentist who had emigrated to Serbia was detained by border guards on arriving in Moscow on 4 November, and that police officers later told his mother he had been handed to an FSB escort.
+
+According to the outlet, it found no court record, administrative arrest or criminal case, and the mother's applications to the FSB, prosecutors and the Investigative Committee have gone unanswered. Mediazona cites the human-rights group Memorial as counting at least 40 Russians arrested on political charges after returning in recent years, nearly half at the border. No official comment is reported. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-chinese-state-science-daily-reports-an-implanted-brain-computer-interface-that-decoded-a-patients-silent-mandarin-speech.md · ID: IS-NEWS-2026-12-02-CHINESE-STATE-SCIENCE-DAILY-REPORTS-AN-IMPLANTED-BRAIN-COMPUTER-INTERFACE-THAT-DECODED-A-PATIENTS-SILENT-MANDARIN-SPEECH =====
+
+```yaml
+id: IS-NEWS-2026-12-02-CHINESE-STATE-SCIENCE-DAILY-REPORTS-AN-IMPLANTED-BRAIN-COMPUTER-INTERFACE-THAT-DECODED-A-PATIENTS-SILENT-MANDARIN-SPEECH
+slug: 2026-12-02-chinese-state-science-daily-reports-an-implanted-brain-computer-interface-that-decoded-a-patients-silent-mandarin-speech
+title: Chinese state science daily reports an implanted brain-computer interface that decoded a patient's silent Mandarin speech, tones included, at more than 90% accuracy
+title_original: 国内首例汉语双靶点脑机接口临床试验成功！渐冻症患者重新“开口”
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Science and Technology Daily (state media)
+source_type: News
+issuing_office: 
+url: https://www.stdaily.com/web/gdxw/2026-12/02/content_623218.html
+archived_url: 
+industry: Neurotechnology
+event: Research & breakthroughs
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language search, 3 Dec 2026; state media, claims attributed; first reported by Xinhua on 27 Nov; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Chinese state science daily reports an implanted brain-computer interface that decoded a patient's silent Mandarin speech, tones included, at more than 90% accuracy
+
+*Science and Technology Daily (state media), 2026-12-02. Original, in Chinese: <https://www.stdaily.com/web/gdxw/2026-12/02/content_623218.html>. Title translated from the Chinese.*
+
+Science and Technology Daily, a Chinese state newspaper, reports that a Shanghai hospital team implanted two sets of flexible electrodes in a woman with ALS in September, one reading signals for articulation and one for Mandarin tones, in what it calls China's first wireless implanted Mandarin speech brain-computer interface trial.
+
+According to the paper, decoding reached more than 95% accuracy at about 80 characters a minute when she spoke aloud and more than 90% at about 110 characters a minute when she spoke silently, with a cloned voice reading the text out. The hospital says the trial preliminarily verified safety and effectiveness; the report gives no journal publication, ethics approval or data-handling details. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-dhs-release-dhs-calls-out-governor-name-and-virginia-sanctuary-politicians-for-allowing-fairfax-county-to-become-a-hotbe.md · ID: IS-NEWS-2026-12-02-DHS-RELEASE-DHS-CALLS-OUT-GOVERNOR-NAME-AND-VIRGINIA-SANCTUARY-POLITICIANS-FOR-ALLOWING-FAIRFAX-COUNTY-TO-BECOME-A-HOTBE =====
+
+```yaml
+id: IS-NEWS-2026-12-02-DHS-RELEASE-DHS-CALLS-OUT-GOVERNOR-NAME-AND-VIRGINIA-SANCTUARY-POLITICIANS-FOR-ALLOWING-FAIRFAX-COUNTY-TO-BECOME-A-HOTBE
+slug: 2026-12-02-dhs-release-dhs-calls-out-governor-name-and-virginia-sanctuary-politicians-for-allowing-fairfax-county-to-become-a-hotbe
+title: DHS release: DHS Calls Out Governor [name] and Virginia Sanctuary Politicians for Allowing Fairfax County to Become a Hotbed of Illegal Alien Crime
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 2 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted, with a state governor's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: DHS Calls Out Governor [name] and Virginia Sanctuary Politicians for Allowing Fairfax County to Become a Hotbed of Illegal Alien Crime
+
+*U.S. Department of Homeland Security, 2026-12-02. Original: <https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing>*
+
+DHS criticised Virginia's governor and local officials over the state's limits on cooperation with ICE, and disputed public statements by local officials and a journalist that Fairfax County does not face a rise in crime by people without legal status.
+
+DHS listed arrests and charges in the county since early 2026 and cited police-chiefs' association data on violent crime there. The figures and characterisations are DHS's own; anyone charged is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-dhs-release-sanctuary-insanity-dhs-deports-illegal-alien-released-by-illinois-sanctuary-politicians-despite-being-charge.md · ID: IS-NEWS-2026-12-02-DHS-RELEASE-SANCTUARY-INSANITY-DHS-DEPORTS-ILLEGAL-ALIEN-RELEASED-BY-ILLINOIS-SANCTUARY-POLITICIANS-DESPITE-BEING-CHARGE =====
+
+```yaml
+id: IS-NEWS-2026-12-02-DHS-RELEASE-SANCTUARY-INSANITY-DHS-DEPORTS-ILLEGAL-ALIEN-RELEASED-BY-ILLINOIS-SANCTUARY-POLITICIANS-DESPITE-BEING-CHARGE
+slug: 2026-12-02-dhs-release-sanctuary-insanity-dhs-deports-illegal-alien-released-by-illinois-sanctuary-politicians-despite-being-charge
+title: DHS release: SANCTUARY INSANITY: DHS Deports Illegal Alien Released by Illinois Sanctuary Politicians Despite Being Charged with Aggravated Assault
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/02/sanctuary-insanity-dhs-deports-illegal-alien-released-illinois-sanctuary
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 2 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: SANCTUARY INSANITY: DHS Deports Illegal Alien Released by Illinois Sanctuary Politicians Despite Being Charged with Aggravated Assault
+
+*U.S. Department of Homeland Security, 2026-12-02. Original: <https://www.dhs.gov/news/2026/12/02/sanctuary-insanity-dhs-deports-illegal-alien-released-illinois-sanctuary>*
+
+DHS said a sheriff's department in Cook County, Illinois, arrested an Ecuadorian national on 15 November on a charge of aggravated assault with a deadly weapon and released him without honouring an ICE detainer, and that Customs and Border Protection officers intercepted him at Chicago O'Hare airport on 27 November and deported him the same day.
+
+DHS said he had entered the country in 2023 and received a final order of removal in September 2026. It used the release to criticise Illinois's sanctuary policies and listed other cases from the state; the charge is an allegation, and the characterisations are DHS's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-sexual-predators.md · ID: IS-NEWS-2026-12-02-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-MURDERERS-PEDOPHILES-AND-SEXUAL-PREDATORS =====
+
+```yaml
+id: IS-NEWS-2026-12-02-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-MURDERERS-PEDOPHILES-AND-SEXUAL-PREDATORS
+slug: 2026-12-02-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-sexual-predators
+title: DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/02/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 2 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators
+
+*U.S. Department of Homeland Security, 2026-12-02. Original: <https://www.dhs.gov/news/2026/12/02/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators>*
+
+DHS listed five people ICE arrested on 1 December 2026, from Mexico (three), Australia and the Dominican Republic. DHS said their prior convictions include manslaughter in New York, aggravated sexual battery of a child in Virginia, criminal sexual conduct in Minnesota, drug and smuggling offences in Texas, and conspiracy to defraud in New Jersey.
+
+The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-former-interpol-presidents-wife-asks-the-police-organisation-to-demand-proof-of-life-from-china-as-its-general-assembly.md · ID: IS-NEWS-2026-12-02-FORMER-INTERPOL-PRESIDENTS-WIFE-ASKS-THE-POLICE-ORGANISATION-TO-DEMAND-PROOF-OF-LIFE-FROM-CHINA-AS-ITS-GENERAL-ASSEMBLY =====
+
+```yaml
+id: IS-NEWS-2026-12-02-FORMER-INTERPOL-PRESIDENTS-WIFE-ASKS-THE-POLICE-ORGANISATION-TO-DEMAND-PROOF-OF-LIFE-FROM-CHINA-AS-ITS-GENERAL-ASSEMBLY
+slug: 2026-12-02-former-interpol-presidents-wife-asks-the-police-organisation-to-demand-proof-of-life-from-china-as-its-general-assembly
+title: Former Interpol president's wife asks the police organisation to demand proof of life from China, as its general assembly meets in Hong Kong
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: The Associated Press (via WKMG ClickOrlando)
+source_type: News
+issuing_office: 
+url: https://www.clickorlando.com/news/world/2026/12/03/only-on-ap-wife-of-jailed-interpol-president-urges-police-body-to-demand-proof-of-life-from-china/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 3 Dec 2026; AP report carried by a syndication partner; title in our own words, no names
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Former Interpol president's wife asks the police organisation to demand proof of life from China, as its general assembly meets in Hong Kong
+
+*The Associated Press (via WKMG ClickOrlando), 2026-12-02. Original: <https://www.clickorlando.com/news/world/2026/12/03/only-on-ap-wife-of-jailed-interpol-president-urges-police-body-to-demand-proof-of-life-from-china/>*
+
+The Associated Press reports that the wife of a former Interpol president, who disappeared on a trip to China in 2018 and was later sentenced there for bribery, wrote to Interpol's leaders asking them to demand proof of his health and whereabouts and to open an outside inquiry into how the organisation handled his case.
+
+According to AP, she says he is innocent and that his prosecution was political, and wrote that holding the general assembly in Hong Kong sends a troubling message to people facing transnational repression. Interpol and China's foreign and justice ministries did not respond to AP's questions, the report says.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-japans-parliament-passes-a-law-letting-police-remotely-analyse-data-on-phones-used-by-fluid-criminal-groups-under-a-judg.md · ID: IS-NEWS-2026-12-02-JAPANS-PARLIAMENT-PASSES-A-LAW-LETTING-POLICE-REMOTELY-ANALYSE-DATA-ON-PHONES-USED-BY-FLUID-CRIMINAL-GROUPS-UNDER-A-JUDG =====
+
+```yaml
+id: IS-NEWS-2026-12-02-JAPANS-PARLIAMENT-PASSES-A-LAW-LETTING-POLICE-REMOTELY-ANALYSE-DATA-ON-PHONES-USED-BY-FLUID-CRIMINAL-GROUPS-UNDER-A-JUDG
+slug: 2026-12-02-japans-parliament-passes-a-law-letting-police-remotely-analyse-data-on-phones-used-by-fluid-criminal-groups-under-a-judg
+title: Japan's parliament passes a law letting police remotely analyse data on phones used by fluid criminal groups, under a judge's warrant
+title_original: 匿流スマホの遠隔解析可能に　犯罪抑止、改正法成立
+title_language: Japanese
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Tokyo Shimbun (Kyodo News)
+source_type: News
+issuing_office: 
+url: https://www.tokyo-np.co.jp/article/532169
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Japan
+stage: 
+related: 
+summary_status: draft
+found_via: Japanese-language search, 3 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Japan's parliament passes a law letting police remotely analyse data on phones used by fluid criminal groups, under a judge's warrant
+
+*Tokyo Shimbun (Kyodo News), 2026-12-02. Original, in Japanese: <https://www.tokyo-np.co.jp/article/532169>. Title translated from the Japanese.*
+
+Kyodo News, carried by Tokyo Shimbun, reports that the House of Councillors passed an amendment to the Police Duties Execution Act on 2 December allowing police to remotely analyse data stored on smartphones and similar devices used by loosely organised criminal groups, which often communicate through encrypted apps.
+
+According to the report, police must first obtain a judge's warrant, must delete information outside its scope and must in principle notify the people targeted afterwards; the government is considering reporting the number of cases to the Diet. The law takes effect within six months of promulgation, Kyodo says. (Summary translated from the Japanese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-polands-prosecutor-general-tells-parliament-the-spyware-investigation-has-44-injured-parties-and-nine-suspects-as-the-pr.md · ID: IS-NEWS-2026-12-02-POLANDS-PROSECUTOR-GENERAL-TELLS-PARLIAMENT-THE-SPYWARE-INVESTIGATION-HAS-44-INJURED-PARTIES-AND-NINE-SUSPECTS-AS-THE-PR =====
+
+```yaml
+id: IS-NEWS-2026-12-02-POLANDS-PROSECUTOR-GENERAL-TELLS-PARLIAMENT-THE-SPYWARE-INVESTIGATION-HAS-44-INJURED-PARTIES-AND-NINE-SUSPECTS-AS-THE-PR
+slug: 2026-12-02-polands-prosecutor-general-tells-parliament-the-spyware-investigation-has-44-injured-parties-and-nine-suspects-as-the-pr
+title: Poland's prosecutor general tells parliament the spyware investigation has 44 injured parties and nine suspects, as the prime minister says he, his family and his lawyer were surveilled
+title_original: Tusk o Pegasusie: „Polską przez lata rządziła zorganizowana grupa przestępcza”
+title_language: Polish
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Euronews Polska
+source_type: News
+issuing_office: 
+url: https://pl.euronews.com/2026/12/02/tusk-o-pegasusie-polska-przez-lata-rzadzila-zorganizowana-grupa-przestepcza
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Poland
+stage: 
+related: 
+summary_status: draft
+found_via: Polish-language search, 3 Dec 2026; follows the 1 Dec item on the Sejm's closed session; title translated and reworded without personal names
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Poland's prosecutor general tells parliament the spyware investigation has 44 injured parties and nine suspects, as the prime minister says he, his family and his lawyer were surveilled
+
+*Euronews Polska, 2026-12-02. Original, in Polish: <https://pl.euronews.com/2026/12/02/tusk-o-pegasusie-polska-przez-lata-rzadzila-zorganizowana-grupa-przestepcza>. Title translated from the Polish.*
+
+Euronews Polska reports that Poland's prosecutor general told a Sejm debate on 2 December that the investigation into the state's use of the Pegasus spyware has 44 injured parties and nine suspects, among them former heads of the anti-corruption bureau, the internal security agency and military counter-intelligence. A former deputy justice minister was indicted in October 2025 over 25 million złoty from the Justice Fund used to buy the tool, the report says.
+
+According to Euronews, the prime minister wrote that the findings confirm that the previous government's services surveilled opposition figures including himself, his family and his lawyer, and that the tool's vendor had full access to the data collected. The parliamentary inquiry sent 11 notifications to prosecutors and heard 236 witnesses, the outlet says.
+
+Former ruling-party figures quoted by Euronews deny that anyone was surveilled unlawfully and say every operation had court approval. Everyone charged is presumed innocent. (Summary translated from the Polish.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-relatives-of-belarusians-abroad-receive-calls-from-people-presenting-as-security-officials-urging-emigrants-to-visit-emb.md · ID: IS-NEWS-2026-12-02-RELATIVES-OF-BELARUSIANS-ABROAD-RECEIVE-CALLS-FROM-PEOPLE-PRESENTING-AS-SECURITY-OFFICIALS-URGING-EMIGRANTS-TO-VISIT-EMB =====
+
+```yaml
+id: IS-NEWS-2026-12-02-RELATIVES-OF-BELARUSIANS-ABROAD-RECEIVE-CALLS-FROM-PEOPLE-PRESENTING-AS-SECURITY-OFFICIALS-URGING-EMIGRANTS-TO-VISIT-EMB
+slug: 2026-12-02-relatives-of-belarusians-abroad-receive-calls-from-people-presenting-as-security-officials-urging-emigrants-to-visit-emb
+title: Relatives of Belarusians abroad receive calls from people presenting as security officials, urging emigrants to visit embassies for an amnesty, an exile outlet reports
+title_original: Беларусам за рубежом предлагают прийти в посольства якобы ради амнистии. Почему не стоит этого делать
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Zerkalo (exile media)
+source_type: News
+issuing_office: 
+url: https://news.zerkalo.io/life/141797.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Belarus
+stage: 
+related: 
+summary_status: draft
+found_via: Russian-language search (Belarus exile media), 3 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Relatives of Belarusians abroad receive calls from people presenting as security officials, urging emigrants to visit embassies for an amnesty, an exile outlet reports
+
+*Zerkalo (exile media), 2026-12-02. Original, in Russian: <https://news.zerkalo.io/life/141797.html>. Title translated from the Russian.*
+
+Zerkalo reports that relatives of Belarusian emigrants are being phoned by people who say they are security officials, asking where the emigrants are and saying they are on amnesty lists and can collect papers at embassies.
+
+According to the outlet, the exiled opposition's office says it received several near-identical reports on 2 December alone and that the calls may serve to gather information; its legal adviser says such a call is not an amnesty and does not end a prosecution. Zerkalo notes that the amnesty bill submitted on 26 November excludes people convicted of "extremist" offences. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-uk-counter-terrorism-police-arrest-two-people-on-suspicion-of-assisting-irans-intelligence-services-a-persian-language-o.md · ID: IS-NEWS-2026-12-02-UK-COUNTER-TERRORISM-POLICE-ARREST-TWO-PEOPLE-ON-SUSPICION-OF-ASSISTING-IRANS-INTELLIGENCE-SERVICES-A-PERSIAN-LANGUAGE-O =====
+
+```yaml
+id: IS-NEWS-2026-12-02-UK-COUNTER-TERRORISM-POLICE-ARREST-TWO-PEOPLE-ON-SUSPICION-OF-ASSISTING-IRANS-INTELLIGENCE-SERVICES-A-PERSIAN-LANGUAGE-O
+slug: 2026-12-02-uk-counter-terrorism-police-arrest-two-people-on-suspicion-of-assisting-irans-intelligence-services-a-persian-language-o
+title: UK counter-terrorism police arrest two people on suspicion of assisting Iran's intelligence services, a Persian-language outlet reports
+title_original: پلیس بریتانیا ۲ نفر را به‌اتهام همکاری با دستگاه‌های اطلاعاتی جمهوری اسلامی بازداشت کرد
+title_language: Persian
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Iran International (Persian service, based abroad)
+source_type: News
+issuing_office: 
+url: https://www.iranintl.com/202612021281
+archived_url: 
+industry: 
+event: Espionage & foreign agents
+country: United Kingdom
+stage: 
+related: 
+summary_status: draft
+found_via: Persian-language search, 3 Dec 2026; also reported by EFE in Spanish; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# UK counter-terrorism police arrest two people on suspicion of assisting Iran's intelligence services, a Persian-language outlet reports
+
+*Iran International (Persian service, based abroad), 2026-12-02. Original, in Persian: <https://www.iranintl.com/202612021281>. Title translated from the Persian.*
+
+Iran International reports, citing a Metropolitan Police statement, that counter-terrorism officers arrested a 45-year-old man and a 28-year-old woman in Borehamwood, north of London, on 2 December under section 3 of the National Security Act 2023, on suspicion of assisting a foreign intelligence service, which police named as Iran's.
+
+According to the report, police said there is no direct or imminent threat to the public and that the arrests are not linked to other recent investigations. No one has been charged, and both are presumed innocent. (Summary translated from the Persian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-02-ukraines-prosecutors-open-criminal-proceedings-over-alleged-obstruction-of-an-independent-outlets-journalists-who-say-th.md · ID: IS-NEWS-2026-12-02-UKRAINES-PROSECUTORS-OPEN-CRIMINAL-PROCEEDINGS-OVER-ALLEGED-OBSTRUCTION-OF-AN-INDEPENDENT-OUTLETS-JOURNALISTS-WHO-SAY-TH =====
 
 ```yaml
@@ -46099,6 +46598,289 @@ disclaimer: meta/IS_META_terms.md
 Detector Media reports that Reporters Without Borders has called for an independent investigation into surveillance and intimidation of Ukrainska Pravda's journalists, after the outlet's editor-in-chief said on 27 November that cars the newsroom links to the SBU security service had followed its reporters, alongside a coordinated discrediting campaign on Telegram.
 
 Citing the public broadcaster Suspilne, Detector Media says the Prosecutor General's Office registered criminal proceedings on 1 December over possible obstruction of journalists' work, with the national police investigating. No response from the security service is reported, and a spokesperson for a governing-party faction leader the newsroom connects to the campaign denied any contact with security-service staff about the journalists. These are allegations under investigation; no one has been charged. (Summary translated from the Ukrainian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-02-us-drug-agency-finalises-a-special-registration-that-will-let-practitioners-prescribe-controlled-medicines-by-telemedici.md · ID: IS-NEWS-2026-12-02-US-DRUG-AGENCY-FINALISES-A-SPECIAL-REGISTRATION-THAT-WILL-LET-PRACTITIONERS-PRESCRIBE-CONTROLLED-MEDICINES-BY-TELEMEDICI =====
+
+```yaml
+id: IS-NEWS-2026-12-02-US-DRUG-AGENCY-FINALISES-A-SPECIAL-REGISTRATION-THAT-WILL-LET-PRACTITIONERS-PRESCRIBE-CONTROLLED-MEDICINES-BY-TELEMEDICI
+slug: 2026-12-02-us-drug-agency-finalises-a-special-registration-that-will-let-practitioners-prescribe-controlled-medicines-by-telemedici
+title: US drug agency finalises a special registration that will let practitioners prescribe controlled medicines by telemedicine without an in-person visit, from 2027
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Drug Enforcement Administration (Federal Register)
+source_type: Official
+issuing_office: 
+url: https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations
+archived_url: 
+industry: Biotechnology & health
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Carried over from the 2 Dec run; Federal Register API, DEA documents published from 30 Nov 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US drug agency finalises a special registration that will let practitioners prescribe controlled medicines by telemedicine without an in-person visit, from 2027
+
+*Drug Enforcement Administration (Federal Register), 2026-12-02. Original: <https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations>*
+
+The Drug Enforcement Administration published a final rule on 2 December creating a special registration for prescribing controlled substances by telemedicine: one type for Schedule III to V medicines and an advanced type, for Schedule II to V, open to qualifying specialists such as psychiatrists and hospice physicians.
+
+According to the rule, it takes effect on 1 January 2027 and adds prescription, record-keeping and reporting requirements that the agency says are meant to limit diversion. The current temporary telemedicine prescribing authority stays in place until 15 August 2027, the rule says.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-us-health-statistics-agency-finds-7-7-of-adults-reported-a-diagnosis-of-adhd-in-2025-and-about-half-received-treatment-i.md · ID: IS-NEWS-2026-12-02-US-HEALTH-STATISTICS-AGENCY-FINDS-7-7-OF-ADULTS-REPORTED-A-DIAGNOSIS-OF-ADHD-IN-2025-AND-ABOUT-HALF-RECEIVED-TREATMENT-I =====
+
+```yaml
+id: IS-NEWS-2026-12-02-US-HEALTH-STATISTICS-AGENCY-FINDS-7-7-OF-ADULTS-REPORTED-A-DIAGNOSIS-OF-ADHD-IN-2025-AND-ABOUT-HALF-RECEIVED-TREATMENT-I
+slug: 2026-12-02-us-health-statistics-agency-finds-7-7-of-adults-reported-a-diagnosis-of-adhd-in-2025-and-about-half-received-treatment-i
+title: US health statistics agency finds 7.7% of adults reported a diagnosis of ADHD in 2025, and about half received treatment in the past year
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: CDC National Center for Health Statistics
+source_type: Official
+issuing_office: 
+url: https://www.cdc.gov/nchs/products/databriefs/db577.htm
+archived_url: 
+industry: Biotechnology & health
+event: Reports & statistics
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Health sources (NCHS data briefs), 3 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US health statistics agency finds 7.7% of adults reported a diagnosis of ADHD in 2025, and about half received treatment in the past year
+
+*CDC National Center for Health Statistics, 2026-12-02. Original: <https://www.cdc.gov/nchs/products/databriefs/db577.htm>*
+
+The National Center for Health Statistics reports that, in the 2025 National Health Interview Survey, 7.7% of US adults said they had been diagnosed with ADHD, ranging from 14.7% at ages 18 to 24 to 2.1% at 55 and over, and that 45.0% of adults with current ADHD were diagnosed in adulthood.
+
+According to the brief, 50.8% received any treatment in the past 12 months: 41.6% took medication and 28.9% had counselling or therapy, with women more likely than men to receive treatment. The figures are self-reported, and the brief gives no comparison with earlier years.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-white-house-release-congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law.md · ID: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-CONGRESSIONAL-BILLS-H-R-2302-H-R-2400-H-R-5254-H-R-7834-AND-H-R-8454-SIGNED-INTO-LAW =====
+
+```yaml
+id: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-CONGRESSIONAL-BILLS-H-R-2302-H-R-2400-H-R-5254-H-R-7834-AND-H-R-8454-SIGNED-INTO-LAW
+slug: 2026-12-02-white-house-release-congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law
+title: White House release: Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 3 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law
+
+*The White House, 2026-12-02. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/>*
+
+The White House said the President signed five bills into law, including land transfers in California, one of them into trust for tribes, and a bill on private events at the Gateway Arch.
+
+Among them, the White House said, is H.R. 7834, the Safe Cloud Storage Act, which limits the liability of approved cloud providers that meet cybersecurity requirements and hold law-enforcement contracts to store child sexual abuse material for investigations.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-white-house-release-first-lady-name-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace.md · ID: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-HONORS-THE-SPIRIT-OF-BLAIR-HOUSE-AND-THE-ENDURING-PURSUIT-OF-WORLD-PEACE =====
+
+```yaml
+id: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-HONORS-THE-SPIRIT-OF-BLAIR-HOUSE-AND-THE-ENDURING-PURSUIT-OF-WORLD-PEACE
+slug: 2026-12-02-white-house-release-first-lady-name-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace
+title: White House release: First Lady [name] Honors the Spirit of Blair House and the Enduring Pursuit of World Peace
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 3 Dec 2026 (decision 0052); title is the department's own, quoted, with the First Lady's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: First Lady [name] Honors the Spirit of Blair House and the Enduring Pursuit of World Peace
+
+*The White House, 2026-12-02. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/>*
+
+The White House said the First Lady spoke at a reception for the President's guest house, describing it as a setting for peace talks, including the 1978 Israel–Egypt negotiations.
+
+The release also credited her recent efforts with helping secure a six-day ceasefire in Ukraine's Kherson region; that claim is the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-white-house-release-first-lady-name-todays-acts-of-generosity-can-inspire-tomorrows-innovators.md · ID: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-TODAYS-ACTS-OF-GENEROSITY-CAN-INSPIRE-TOMORROWS-INNOVATORS =====
+
+```yaml
+id: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-TODAYS-ACTS-OF-GENEROSITY-CAN-INSPIRE-TOMORROWS-INNOVATORS
+slug: 2026-12-02-white-house-release-first-lady-name-todays-acts-of-generosity-can-inspire-tomorrows-innovators
+title: White House release: First Lady [name]: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 3 Dec 2026 (decision 0052); title is the department's own, quoted, with the First Lady's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: First Lady [name]: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators
+
+*The White House, 2026-12-02. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/>*
+
+The White House said the First Lady spoke at the Marine Corps Toys for Tots event, her sixth year with the programme, and urged Americans to give without expecting recognition.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-white-house-release-presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine.md · ID: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-PRESIDENTIAL-MESSAGE-ON-THE-203RD-ANNIVERSARY-OF-THE-MONROE-DOCTRINE =====
+
+```yaml
+id: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-PRESIDENTIAL-MESSAGE-ON-THE-203RD-ANNIVERSARY-OF-THE-MONROE-DOCTRINE
+slug: 2026-12-02-white-house-release-presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine
+title: White House release: Presidential Message on the 203rd Anniversary of the Monroe Doctrine
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 3 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Presidential Message on the 203rd Anniversary of the Monroe Doctrine
+
+*The White House, 2026-12-02. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/>*
+
+A presidential message marked the anniversary of the Monroe Doctrine, describing it as a lasting commitment against foreign interference in the Western Hemisphere.
+
+The White House cited a defence agreement on Greenland securing US basing rights, wider US access to the Panama Canal and action against drug traffickers as examples of the doctrine applied today; those descriptions are its own.
+
+
+===== FILE: news/IS_NEWS_2026-12-02-white-house-release-tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings.md · ID: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-TDS-IN-ACTION-DEMOCRAT-GOVERNORS-BLOCK-STUDENT-SCHOLARSHIPS-AND-FOSTER-KIDS-SAVINGS =====
+
+```yaml
+id: IS-NEWS-2026-12-02-WHITE-HOUSE-RELEASE-TDS-IN-ACTION-DEMOCRAT-GOVERNORS-BLOCK-STUDENT-SCHOLARSHIPS-AND-FOSTER-KIDS-SAVINGS
+slug: 2026-12-02-white-house-release-tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings
+title: White House release: TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-02
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 3 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings
+
+*The White House, 2026-12-02. Original: <https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/>*
+
+The White House said six Democratic governors have declined to take part in the federal Education Freedom Tax Credit for donations to K-12 scholarship groups, which starts on 1 January 2027, and that more states are holding back.
+
+It said only two Democratic governors have joined a related savings programme for foster children, and attributed the refusals to political opposition and teachers' unions. Those characterisations are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-taiwanese-legislators-and-scholars-call-for-security-law-changes-so-that-cross-border-intimidation-by-china-can-be-prose.md · ID: IS-NEWS-2026-12-03-TAIWANESE-LEGISLATORS-AND-SCHOLARS-CALL-FOR-SECURITY-LAW-CHANGES-SO-THAT-CROSS-BORDER-INTIMIDATION-BY-CHINA-CAN-BE-PROSE =====
+
+```yaml
+id: IS-NEWS-2026-12-03-TAIWANESE-LEGISLATORS-AND-SCHOLARS-CALL-FOR-SECURITY-LAW-CHANGES-SO-THAT-CROSS-BORDER-INTIMIDATION-BY-CHINA-CAN-BE-PROSE
+slug: 2026-12-03-taiwanese-legislators-and-scholars-call-for-security-law-changes-so-that-cross-border-intimidation-by-china-can-be-prose
+title: Taiwanese legislators and scholars call for security-law changes so that cross-border intimidation by China can be prosecuted, citing a surveillance case charged only as a data offence
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Taipei Times (with CNA)
+source_type: News
+issuing_office: 
+url: https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868796
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Taiwan
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search (Asia-Pacific), 3 Dec 2026; title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Taiwanese legislators and scholars call for security-law changes so that cross-border intimidation by China can be prosecuted, citing a surveillance case charged only as a data offence
+
+*Taipei Times (with CNA), 2026-12-03. Original: <https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868796>*
+
+The Taipei Times reports that a governing-party legislator says Taiwan's Anti-Infiltration Act and National Security Act cannot deter transnational repression, and that he has filed amendments.
+
+According to the paper, a private investigation firm hired by a Hong Kong resident to follow a legislator pleaded guilty but could be charged only under the Personal Data Protection Act, and men allegedly linked to a Hong Kong triad who assaulted a think-tank head were charged only with assault and organised-crime offences. A scholar proposed that "gray zone" actors be required to disclose their funding; no government response is reported.
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====

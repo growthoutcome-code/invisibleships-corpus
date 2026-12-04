@@ -3,7 +3,7 @@
 
 # Invisible Ships: ask questions of the archive
 
-The Invisible Ships archive is about 5,370 pages: journal entries, recordings written out as text, documents, research and news. You can give it to an AI assistant and ask it questions in plain English, the way you would ask a colleague who has read the whole file.
+The Invisible Ships archive is about 5,380 pages: journal entries, recordings written out as text, documents, research and news. You can give it to an AI assistant and ask it questions in plain English, the way you would ask a colleague who has read the whole file.
 
 This page walks you through it in six steps. You don't need any technical knowledge, and you don't need an IT department. Do them in order: the prompt and the questions only work once the files are loaded.
 
@@ -11,7 +11,7 @@ This page walks you through it in six steps. You don't need any technical knowle
 
 ## 1. What you're working with
 
-AI assistants don't read pages; they read **tokens**, small pieces of words. This archive is about **2.63M tokens**, roughly 490 tokens a page.
+AI assistants don't read pages; they read **tokens**, small pieces of words. This archive is about **2.64M tokens**, roughly 490 tokens a page.
 
 - **Every AI has a limit on how much it can read at once.** The largest read about 1 million tokens, roughly 2,000 pages, and many free chats read far less. No AI reads this whole archive in one go.
 - **So the archive can't simply be pasted into a chat.** It has to be loaded into a tool that keeps the files and searches them for each question.
@@ -27,7 +27,7 @@ AI assistants don't read pages; they read **tokens**, small pieces of words. Thi
 
 ## 3. Download
 
-**[⬇ The archive, ready for AI](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/invisible-ships-for-ai.zip)** (9 files, zipped · about 5,370 pages · 2.63M tokens)
+**[⬇ The archive, ready for AI](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/invisible-ships-for-ai.zip)** (9 files, zipped · about 5,380 pages · 2.64M tokens)
 
 Everything an AI needs: the journal in four parts, the documents, the concepts and glossary, the research and the news, one file each. Download it, then unzip it: on Windows, right-click it and choose *Extract All*; on a Mac, double-click it. You'll have a folder of nine files.
 
@@ -43,11 +43,11 @@ Everything an AI needs: the journal in four parts, the documents, the concepts a
 | [⬇ Documents](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/IS_BUNDLE_06_documents.md) | The six reference documents, section by section, and the register of the source series. | 330 | 160K |
 | [⬇ Concepts, glossary and terms](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/IS_BUNDLE_07_concepts-glossary-terms.md) | The archive's arguments and findings, both glossaries, and the terms, disclaimer and content warning. | 350 | 170K |
 | [⬇ Research: crime, public health, government cloud](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/IS_BUNDLE_08_research.md) | The research briefs and their row data (CSV). The JSON copies are in the zip for code. | 540 | 263K |
-| [⬇ News](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/IS_BUNDLE_09_news.md) | Official releases and outside reporting, one item per section, each summarised and linked. | 1,610 | 787K |
+| [⬇ News](https://github.com/growthoutcome-code/invisibleships-corpus/releases/latest/download/IS_BUNDLE_09_news.md) | Official releases and outside reporting, one item per section, each summarised and linked. | 1,630 | 801K |
 
 </details>
 
-Need every entry as its own file, for a developer or a records system? Download [the complete archive](https://github.com/growthoutcome-code/invisibleships-corpus/archive/refs/heads/main.zip) (2,856 files).
+Need every entry as its own file, for a developer or a records system? Download [the complete archive](https://github.com/growthoutcome-code/invisibleships-corpus/archive/refs/heads/main.zip) (2,877 files).
 
 ## 4. Upload
 
