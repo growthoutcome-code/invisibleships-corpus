@@ -28,7 +28,7 @@
       "path": "/data/tables/investments.json"
     },
     "litigation": {
-      "rows": 46,
+      "rows": 48,
       "path": "/data/tables/litigation.json"
     },
     "milestones": {
@@ -40,7 +40,7 @@
       "path": "/data/tables/regulations.json"
     },
     "sources": {
-      "rows": 660,
+      "rows": 665,
       "path": "/data/tables/sources.json"
     },
     "vendors": {
@@ -94,7 +94,7 @@
       "path": "/data/charts/litigation_by_vendor.json"
     },
     "litigation_register": {
-      "rows": 46,
+      "rows": 48,
       "path": "/data/charts/litigation_register.json"
     },
     "market_size_by_domain": {

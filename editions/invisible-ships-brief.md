@@ -39,9 +39,9 @@ You have been given files from the Invisible Ships archive (invisibleships.com),
 | Administrative notes | Nov 2026 (written for the site) | 1 | `bundles/IS_BUNDLE_05_*.md` |
 | Entries written for the site | 2026 (dictated, dates estimated) | 1 | `bundles/IS_BUNDLE_05_*.md` |
 | Documents |  | 242 | `bundles/IS_BUNDLE_06_*.md` |
-| Concepts, glossary, terms |  | 61 | `bundles/IS_BUNDLE_07_*.md` |
+| Concepts, glossary, terms |  | 64 | `bundles/IS_BUNDLE_07_*.md` |
 | Research |  | 55 | `bundles/IS_BUNDLE_08_*.md` |
-| News |  | 1267 | `bundles/IS_BUNDLE_09_*.md` |
+| News |  | 1293 | `bundles/IS_BUNDLE_09_*.md` |
 
 ## Recaps
 

@@ -33,7 +33,7 @@ Litigation records carry a vendor, a domain, a court and an outcome — but noth
 
 ## Evidence
 
-- litigation table: no deployment reference on any of 46 records
+- litigation table: no deployment reference on any of 48 records
 - regulations record which domains are affected, not which systems
 
 ---

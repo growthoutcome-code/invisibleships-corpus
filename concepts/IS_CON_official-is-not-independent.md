@@ -31,9 +31,9 @@ disclaimer: meta/IS_META_terms.md
 
 ## Evidence
 
-- 660 citations across 604 distinct URLs and 389 publishers
-- Tier A 323 · Tier B 285 · Tier C 52
-- 0 of 660 sources currently hold an archived copy
+- 665 citations across 609 distinct URLs and 393 publishers
+- Tier A 327 · Tier B 286 · Tier C 52
+- 0 of 665 sources currently hold an archived copy
 
 ---
 

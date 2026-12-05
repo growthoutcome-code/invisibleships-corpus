@@ -33,7 +33,7 @@ One facial-recognition company has been fined roughly €90 million by four Euro
 
 ## Evidence
 
-- Clearview AI appears in 15 of the 46 litigation records — the most of any single company
+- Clearview AI appears in 15 of the 48 litigation records — the most of any single company
 - Fines: Italy, France, Greece and the Netherlands totalling about €90.5m, plus a €5.2m penalty for non-payment
 - ICE awards recorded FY25 $9m and FY26 $3.75m
 - US settlement paid as roughly 23% of company equity, not cash

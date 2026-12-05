@@ -3,8 +3,8 @@ id: IS-BUNDLE-07-CONCEPTS-GLOSSARY-TERMS
 title: "Concepts, glossary and terms"
 collection: bundles
 doc_type: bundle
-files: 179
-approx_tokens: 165,887
+files: 182
+approx_tokens: 181,009
 contains: [concepts, glossary, glossary-site, meta]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 The archive's arguments and findings, both glossaries, and the terms, disclaimer and content warning.
 
-This file joins 179 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 182 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -25,6 +25,7 @@ This file joins 179 files from the Invisible Ships archive so it can be uploaded
 - `concepts/IS_CON_00_not-established.md` — Concepts — what this research does not establish
 - `concepts/IS_CON_00_start-here.md` — Concepts — start here
 - `concepts/IS_CON_accountability-not-wired.md` — Concept — Accountability isn't wired to deployment, even in the schema
+- `concepts/IS_CON_are-you-experiencing-these-symptoms.md` — Concept — Are you experiencing any of these symptoms?
 - `concepts/IS_CON_attack-to-force-acknowledgment.md` — Concept — An attack to force acknowledgment
 - `concepts/IS_CON_brain-cloud-interface.md` — Concept — What is a brain/cloud interface?
 - `concepts/IS_CON_can-a-machine-read-thought.md` — Concept — Can a machine read what you are thinking?
@@ -65,8 +66,10 @@ This file joins 179 files from the Invisible Ships archive so it can be uploaded
 - `concepts/IS_CON_sequence-cannot-be-proven.md` — Concept — We cannot prove which came first, the law or the system
 - `concepts/IS_CON_the-fentanyl-reversal.md` — Concept — The fentanyl reversal
 - `concepts/IS_CON_the-neurotech-bullhorn.md` — Concept — What is the neurotech bullhorn?
+- `concepts/IS_CON_unintended-transparency.md` — Concept — Unintended transparency: can anyone see inside your home, or your body?
 - `concepts/IS_CON_us-rose-against-the-trend.md` — Concept — The world's suicide rate fell. The United States' rose.
 - `concepts/IS_CON_what-can-a-household-do.md` — Concept — What can a household do to protect itself?
+- `concepts/IS_CON_what-can-neurotechnology-read.md` — Concept — What can neurotechnology read today: your sight, your imagery, your words?
 - `concepts/IS_CON_what-children-are-subject-to.md` — Concept — What are children subject to?
 - `concepts/IS_CON_what-is-happening-to-our-health.md` — Concept — What is happening to our health? What the data says
 - `concepts/IS_CON_what-is-in-the-shot.md` — Concept — Is there nanotechnology in the COVID-19 vaccines?
@@ -334,9 +337,9 @@ id: IS-CON-00-START-HERE
 title: Concepts — start here
 collection: concepts
 doc_type: section-overview
-concept_count: 55
+concept_count: 58
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1352
+word_count: 1402
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -345,14 +348,14 @@ disclaimer: meta/IS_META_terms.md
 
 *Independent research compiled from public records for informational purposes only. Not legal, medical, or investment advice. Every concept states its BASIS, its ORIGIN, its THEME and the readers it was written for. The basis tiers are ranked, and never blended inside a single concept: a reader who accepts only `documented` entries can still rely on every one of those and discard the rest without unpicking anything. `testimony` is a dated first-person report, verified by nobody, and says so on its own face wherever it appears. Causes are reported as attributed, never asserted. See `meta/IS_META_terms.md`.*
 
-**55 concepts.** Each is a self-contained file, safe to hand to
+**58 concepts.** Each is a self-contained file, safe to hand to
 an assistant on its own.
 
 ## How to read the basis label
 
 | Basis | What it means | How much weight it carries | In this archive |
 |---|---|---|---|
-| `documented` | A source, ruling or official record supports this directly. | Strongest | 33 |
+| `documented` | A source, ruling or official record supports this directly. | Strongest | 36 |
 | `structural` | This follows from what the dataset does or does not contain. | Strong, but about the data, not the world | 11 |
 | `pattern` | An observation drawn from experience, offered as an observation. | Offered as an observation, not as proof | 9 |
 | `testimony` | A dated first-person report of what the author experienced or was told. Verified by nobody. | Verified by nobody | 2 |
@@ -369,10 +372,10 @@ the archive uses it.
 |---|---|---|
 | The record and its limits | What this archive can and cannot show, and why an absence proves little. | 10 |
 | Procurement and accountability | Who buys what, and what happens when a finding lands against them. | 6 |
-| Surveillance and the person | What is collected about people who never agreed to any of it. | 8 |
-| Neurotechnology | What can actually be read from a brain, and under what conditions. | 16 |
+| Surveillance and the person | What is collected about people who never agreed to any of it. | 9 |
+| Neurotechnology | What can actually be read from a brain, and under what conditions. | 17 |
 | Coercion and control | Documented methods for controlling a person without touching them. | 7 |
-| Health outcomes | Population outcomes measured against the rest of the world. | 3 |
+| Health outcomes | Population outcomes measured against the rest of the world. | 4 |
 | Reported experience | First-person report, and what is known about experience without an external source. | 5 |
 
 ## Who each concept is written for
@@ -382,11 +385,11 @@ one. These are routes in, not walls — nothing is hidden from anybody.
 
 | Audience | Who that means | Concepts |
 |---|---|---|
-| Households and individuals | For a person who thinks something is happening to them, or to someone they live with. | 30 |
-| Law enforcement and investigators | For anyone whose job is to establish what happened and to whom. | 21 |
-| Legislators and regulators | For anyone writing or enforcing a rule about any of this. | 25 |
-| Clinicians | For anyone a frightened person is likely to reach first. | 12 |
-| Press and researchers | For anyone who has to decide whether a claim can be published. | 27 |
+| Households and individuals | For a person who thinks something is happening to them, or to someone they live with. | 33 |
+| Law enforcement and investigators | For anyone whose job is to establish what happened and to whom. | 23 |
+| Legislators and regulators | For anyone writing or enforcing a rule about any of this. | 27 |
+| Clinicians | For anyone a frightened person is likely to reach first. | 13 |
+| Press and researchers | For anyone who has to decide whether a claim can be published. | 29 |
 
 ## What this section does not establish
 
@@ -401,7 +404,7 @@ in `IS_CON_00_findings.md`, and every dated source behind them is in
 
 ## The concepts
 
-### documented (33)
+### documented (36)
 
 - **Can you record it?** `IS_CON_can-you-record-it.md` · origin: ai
 - **“Only I can hear it” is not, by itself, unusual** `IS_CON_only-you-can-hear-it.md` · origin: ai
@@ -436,6 +439,9 @@ in `IS_CON_00_findings.md`, and every dated source behind them is in
 - **Is there nanotechnology in the COVID-19 vaccines?** `IS_CON_what-is-in-the-shot.md` · origin: ai — *Not independently verified*
 - **How small is nanotechnology, and what can it do today?** `IS_CON_how-small-is-nano.md` · origin: ai — *Not independently verified*
 - **What is a brain/cloud interface?** `IS_CON_brain-cloud-interface.md` · origin: ai — *Not independently verified*
+- **Are you experiencing any of these symptoms?** `IS_CON_are-you-experiencing-these-symptoms.md` · origin: ai — *Not independently verified*
+- **What can neurotechnology read today: your sight, your imagery, your words?** `IS_CON_what-can-neurotechnology-read.md` · origin: ai — *Not independently verified*
+- **Unintended transparency: can anyone see inside your home, or your body?** `IS_CON_unintended-transparency.md` · origin: ai — *Not independently verified*
 
 ### structural (11)
 
@@ -506,8 +512,222 @@ Litigation records carry a vendor, a domain, a court and an outcome — but noth
 
 ## Evidence
 
-- litigation table: no deployment reference on any of 46 records
+- litigation table: no deployment reference on any of 48 records
 - regulations record which domains are affected, not which systems
+
+
+===== FILE: concepts/IS_CON_are-you-experiencing-these-symptoms.md · ID: IS-CON-ARE-YOU-EXPERIENCING-THESE-SYMPTOMS =====
+
+```yaml
+id: IS-CON-ARE-YOU-EXPERIENCING-THESE-SYMPTOMS
+title: Concept — Are you experiencing any of these symptoms?
+collection: concepts
+doc_type: concept
+basis: documented
+origin: ai
+theme: health
+audience: [household, clinicians, investigators]
+topics: [health-effects, technology, proposed-solutions]
+verification: unverified
+series: [home-body-mind]
+generated_by: scripts/export_concepts_md.mjs
+word_count: 2786
+author: Sean C. Harris
+copyright: © 2026 Sean C. Harris. All Rights Reserved.
+disclaimer: meta/IS_META_terms.md
+```
+# Are you experiencing any of these symptoms?
+
+*Independent research compiled from public records for informational purposes only. Not legal, medical, or investment advice. Every concept states its BASIS, its ORIGIN, its THEME and the readers it was written for. The basis tiers are ranked, and never blended inside a single concept: a reader who accepts only `documented` entries can still rely on every one of those and discard the rest without unpicking anything. `testimony` is a dated first-person report, verified by nobody, and says so on its own face wherever it appears. Causes are reported as attributed, never asserted. See `meta/IS_META_terms.md`.*
+
+**Basis: documented.** A source, ruling or official record supports this directly.  
+**Origin: ai.** Derived by AI analysis of the dataset.  
+**Theme: Health outcomes.**  
+**Written for: Households and individuals · Clinicians · Law enforcement and investigators.**
+
+**Not independently verified.**
+
+**Series: Home, body, mind: research concepts, part 1 of 3.** 1. Are you experiencing any of these symptoms? (this concept) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md)
+
+*A research concept: an assumption, tested against published research, with the rights it touches. It is not a diagnosis, and it does not say what is happening to any person.*
+
+> **If you need help now:** call 911 or go to an emergency room if you have chest pain, trouble breathing, fainting, vomiting you can't stop, or signs of dehydration (dizziness on standing, very little urine, confusion). If you are having thoughts of ending your life, or messages are pushing you toward it, call or text 988.
+
+### Working assumption
+
+*Assumption: documented technology can produce physical symptoms in a person, including ringing in the ears, nausea and vomiting, gagging, bowel urgency, changes in heart rhythm and breathing, dizziness, and sensations of touch or electric charge. It can also read signals from the brain, including the words a person intends.*
+
+### What it would require
+
+**Producing symptoms.** Every documented way of producing these symptoms with technology needs at least one of four things:
+
+- **An implant:** a stimulator with leads to a nerve, the brain, the stomach or the spine.
+- **A device on the body:** electrodes on the skin, ear clips, a coil held to the head.
+- **A scanner or array close to the head.**
+- **A source loud or strong enough to measure:** sound you or a recorder can pick up, or radio energy a meter can register.
+
+**Reading the brain** no longer requires an implant. Non-invasive systems now decode text from brain signals recorded outside the skull. They still need sensors touching or surrounding the head, and hours of that person's own recordings to train the AI.
+
+### What the research shows
+
+#### Reading brain signals without surgery
+
+Until recently, decoding words from the brain meant electrodes placed during surgery. That is no longer true.
+
+- **Meta (June 2026).** Brain2Qwerty v2 decoded the sentences people were typing from MEG recordings, made by a helmet of magnetic sensors worn outside the head. It got 61% of words right on average, and 78% for the best participant. Each of nine volunteers was recorded for about ten hours, in a magnetically shielded room.
+- **China (November 2026).** Researchers reported a comfortable scalp electrode for non-invasive brain-computer interfaces. It recorded steadily through eight hours of daily activity and reached over 94% accuracy in "mind-typing" tests. In those tests the person picks characters by looking at them on a screen, and the system reads the brain's response to what is seen.
+- **Others.** The University of Technology Sydney's EEG cap (DeWave, 2023), the University of Texas's fMRI language decoder (2023), Chinese EEG sentence decoding (2025), and wearable MEG helmets now sold commercially.
+- **What it still needs.** Sensors on or around the head, hours of the person's own data, and their cooperation. A 2026 study from Chinese universities found that older EEG-to-text results were inflated: the AI produced fluent text even from random noise. No published method reads the brain from a distance, or without sensors at the head.
+
+This matters here because some people experience symptoms alongside unconsented communication that seems to respond to their thoughts. The research shows that reading brain signals without an implant is real. It also shows exactly what that reading requires, and that is something a person can check for.
+
+#### Ringing in the ears, and sounds no one else hears
+
+- **Technology that can produce it.** Long-range acoustic devices ([LRAD](/glossary/long-range-acoustic-device)): bystanders and protesters reported pain, [tinnitus](/glossary/tinnitus), nausea and permanent hearing loss in court records from Pittsburgh (2009) and New York (2014). Both cases were settled. Pulsed microwave energy can be heard as clicks or buzzing (the [microwave auditory effect](/glossary/microwave-auditory-effect)); reviews conclude it needs intense pulses and large, obvious equipment. Transcranial magnetic stimulation (TMS) lists tinnitus and hearing effects among its side effects.
+- **Other causes a clinician will check.** Noise exposure, ear infection or wax, the jaw joint (TMJ) and teeth grinding at night, sleep disruption (research links it to worse tinnitus at night and early morning), medications and blood pressure.
+
+#### Nausea, vomiting, dry heaving, reflux
+
+- **Technology that can produce it.** Vagus nerve stimulation (VNS) lists nausea among its side effects. Gastric electrical stimulators act directly on the stomach; the FDA documents adverse events for the Enterra device. Stimulation of the balance nerves and TMS can cause nausea. Infrasound and ultrasound exposure are reviewed for dizziness and nausea.
+- **Other causes a clinician will check.** Cyclic vomiting syndrome (2024 American Gastroenterological Association guidance), reflux, stress acting on the gut through the fight-or-flight response, infection and medications.
+
+#### Sinus drainage, gagging, throat and voice changes
+
+- **Technology that can produce it.** VNS. The stimulator sits on the vagus nerve in the neck, next to the nerve that controls the voice box. Hoarseness, cough, throat tightness and shortness of breath are its most common side effects, and they happen when the device fires.
+- **Other causes a clinician will check.** Laryngopharyngeal reflux (stomach acid reaching the throat), allergies, post-nasal drip and anxiety.
+
+#### Abdominal pain and bowel urgency
+
+- **Technology that can produce it.** Sacral nerve stimulators, implanted near the base of the spine, act on bowel and bladder control. Gastric stimulation affects gut movement.
+- **Other causes a clinician will check.** Irritable bowel syndrome, infection, food intolerance and stress. A "nervous stomach" is a recognised stress response.
+
+#### Abnormal heart rhythm, breathing difficulty
+
+- **Technology that can produce it.** VNS can slow the heart. Devices go on the left side partly because the right vagus nerve has more influence on the heart's natural pacemaker. VNS can also affect breathing during sleep.
+- **Other causes a clinician will check.** Heart rhythm disorders, thyroid problems, dehydration and lost salts (vomiting can cause both), panic attacks and sleep apnoea.
+
+#### Dizziness, pressure in the head
+
+- **Technology that can produce it.** Galvanic vestibular stimulation (electrodes behind the ears), TMS, and infrasound at high levels.
+- **Other causes a clinician will check.** Inner-ear problems, low blood pressure, dehydration and migraine.
+
+#### Touch, pain or electric charge without a visible cause
+
+- **Technology that can produce it.** Direct nerve or skin stimulation, which needs electrodes or an implant. Research also shows the brain can produce real-feeling touch with no device at all: body-ownership experiments create "phantom touch", and after an amputation most people still feel the missing limb (see [phantom sensations](/glossary/phantom-sensations)).
+- **Other causes a clinician will check.** Nerve compression, neuropathy (including from diabetes or a vitamin deficiency), anxiety and migraine aura.
+
+#### Havana syndrome (anomalous health incidents)
+
+- Since 2016, US diplomats and officials have reported sudden sounds and pressure, followed by dizziness and pain.
+- **NIH (2024)** found no evidence of brain injury on imaging, and said the symptoms are real.
+- **The US intelligence assessment (January 2025)** judged a foreign adversary very unlikely to be responsible in most cases; two agencies judged it possible in some.
+- **2026.** In January a device obtained by a US agency was reported. In June the Director of National Intelligence criticised earlier analyses. In July the first HAVANA Act payments were reported, under an office renamed for "directed energy bio-effects". In December two authors published a book arguing for a [directed-energy](/glossary/directed-energy) cause.
+- The US government has not publicly named a cause. A crowd-control microwave weapon concept (MEDUSA) was proposed in 2008 and never fielded.
+
+#### Could a vaccine have delivered a device?
+
+- The published ingredient lists for the Moderna, Pfizer and Johnson & Johnson COVID-19 vaccines contain no electronics, metals or sensors.
+- The mRNA vaccines use [lipid nanoparticles](/glossary/lipid-nanoparticle), which carry the instructions and then break down. The Johnson & Johnson vaccine used a weakened carrier virus; its US authorisation was withdrawn at the company's request in 2023.
+- Injectable electronics are real research devices: a mesh injected directly into the brain ([injectable mesh electronics](/glossary/injectable-mesh-electronics)), and cell-electronics hybrids that travel to the brain and are then powered by a focused outside source. None is given by an injection in the arm, and none works without an outside power or recording system.
+
+### Where this leaves the assumption
+
+**Supported only under conditions.**
+
+- Documented technology can produce each of these symptoms. Every documented case needs an implant, a device on the body, a nearby scanner or array, or a source loud or strong enough to measure.
+- Reading brain signals, including decoding text, no longer requires an implant. It does require sensors at the head and the person's own training data.
+- Common medical causes produce the same symptoms, so both possibilities deserve to be checked.
+
+### In closing
+
+These symptoms are real, whatever their cause. The research has moved quickly: brain signals can now be decoded into text without surgery. So the useful question is less "is it technology?" than "what would each explanation leave behind?" Implants show on an X-ray. Head-worn sensors and scanners are physical equipment. Sound leaves a recording, radio energy leaves a meter reading, and medical causes leave test results. Collecting that evidence protects you either way.
+
+**What you can do**
+
+- Keep a symptom log: the time, the place, what came before, and what eases it.
+- Ask for tests that are also records: an audiogram, an ECG, bloodwork for dehydration and electrolytes, and an X-ray or CT if you are concerned about an implant.
+- Record your surroundings: an audio recorder that captures high frequencies (96 kHz), and a peak-hold RF meter.
+- Note whether symptoms change in another location.
+- Bring this page to your doctor, and describe everything you are experiencing.
+
+### Rights this touches
+
+| | Reach | In plain words |
+|---|---|---|
+| **Your body** | Directly | Any device that stimulates nerves, the brain or organs touches your bodily integrity and needs your informed consent. |
+| **Your mind** | Partly | Where symptoms come with communication that seems to respond to thoughts, mental integrity is touched. |
+| **Your home** | Partly | Equipment producing symptoms from outside a home would raise the same questions as seeing into it. |
+
+- **Your body.** United States: the Fourteenth Amendment protects bodily integrity (*Rochin v. California*, 1952; settled). An intrusion into the body is a search under the Fourth Amendment (*Schmerber v. California*, 1966; settled). Research on people needs informed consent (the Common Rule; settled). International: no medical or scientific experimentation without free consent (ICCPR Article 7; settled), and a right to physical and mental integrity (EU Charter Article 3; settled).
+- **Your mind.** Chile's constitution protects mental integrity in relation to neurotechnology (2021; settled in Chile). UNESCO's 2025 recommendation on the ethics of neurotechnology (guidance).
+- **Your home.** Whether directing energy into a home counts as a search has not been decided by a court (open). See [Unintended transparency](/concepts/unintended-transparency).
+
+*This is general information about rights, not legal advice. Laws differ by country and state and change over time. See [Neurorights and the law](/neurorights).*
+
+**To share:** *Research concept: technology can cause these symptoms, and brain signals can now be decoded into text without surgery. Every documented case still needs equipment on or near the body. Get checked for both.*
+
+## What this does not answer
+
+- Whether directing energy into a home is a Fourth Amendment search has not been decided by any court.
+- No public source names the cause of the anomalous health incidents reported since 2016.
+
+## References
+
+- [Meta AI, Brain2Qwerty v2 (June 2026)](https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/)
+- [Meta AI, Brain2Qwerty v1 (February 2025)](https://ai.meta.com/research/publications/brain-to-text-decoding-a-non-invasive-approach-via-typing)
+- [The Star (from SCMP), China's all-day non-invasive electrode (10 November 2026)](https://www.thestar.com.my/tech/tech-news/2026/11/10/chinas-comfortable-brain-reading-device-achieves-94-mind-typing-accuracy-in-day-long-use)
+- [University of Technology Sydney, DeWave (2023)](https://www.uts.edu.au/news/tech-design/portable-non-invasive-mind-reading-ai-turns-thoughts-text)
+- [Nature Neuroscience, semantic language decoding from fMRI (2023)](https://www.nature.com/articles/s41593-023-01304-9)
+- [Chinese EEG sentence decoding (arXiv 2506.00854)](https://arxiv.org/abs/2506.00854)
+- [ACL 2026, Is EEG-to-Text Feasible in Real-World Scenarios?](https://aclanthology.org/2026.acl-long.61.pdf)
+- [AANS, Vagus nerve stimulation](https://www.aans.org/patients/conditions-treatments/vagus-nerve-stimulation/)
+- [MedlinePlus, Vagus nerve stimulation](https://medlineplus.gov/ency/article/007854.htm)
+- [Review: vagus nerve stimulation and the heart](https://pmc.ncbi.nlm.nih.gov/articles/PMC9093220/)
+- [Vagus nerve anatomy and physiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC3400480/)
+- [Complications of implanted VNS](https://pmc.ncbi.nlm.nih.gov/articles/PMC11671402/)
+- [FDA, Enterra gastric electrical stimulator](https://www.fda.gov/media/107336/download)
+- [Gastric plus sacral nerve stimulation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5098804/)
+- [Electroceuticals in gastrointestinal disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC10102147/)
+- [TMS safety guidelines (Rossi et al., 2021)](https://pubmed.ncbi.nlm.nih.gov/33243615/)
+- [TMS adverse events in the FDA MAUDE database (2026)](https://www.psychiatrist.com/jcp/postmarketing-transcranial-magnetic-stimulation-maude-database-adverse-events-advancements/)
+- [Mayo Clinic, Deep brain stimulation](https://www.mayoclinic.org/tests-procedures/deep-brain-stimulation/about/pac-20384562)
+- [Noisy vestibular stimulation (review)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5874010/)
+- [Phantom touch (Petkova and Ehrsson, 2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2734169/)
+- [University of Cambridge, the brain's body map after amputation (2025)](https://www.cam.ac.uk/research/news/gone-but-not-forgotten-brains-map-of-the-body-remains-unchanged-after-amputation)
+- [ACLU of Pennsylvania, LRAD lawsuit, Pittsburgh (2011)](https://www.aclupa.org/?p=8362)
+- [Edrei v. Bratton, 2d Cir. (2018)](https://law.justia.com/cases/federal/appellate-courts/ca2/17-2065/17-2065-2018-06-13.html)
+- [Review: infrasound, ultrasound and RF effects on hearing and balance](https://pmc.ncbi.nlm.nih.gov/articles/PMC7199630/)
+- [Foster et al. (2021), Can the microwave auditory effect be weaponized?](https://pmc.ncbi.nlm.nih.gov/articles/PMC8733248/)
+- [IEEE Spectrum on MEDUSA (2008)](https://spectrum.ieee.org/why-microwave-auditory-effect-crowdcontrol-gun-wont-work)
+- [NIH, Havana syndrome studies (March 2024)](https://www.nih.gov/news-events/news-releases/nih-studies-find-severe-symptoms-havana-syndrome-no-evidence-mri-detectable-brain-injury-or-biological-abnormalities)
+- [ODNI, updated assessment of anomalous health incidents (January 2025)](https://dni.gov/index.php/newsroom/reports-publications/reports-publications-2025/4043-updated-assessment-ahi-dec2024)
+- [CBS News, device obtained by the US government (January 2026)](https://www.cbsnews.com/news/device-havana-syndrome-obtained-by-u-s-government)
+- [Washington Times, DNI review of earlier analyses (June 2026)](https://m.washingtontimes.com/news/2026/jun/12/dni-rebukes-faulty-intelligence-analyses-havana-syndrome/)
+- [DefenseScoop, first HAVANA Act payments (July 2026)](https://defensescoop.com/2026/07/13/havana-syndrome-payments-directed-energy-bio-effects/)
+- [NPR, Havana syndrome authors interview (December 2026)](https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies)
+- [American Gastroenterological Association, cyclic vomiting syndrome (2024)](https://pubmed.ncbi.nlm.nih.gov/39023502/)
+- [Cleveland Clinic, stress nausea](https://health.clevelandclinic.org/what-is-stress-nausea-and-how-to-deal-with-it)
+- [Cleveland Clinic, stress and the bowel](https://health.clevelandclinic.org/how-to-stop-nervous-poops)
+- [Tinnitus and sleep (polysomnography study)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10138791/)
+- [CDC, Moderna vaccine ingredients](https://stacks.cdc.gov/view/cdc/118404/cdc_118404_DS1.pdf)
+- [CDC, Pfizer-BioNTech vaccine ingredients](https://stacks.cdc.gov/view/cdc/118235/cdc_118235_DS1.pdf)
+- [CDC, Johnson & Johnson (Janssen) vaccine ingredients](https://stacks.cdc.gov/view/cdc/117733/cdc_117733_DS1.pdf)
+- [FDA, Janssen COVID-19 vaccine authorisation revoked (2023)](https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/janssen-covid-19-vaccine)
+- [Harvard Gazette, syringe-injectable electronics (2015)](https://news.harvard.edu/gazette/story/2015/06/injectable-electronics-promise-sharper-view-of-brain/)
+- [MIT News, circulatronics (2025)](https://news.mit.edu/2025/new-therapeutic-brain-implants-defy-surgery-need-1105)
+- [Rochin v. California (1952)](https://www.law.cornell.edu/supremecourt/text/342/165)
+- [Schmerber v. California (1966)](https://www.law.cornell.edu/supremecourt/text/384/757)
+- [HHS, the Common Rule (45 CFR 46)](https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html)
+- [International Covenant on Civil and Political Rights](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)
+- [EU Charter of Fundamental Rights](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT)
+- [Chile, Law 21.383 (2021 constitutional amendment)](https://www.bcn.cl/leychile/navegar?idNorma=1166983)
+- [UNESCO, recommendation on the ethics of neurotechnology (November 2025)](https://unesco.org.uk/news/unesco-adopts-first-global-framework-on-neurotechnology-ethics)
+
+*Sources are cited for what each one reports. Research results show what a system did in a laboratory, with the equipment and consent described; they do not show that any system is being used on any person. Court rulings are cited for what the court decided; "open" marks a question no court has settled.*
+
+## Scope
+
+This research concept reports published research and decided law. It is not medical or legal advice, it does not diagnose anyone, and it does not establish that any technology is being used on any person.
 
 
 ===== FILE: concepts/IS_CON_attack-to-force-acknowledgment.md · ID: IS-CON-ATTACK-TO-FORCE-ACKNOWLEDGMENT =====
@@ -1897,7 +2117,7 @@ One facial-recognition company has been fined roughly €90 million by four Euro
 
 ## Evidence
 
-- Clearview AI appears in 15 of the 46 litigation records — the most of any single company
+- Clearview AI appears in 15 of the 48 litigation records — the most of any single company
 - Fines: Italy, France, Greece and the Netherlands totalling about €90.5m, plus a €5.2m penalty for non-payment
 - ICE awards recorded FY25 $9m and FY26 $3.75m
 - US settlement paid as roughly 23% of company equity, not cash
@@ -2805,9 +3025,9 @@ disclaimer: meta/IS_META_terms.md
 
 ## Evidence
 
-- 660 citations across 604 distinct URLs and 389 publishers
-- Tier A 323 · Tier B 285 · Tier C 52
-- 0 of 660 sources currently hold an archived copy
+- 665 citations across 609 distinct URLs and 393 publishers
+- Tier A 327 · Tier B 286 · Tier C 52
+- 0 of 665 sources currently hold an archived copy
 
 
 ===== FILE: concepts/IS_CON_only-you-can-hear-it.md · ID: IS-CON-ONLY-YOU-CAN-HEAR-IT =====
@@ -3856,6 +4076,149 @@ That is not a dead end. The mechanism the sources DO support is cheaper and clos
 Every statement attributed to the bullhorn on this page is unverified testimony. This archive makes no finding that any device delivered speech to anyone, and no finding about events in any conflict. See How to read this archive.
 
 
+===== FILE: concepts/IS_CON_unintended-transparency.md · ID: IS-CON-UNINTENDED-TRANSPARENCY =====
+
+```yaml
+id: IS-CON-UNINTENDED-TRANSPARENCY
+title: Concept — Unintended transparency: can anyone see inside your home, or your body?
+collection: concepts
+doc_type: concept
+basis: documented
+origin: ai
+theme: surveillance
+audience: [household, policy, investigators, press]
+topics: [surveillance, technology, law-government]
+verification: unverified
+series: [home-body-mind]
+generated_by: scripts/export_concepts_md.mjs
+word_count: 2145
+author: Sean C. Harris
+copyright: © 2026 Sean C. Harris. All Rights Reserved.
+disclaimer: meta/IS_META_terms.md
+```
+# Unintended transparency: can anyone see inside your home, or your body?
+
+*Independent research compiled from public records for informational purposes only. Not legal, medical, or investment advice. Every concept states its BASIS, its ORIGIN, its THEME and the readers it was written for. The basis tiers are ranked, and never blended inside a single concept: a reader who accepts only `documented` entries can still rely on every one of those and discard the rest without unpicking anything. `testimony` is a dated first-person report, verified by nobody, and says so on its own face wherever it appears. Causes are reported as attributed, never asserted. See `meta/IS_META_terms.md`.*
+
+**Basis: documented.** A source, ruling or official record supports this directly.  
+**Origin: ai.** Derived by AI analysis of the dataset.  
+**Theme: Surveillance and the person.**  
+**Written for: Households and individuals · Legislators and regulators · Law enforcement and investigators · Press and researchers.**
+
+**Not independently verified.**
+
+**Series: Home, body, mind: research concepts, part 3 of 3.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. Unintended transparency: can anyone see inside your home, or your body? (this concept)
+
+*A research concept: an assumption, tested against published research, with the rights it touches.*
+
+### Working assumption
+
+*Assumption: radio-frequency (RF) energy, such as Wi-Fi, radar, microwave or other [non-ionizing radiation](/glossary/non-ionizing-radiation), can be used to see inside a person's home and body, continuously, without their knowledge, and that the brain can be read the same way.*
+
+### What it would require
+
+- **A transmitter and a receiver near the building.** RF sensing works like echolocation. A device sends radio waves; they bounce off walls, furniture and people; a receiver measures the echoes; and software turns the echoes into position, movement or shape.
+- **Wavelengths that pass through walls.** Wi-Fi frequencies (2.4 to 6 GHz) and some radar bands pass through wood, drywall, brick and concrete. Metal blocks them. Higher frequencies (millimetre waves, as in airport body scanners) give sharper detail but do not pass through walls well.
+- **Being close.** Echoes weaken very quickly with distance. Through-wall systems work at tens of metres, not from orbit.
+- **AI trained on examples,** to turn coarse echoes into a picture. The result is a stick figure, an outline or a heatmap, not a photograph.
+
+### What the research shows
+
+- **Radio can see people through walls.** MIT's RF-Capture (2015) recovered a coarse human figure through a wall. MIT's RF-Pose (2018) estimated body posture through walls, using Wi-Fi-frequency signals that pass through walls and reflect off the body; the same group built 3D skeletons from radio, and measured breathing and heart rate from reflected signals. Carnegie Mellon's DensePose From WiFi reconstructed body shape and pose from ordinary Wi-Fi routers. All of these need dedicated or modified equipment nearby. The researchers describe medical uses, such as monitoring older people at home.
+- **Police have used through-wall radar.** In 2015, reporting showed that US agencies, including the FBI and the US Marshals Service, used a handheld radar called the Range-R. It detects movement, including breathing, through walls from about 50 feet away. About 200 units were sold to roughly 50 agencies. In *United States v. Denson* (2014), the federal appeals court in Denver warned that warrantless use of such a tool on homes raises grave Fourth Amendment questions, and did not decide them.
+- **Sensing is being built into Wi-Fi itself.** The IEEE 802.11bf amendment standardises "WLAN sensing": using the Wi-Fi devices already in a home to detect presence and movement without cameras, for home security, energy management and care of older people.
+- **Reading the brain without surgery.** Decoding words from brain signals no longer needs an implant, and several organisations in different countries now do it. Meta (United States, with Spain's Basque Center on Cognition, Brain and Language) decoded the sentences people were typing from MEG recordings in June 2026: 61% of words right on average, and 78% for the best participant. In China, researchers reported a comfortable all-day scalp electrode in November 2026 that reached over 94% accuracy in visual mind-typing (choosing characters by looking at them). Chinese universities have also decoded whole sentences from EEG caps. Australia's University of Technology Sydney turned EEG-cap signals into text in 2023, and the University of Texas recovered the gist of continuous language from fMRI scans the same year.
+- **What that decoding needs.** Every one of these systems records the brain with sensors touching or surrounding the head: an electrode cap, a magnetic-sensor helmet in a shielded room, or an MRI scanner. Each needs hours of that person's own recordings to train the AI, and their cooperation. Radio carries the data only after it has been recorded at the scalp. No published method reads brain signals through a wall or from a distance (see [What can neurotechnology read today?](/concepts/what-can-neurotechnology-read)).
+- **Inside the body.** Medical imaging sees inside the body only with large equipment on the spot: MRI, CT and ultrasound. Airport millimetre-wave scanners show the body's surface under clothing, at close range. No published RF method images internal organs from outside a building.
+- **Satellites.** Satellites connect phones (Starlink and AST SpaceMobile in the US; Tiantong and Qianfan in China), take optical and radar images of the ground, and locate transmitting radios and phones. One radar-satellite operator states that its radar cannot see through buildings. No published satellite capability sees inside a home or a body.
+- **Communication and sensing.** The same radio waves that carry calls and data can be used to sense. Communication needs a receiver: a phone, a router or a radio. Sensing needs a transmitter and a receiver near the scene. Both leave physical equipment that can be found.
+
+### Where this leaves the assumption
+
+**Supported only under conditions.**
+
+- Seeing *people* inside a home through walls is real: presence, movement, posture, breathing and coarse 3D outlines. Police have used it.
+- It needs equipment within tens of metres, and it produces coarse shapes, not photographs.
+- Seeing inside the body needs medical equipment on the spot.
+- Reading brain signals, including decoding text, no longer needs surgery, but it needs sensors on the head and the person's own training data. It cannot be done through a wall.
+- **Not supported:** the version where this happens from space, or invisibly from far away. No published system does either.
+
+### In closing
+
+The transparency is real, and it is close by. Walls no longer guarantee privacy from radio sensing, and the law has noticed: in 2001 the US Supreme Court held that using technology to learn what goes on inside a home is a search that needs a warrant. That ruling is the strongest protection a reader has. The practical defences are physical: know what transmits in and around your home, and know that metal blocks radio.
+
+**What you can do**
+
+- List the transmitters in your home: router, smart speakers, mesh nodes, smart meters. Check their settings for "motion" or "presence" sensing.
+- Use an RF meter to look for unexpected transmitters close to your walls ([electromagnetic field](/glossary/electromagnetic-field)).
+- Notice whether anything changes in another location, or with the router switched off.
+- If you believe through-wall surveillance is being used on you, a civil rights or privacy organisation can explain the options.
+
+### Rights this touches
+
+| | Reach | In plain words |
+|---|---|---|
+| **Your home** | Directly | Technology that reveals what goes on inside a home is treated as a search. |
+| **Your body** | Partly | Radio sensing through walls can detect breathing and heart rate without touching anyone. |
+| **Your mind** | Partly | Brain signals can now be decoded into text without surgery, but only with sensors on the head. Radio sensing through walls reads movement and shape, not thought. |
+
+- **Your home.** United States: *Kyllo v. United States* (2001) requires a warrant for sense-enhancing technology aimed at a home (settled for thermal imaging). Through-wall radar was flagged as raising grave Fourth Amendment questions (*United States v. Denson*, 2014; open). International: respect for private life and the home (European Convention on Human Rights Article 8; EU Charter Article 7; ICCPR Article 17; settled). Canada's Supreme Court reached the opposite view on thermal imaging (*R. v. Tessling*, 2004).
+- **Your body.** *Carpenter v. United States* (2018) protects records that reveal the intimate details of a life (settled for phone location). Whether that reaches vital signs sensed through a wall is undecided (open).
+- **Your mind.** United States: freedom of thought is the foundation of the First Amendment (*Stanley v. Georgia*, 1969; settled as a principle). Colorado and California protect neural data as sensitive personal information (2024; settled). International: the right to hold thoughts without interference is absolute (ICCPR Article 18; settled). Chile's constitution protects brain activity (2021; settled in Chile).
+
+*This is general information about rights, not legal advice. Laws differ by country and state and change over time. See [Neurorights and the law](/neurorights).*
+
+**To share:** *Research concept: radio can detect people, their movement and their breathing through walls, using equipment close by. Brain signals can now be decoded into text without surgery, but only with sensors on the head. Satellites can't see inside homes. In the US, using such technology on a home without a warrant raises Fourth Amendment questions.*
+
+## What this does not answer
+
+- Whether warrantless through-wall radar on a home violates the Fourth Amendment has not been decided (United States v. Denson, 2014).
+- Whether privacy protections for location records reach vital signs sensed through a wall is undecided.
+
+## References
+
+- [MIT CSAIL, RF-Pose: through-wall human pose estimation (2018)](https://rfpose.csail.mit.edu/)
+- [MIT News, Artificial intelligence senses people through walls (2018)](https://news.mit.edu/2018/artificial-intelligence-senses-people-through-walls-0612)
+- [MIT, RF-Capture: capturing the human figure through a wall (2015)](https://dspace.mit.edu/entities/publication/ad61f01e-7f58-4391-a4b0-7fc2e08ea9c0)
+- [MIT, Adib PhD thesis: silhouettes, breathing and heart rate through walls](https://www.mit.edu/~fadel/papers/Fadel_PhD.pdf)
+- [Carnegie Mellon, DensePose From WiFi](https://arxiv.org/abs/2301.00250)
+- [IEEE, 802.11bf WLAN sensing](https://standards.ieee.org/beyond-standards/ieee-802-11bf-aims-to-enable-a-new-application-of-wlan-technology-wlan-sensing)
+- [NIST, IEEE 802.11bf and Wi-Fi sensing](https://www.nist.gov/node/1742991)
+- [US patent 7034746, millimetre-wave imaging limits](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7034746)
+- [NPR, New tools let police see inside people's homes (2015)](https://www.npr.org/sections/thetwo-way/2015/01/21/378851217/new-tools-let-police-see-inside-peoples-homes)
+- [USA Today, New police radars can 'see' inside homes (2015)](https://www.usatoday.com/story/news/2015/01/19/police-radar-see-through-walls/22007615)
+- [United States v. Denson, 10th Cir. (2014)](https://www.ca10.uscourts.gov/sites/ca10/files/opinions/01019362755.pdf)
+- [Meta AI, Brain2Qwerty v2: decoding typed sentences from MEG (June 2026)](https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/)
+- [The Star (from SCMP), China's all-day non-invasive electrode (10 November 2026)](https://www.thestar.com.my/tech/tech-news/2026/11/10/chinas-comfortable-brain-reading-device-achieves-94-mind-typing-accuracy-in-day-long-use)
+- [Chinese EEG sentence decoding (arXiv 2506.00854)](https://arxiv.org/abs/2506.00854)
+- [University of Technology Sydney, DeWave (2023)](https://www.uts.edu.au/news/tech-design/portable-non-invasive-mind-reading-ai-turns-thoughts-text)
+- [Nature Neuroscience, semantic language decoding from fMRI (2023)](https://www.nature.com/articles/s41593-023-01304-9)
+- [ACL 2026, Is EEG-to-Text Feasible in Real-World Scenarios?](https://aclanthology.org/2026.acl-long.61.pdf)
+- [Stanley v. Georgia (1969)](https://www.law.cornell.edu/supremecourt/text/394/557)
+- [Colorado HB24-1058, neural data](https://leg.colorado.gov/bills/hb24-1058)
+- [Chile, Law 21.383 (2021 constitutional amendment)](https://www.bcn.cl/leychile/navegar?idNorma=1166983)
+- [Capella Space, No, SAR can't see through buildings](https://capellaspace.com/no-sar-cant-see-through-buildings)
+- [CSIS, No Place to Hide: China's geosynchronous surveillance (2024)](https://www.csis.org/analysis/no-place-hide-look-chinas-geosynchronous-surveillance-capabilities)
+- [Broadband Breakfast, Ookla tests of satellite-to-phone service (November 2026)](https://broadbandbreakfast.com/starlinks-direct-to-phone-service-a-coverage-lifeline-not-yet-a-cellular-replacement/)
+- [FCC, next-generation satellite constellation approved (January 2026)](https://docs.fcc.gov/public/attachments/DOC-417881A1.pdf)
+- [The Space Review, Yaogan-30/31 signals satellites](https://thespacereview.com/article/4831/1)
+- [European Commission, IRIS² (August 2026)](https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en)
+- [National Reconnaissance Office, proliferated architecture (April 2026)](https://www.nro.gov/news-media-featured-stories/news-media-archive/News-Article/Article/4457615/nros-proliferated-architecture-exceeding-expectations-pddnro-tells-space-sympos/)
+- [ISED Canada, interference to audio equipment](https://www.ised-isde.canada.ca/site/spectrum-management-telecommunications/en/node/2343)
+- [Kyllo v. United States (2001)](https://www.law.cornell.edu/supremecourt/text/99-8508)
+- [Carpenter v. United States (2018)](https://www.supremecourt.gov/opinions/17pdf/16-402_h315.pdf)
+- [European Convention on Human Rights](https://www.echr.coe.int/documents/d/echr/convention_ENG)
+- [EU Charter of Fundamental Rights](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT)
+- [International Covenant on Civil and Political Rights](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)
+- [R. v. Tessling, Supreme Court of Canada (2004)](https://scc-csc.lexum.com/scc-csc/scc-csc/en/item/2183/index.do)
+
+*Sources are cited for what each one reports. Research results show what a system did in a laboratory, with the equipment and consent described; they do not show that any system is being used on any person. Court rulings are cited for what the court decided; "open" marks a question no court has settled.*
+
+## Scope
+
+This research concept reports published research and decided law. It does not establish that any home or person is being observed.
+
+
 ===== FILE: concepts/IS_CON_us-rose-against-the-trend.md · ID: IS-CON-US-ROSE-AGAINST-THE-TREND =====
 
 ```yaml
@@ -4032,6 +4395,138 @@ That's why the conversation has to happen early, and keep happening.
 ## Scope
 
 This concept is the author's observation and guidance. Its families are illustrations, not real people. It is not medical, legal or psychological advice, and it does not diagnose anyone.
+
+
+===== FILE: concepts/IS_CON_what-can-neurotechnology-read.md · ID: IS-CON-WHAT-CAN-NEUROTECHNOLOGY-READ =====
+
+```yaml
+id: IS-CON-WHAT-CAN-NEUROTECHNOLOGY-READ
+title: Concept — What can neurotechnology read today: your sight, your imagery, your words?
+collection: concepts
+doc_type: concept
+basis: documented
+origin: ai
+theme: neurotech
+audience: [household, policy, press]
+topics: [technology, surveillance, law-government]
+verification: unverified
+series: [home-body-mind]
+generated_by: scripts/export_concepts_md.mjs
+word_count: 1407
+author: Sean C. Harris
+copyright: © 2026 Sean C. Harris. All Rights Reserved.
+disclaimer: meta/IS_META_terms.md
+```
+# What can neurotechnology read today: your sight, your imagery, your words?
+
+*Independent research compiled from public records for informational purposes only. Not legal, medical, or investment advice. Every concept states its BASIS, its ORIGIN, its THEME and the readers it was written for. The basis tiers are ranked, and never blended inside a single concept: a reader who accepts only `documented` entries can still rely on every one of those and discard the rest without unpicking anything. `testimony` is a dated first-person report, verified by nobody, and says so on its own face wherever it appears. Causes are reported as attributed, never asserted. See `meta/IS_META_terms.md`.*
+
+**Basis: documented.** A source, ruling or official record supports this directly.  
+**Origin: ai.** Derived by AI analysis of the dataset.  
+**Theme: Neurotechnology.**  
+**Written for: Households and individuals · Legislators and regulators · Press and researchers.**
+
+**Not independently verified.**
+
+**Series: Home, body, mind: research concepts, part 2 of 3.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. What can neurotechnology read today: your sight, your imagery, your words? (this concept) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md)
+
+*A research concept: an assumption, tested against published research, with the rights it touches.*
+
+### Working assumption
+
+*Assumption: technology can read what a person sees, what they imagine, and the words they intend.*
+
+### What it would require
+
+Brain activity produces tiny electrical voltages, magnetic fields far weaker than Earth's, and changes in blood flow. All of them have to be measured **at the head**.
+
+| Method | Measures | Equipment | Distance |
+|---|---|---|---|
+| EEG | Voltage on the scalp | Electrode cap | Touching |
+| MEG | Magnetic field | Sensor helmet, in a magnetically shielded room | Millimetres to centimetres |
+| fMRI | Blood oxygen | MRI scanner | Inside the magnet |
+| Implanted electrodes | Neuron activity directly | Surgery | On or in the brain |
+
+The signals fade steeply with distance. Wireless headsets use radio only to send the data after it has been recorded at the scalp. Decoding also needs **hours of that person's own recordings**, paired with what they were seeing, reading or typing, to train an AI model.
+
+### What the research shows
+
+- **Sight.** MindEye2 (2024) reconstructs approximate images of what people viewed from fMRI scans, with about an hour of a new person's data. A 2026 study reported by MIT Technology Review did similar reconstruction. MindDiffuser (2026) applied the methods to EEG and MEG.
+- **Imagery.** MIRAGE (2026) reconstructed images that people *imagined*, from scanner data.
+- **Words.** Meta's Brain2Qwerty v2 (June 2026) decoded typed sentences from MEG: 61% of words correct on average, and 78% at best, with nine volunteers recorded for about ten hours each. In China (November 2026), an all-day scalp electrode reached over 94% accuracy in visual mind-typing (choosing characters by looking at them) and recorded steadily through eight hours of daily activity. The University of Technology Sydney's DeWave (2023) turned EEG-cap signals into text during silent reading, with modest accuracy. The University of Texas (2023) recovered the gist of continuous language from fMRI, only with the person's cooperation.
+- **Implanted systems.** In China, two systems decode Mandarin speech using electrodes implanted in people with epilepsy: INSIDE with Huashan Hospital (2025), and NeuroXess (2025).
+- **A reality check.** A 2026 study from Chinese universities (ACL 2026) found that, on the field's main benchmark, earlier EEG-to-text models scored about as well on random noise as on real brain data. The fluent text came from the language model, not the brain. On better data, EEG carried weak but real language information.
+- **Where it is heading.** Wearable MEG helmets (Cerca Magnetics, with sensors from QuSpin), all-day scalp electrodes (China), and ultrasound through the skull (Bridge Neurotech).
+- **Putting images in** is a separate problem. Visual prostheses, such as Neuralink's Blindsight, need a brain implant.
+
+### Where this leaves the assumption
+
+**Supported only under conditions.**
+
+- Approximate reconstructions of sight, imagined images and intended words are real and improving ([neural decoding](/glossary/neural-decoding)).
+- Every published method needs sensors on or around the head (or an implant), hours of the person's own recordings, and their cooperation.
+- No published method reads a brain at a distance, or covertly.
+- The output is an AI approximation, not a camera feed or a transcript.
+
+### In closing
+
+Mental privacy is moving from a laboratory question to an everyday one as the sensors become wearable. The protection is the same as the requirement: brain data starts at a sensor you can see, and a growing number of places treat it as sensitive in law ([neural privacy](/glossary/neural-privacy)). Know what you are wearing, what it records, and who receives the data.
+
+**What you can do**
+
+- Read the data terms of any headband, earbud or wellness device that measures brain activity.
+- Ask what is stored, and where.
+- Learn your rights: see [Neurorights and the law](/neurorights).
+
+### Rights this touches
+
+| | Reach | In plain words |
+|---|---|---|
+| **Your mind** | Directly | Decoding sight, imagery or words reads the most private thing a person has. |
+| **Your body** | Partly | Every published decoder needs sensors on or in the head, so consent to the device is the first protection. |
+| **Your home** | Not touched | No published method reads a brain through walls or from a distance. |
+
+- **Your mind.** United States: freedom of thought is the foundation of the First Amendment (*Stanley v. Georgia*, 1969; settled as a principle). Whether decoded brain data can be compelled under the Fifth Amendment is undecided (open). Colorado and California protect neural data as sensitive personal information (2024; settled; see the [Colorado Privacy Act](/glossary/colorado-privacy-act)). International: the right to hold thoughts without interference is absolute (ICCPR Article 18; settled). Chile's constitution protects brain activity (2021), and its Supreme Court ordered neural data deleted (2023; settled in Chile). UNESCO's 2025 recommendation (guidance).
+- **Your body.** Informed consent to any device placed on or in the body (settled).
+
+*This is general information about rights, not legal advice. Laws differ by country and state and change over time. See [Neurorights and the law](/neurorights).*
+
+**To share:** *Research concept: AI can approximate what a person sees, imagines or types, but only with sensors on the head, hours of their own data and their cooperation. No remote method is published.*
+
+## What this does not answer
+
+- Whether decoded brain data counts as testimony under the US Fifth Amendment has not been decided.
+
+## References
+
+- [MindEye2 (2024)](https://arxiv.org/abs/2403.11207)
+- [MindEye (2023)](https://arxiv.org/abs/2305.18274)
+- [MIT Technology Review, AI reconstructs what you're looking at (1 October 2026)](https://www.technologyreview.com/2026/10/01/1145588/ai-mind-reading-reconstructs-what-youre-looking-at/)
+- [MIRAGE (2026)](https://arxiv.org/abs/2605.17198)
+- [MindDiffuser (2026)](https://arxiv.org/abs/2606.00121)
+- [Meta AI, Brain2Qwerty v2 (June 2026)](https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/)
+- [The Star (from SCMP), China's all-day non-invasive electrode (10 November 2026)](https://www.thestar.com.my/tech/tech-news/2026/11/10/chinas-comfortable-brain-reading-device-achieves-94-mind-typing-accuracy-in-day-long-use)
+- [University of Technology Sydney, DeWave (2023)](https://www.uts.edu.au/news/tech-design/portable-non-invasive-mind-reading-ai-turns-thoughts-text)
+- [Nature Neuroscience, semantic language decoding from fMRI (2023)](https://www.nature.com/articles/s41593-023-01304-9)
+- [ACL 2026, Is EEG-to-Text Feasible in Real-World Scenarios?](https://aclanthology.org/2026.acl-long.61.pdf)
+- [Chinese EEG sentence decoding (arXiv 2506.00854)](https://arxiv.org/abs/2506.00854)
+- [Xinhua, implanted Mandarin speech decoding, Shanghai (July 2025)](https://en.people.cn/n3/2025/0718/c90000-20342258.html)
+- [Xinhua, implanted Mandarin speech decoding, NeuroXess (January 2025)](https://en.people.cn/n3/2025/0103/c90000-20261633.html)
+- [University of Nottingham, Cerca Magnetics wearable MEG](https://www.nottingham.ac.uk/physics/news/school-spin-out-company-signals-quantum-leap-for-brain-imaging.aspx)
+- [Physics World, wearable MEG](https://physicsworld.com/a/wearable-scanner-measures-brain-function-in-people-on-the-move/)
+- [Blindsight readiness questions (November 2026)](https://drug-dev.com/?p=150615)
+- [Stanley v. Georgia (1969)](https://www.law.cornell.edu/supremecourt/text/394/557)
+- [Colorado HB24-1058, neural data](https://leg.colorado.gov/bills/hb24-1058)
+- [California SB 1223, neural data](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB1223)
+- [Chile, Law 21.383 (2021 constitutional amendment)](https://www.bcn.cl/leychile/navegar?idNorma=1166983)
+- [International Covenant on Civil and Political Rights](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)
+- [UNESCO, recommendation on the ethics of neurotechnology (November 2025)](https://unesco.org.uk/news/unesco-adopts-first-global-framework-on-neurotechnology-ethics)
+
+*Sources are cited for what each one reports. Research results show what a system did in a laboratory, with the equipment and consent described; they do not show that any system is being used on any person. Court rulings are cited for what the court decided; "open" marks a question no court has settled.*
+
+## Scope
+
+This research concept reports published research and law. It does not establish that any person's brain activity has been read without their knowledge.
 
 
 ===== FILE: concepts/IS_CON_what-children-are-subject-to.md · ID: IS-CON-WHAT-CHILDREN-ARE-SUBJECT-TO =====
@@ -4340,7 +4835,7 @@ topics: [harassment, speculation, technology, euthanization, obedience-coercion,
 verification: unverified
 series: [hearing-something-no-one-else-hears]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 887
+word_count: 2805
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -4364,6 +4859,64 @@ Your house is not haunted, and that is a finding rather than a reassurance. In 2
 
 The published work stands on its own. Blanke's experiment ran on thirty healthy participants; roughly a third spontaneously reported someone behind them, some reported several, and a pooled analysis across twenty-five such experiments has since been published. When the reproduction was simultaneous, participants felt themselves touching their own back; when it was delayed, the brain could no longer attribute the touch to the person's own movement and resolved the conflict by generating somebody else. Of thirty healthy participants, roughly a third spontaneously reported feeling someone behind them, touching them. Some reported several people. Two found it distressing enough to ask that the experiment stop. A pooled analysis across twenty-five such experiments has since been published. The direction of that finding is the point. The presence was not detected. It was manufactured by the participant's own nervous system out of a half-second timing error, with nobody there. Other findings converge. Sleep paralysis produces felt presence, chest pressure and an inability to move, and the cross-cultural literature records the same physiology interpreted as demons, witches, spirits or visitors depending on where the sleeper grew up. And when researchers tested the best-known claim that electromagnetic fields induce a sensed presence, it failed to replicate: Granqvist and colleagues reported in 2005 that the experiences tracked suggestibility rather than the fields. None of this establishes the cause of any particular person's experience. What it establishes is that vivid, specific, frightening presence and touch require no external source at all — and that anyone trying to work out what is happening to them deserves to know the brain does this unaided before concluding that something is being done to them.
 
+### The author's question: are people doing this from homes and offices?
+
+*This section is the author's account and his hypothesis. It is testimony, verified by nobody, and it names no person or organisation. Read it under the [Critical Disclaimer](/disclaimer).*
+
+**Are people working from homes, offices or studios connecting themselves to others for a harmful purpose: to pressure people into accepting so-called "assistance" that would end their life?**
+
+In the author's account, it can take three forms.
+
+- **The simplest.** At least two people are in a room. One is the "host", who is connected to a person on what the author calls a euthanization list. That person begins to experience the host's physical sensations, and possibly the host's eyesight, whether asleep or awake. Someone walks around the host and asks, simply, "Do you need assistance?" They may shine a pen-sized flashlight at the host, and the connected person sees the light. In the author's account, any reaction marks the person, and the pressure continues until they accept "assistance".
+- **A point-of-view scene during sleep.** The connected person sees through someone else's eyes while asleep. A scripted scene is played to frighten and immobilise them, and it ends with the host being pinned down on a bed. The connected person feels pinned down, and is then asked to accept assistance. In the author's account, accepting would end their life. He describes this as provocateur tradecraft: meant to drive a person to seek help from the people doing it, or out into the street looking for help.
+- **A staged haunting.** The connected person sees video through someone else's eyes, such as computer-generated footsteps pressing into a carpet and coming toward them, which is only a person watching a screen. Scratching and other sounds are played very loudly in a studio, because in the author's account sounds arrive much quieter than they were made. Sensations are felt too: something crawling on the skin, or the image of something walking through the living room. Often not a word is said.
+- **The person at the monitor.** In the author's account, an office worker using [Zersetzung-type tactics](/glossary/zersetzung-tactics) knows that their eyesight is being passed to the connected person, and chooses what is on their screen. Outside a haunting, that can be explicit or degrading images meant to discredit the person, including images of the person themselves in private moments ([psychological smothering](/glossary/psychological-smothering)). In a haunting, it can be the face of a ghost or a malevolent creature, shown on the monitor so the connected person sees it, combined with [phantom sensations](/glossary/phantom-sensations) such as the feeling of being gnawed on. The aim, in his account, is terror strong enough that the person answers the false offer of "assistance". He says this is common, and that one detail gives it away: both things show up, the image and the monitor, and sometimes the person sitting at it. In a first experience, before a person has had time and exposure, they may not notice the monitor at all, because they are overwhelmed by the horror of what is being suggested.
+
+**How a person is identified.** In the author's account, these exercises are not only meant to frighten. They are meant to find out who responds, and that identification is the start of the pressure.
+
+- **A prompt to act.** Someone walking outside experiences a suggestion such as "Aren't you thirsty? Why don't you take a drink?" If they take a drink, in the author's account, that response identifies them, and someone close by (he calls this person an "usher", like an usher at a cinema, perhaps a block away) is already observing them.
+- **A prompt to open the door.** "Open your back door for the spirit world" is a statement the author has experienced many times. In his account, a person who opens the door because they feel friendly toward the spirit world may lose their life.
+- **A test of the connection.** Two people work together. One sits in a chair as the host, connected to the person. The other, the facilitator, pokes at the host's face with brushes or toothpicks. If the connected person swats at their own face or scratches it, in the author's account, that tells the facilitator the connection is working. From there, more people, and what he describes as weapons development and experimentation, can be brought in.
+- **The home as the setting.** With the observation technology available today, the author says, a person's own home becomes the ideal place to pressure them.
+
+In the author's words: "There's nothing friendly about it."
+
+In the author's view, what looks like a haunting is a person in a studio somewhere, at home or overseas, trying to force someone to accept "assistance". In his words: "Your house is not haunted. I assure you, you're dealing with human beings."
+
+### What published research says about it
+
+- **Linking two brains is real, in a laboratory, with equipment on both heads.** In the first human brain-to-brain interface (2013), one person's intention was read with an EEG cap and delivered to a second person through a magnetic coil (TMS) held to the head. In BrainNet (2019), two people's decisions were sent over the internet to a third person's brain by TMS over the visual cortex, which the receiver saw as flashes of light. Every participant consented, wore the equipment, and knew the experiment was running.
+- **Feeling another body is real, with a headset.** Body-swap experiments made participants feel another person's body as their own, through cameras and goggles showing that person's point of view ([phantom sensations](/glossary/phantom-sensations)).
+- **Seeing what another person sees** can be approximately reconstructed from brain scans, and putting images into the brain needs an implant (see [What can neurotechnology read today?](/concepts/what-can-neurotechnology-read)).
+- **Being pinned down while asleep, with a presence in the room,** is exactly what sleep paralysis produces, with no source at all (above).
+- **A sound loud enough to hear** can be recorded by a phone or an audio recorder in the room.
+- No published system delivers another person's sight, sounds or sensations to someone at a distance, without equipment on their head and without their knowledge (see [Are you experiencing any of these symptoms?](/concepts/are-you-experiencing-these-symptoms)).
+
+### What it would take from a distance
+
+Research programmes have set out to build exactly the kind of link described here: reading one brain and writing to another, without surgery. Here is what they need.
+
+- **A wearable headset on each person.** In 2018 the US Defense Advanced Research Projects Agency (DARPA) began its Next-Generation Nonsurgical Neurotechnology programme (N3), funding six teams to read from and write to the brain through the skull, using light, ultrasound, and magnetic and electric fields. Every design is a device worn on the head.
+- **Brain cells made to respond.** Rice University's N3 project, MOANA, aimed to decode what one person sees from their visual cortex and recreate it in another person's brain in under a twentieth of a second, first to help blind patients. Its plan used light to read through the skull and magnetic signals to write, and the writing needs brain cells altered by gene therapy, delivered by a viral vector, so that they respond. Another N3 team (Battelle) used magnetic nanoparticles delivered into the body, steered by an external headset.
+- **Hours of each person's own data,** to decode and encode their particular brain (see [What can neurotechnology read today?](/concepts/what-can-neurotechnology-read)).
+- **A way to observe the person,** which radio sensing through walls can partly provide: presence, movement and breathing, from equipment within tens of metres (see [Unintended transparency](/concepts/unintended-transparency)).
+- **A way to make sound reach them.** The one documented way radio energy is heard directly, the microwave auditory effect, needs intense pulses from large equipment nearby. Otherwise, sound needs a speaker or a device in the room, which a recorder can pick up.
+
+No public report has been found of these programmes demonstrating a link between two people's brains in humans, at a distance, or without a headset. The published record shows the goal, and it shows the requirements: something on the head, often something in the brain, and the person's own data.
+
+### Where this leaves the question
+
+**Untested.** The parts exist separately in published research, each with visible equipment and consent, and a military research programme has set out to build a nonsurgical brain-to-brain link. No public source shows them combined, at a distance, on a person who does not know. Nothing here establishes what is happening to any particular person.
+
+### If this is happening to you
+
+- Do not accept "assistance", and do not agree to anything.
+- Do not go outside to look for anyone, and do not open the door.
+- You don't have to act on a suggestion to drink, to touch your face, or to open a door. Notice it, write it down, and carry on with what you were doing.
+- Write down the time and what you experienced, and record audio in the room.
+- If someone tries to get in, call 911. If you are having thoughts of ending your life, or messages are pushing you toward it, call or text 988.
+- A medical evaluation protects you either way. Sleep paralysis, sleep disorders and other common causes can be ruled in or out.
+
 ## Evidence
 
 - Blanke et al., Current Biology, 6 November 2014: robotically induced presence hallucination in 30 healthy participants; ~1 in 3 spontaneously reported someone behind them touching them; some reported several; two asked to stop
@@ -4371,12 +4924,18 @@ The published work stands on its own. Blanke's experiment ran on thirty healthy 
 - A pooled analysis across 25 presence-hallucination induction experiments has since been published
 - Sleep paralysis: felt presence, chest pressure and atonia, interpreted cross-culturally as demons, witches, spirits or visitors
 - Granqvist et al., 2005: sensed presence and mystical experience predicted by suggestibility, not by transcranial weak complex magnetic fields — a failed replication of the best-known EM claim
+- Rao et al., 2013–2014: the first human brain-to-brain interface; EEG on the sender, TMS on the receiver, both consenting and wearing the equipment
+- Jiang et al., BrainNet, Scientific Reports, 2019: three-person brain-to-brain interface; decisions delivered to the receiver as flashes of light by TMS over the visual cortex
+- Petkova and Ehrsson, 2008: body-swap illusion through cameras and head-mounted displays showing another person's point of view
+- DARPA N3, from 2018: six teams funded to read and write the brain without surgery, each with a wearable device
+- Rice University MOANA (N3, 2019): aimed to transfer visual perception between two brains in under 50 ms, using a headset and gene therapy to make neurons respond to magnetic signals
 
 ## What this does not answer
 
 - This does not establish the cause of any particular experience, including the author's.
 - A mechanism that requires no external agent does not prove that no external agent exists in a given case. It removes the necessity, not the possibility.
 - The Granqvist result concerns weak transcranial fields under laboratory conditions. It does not speak to every claim about electromagnetic exposure.
+- Whether the separate parts described in published brain-to-brain research could be combined and used at a distance, without equipment or consent, is untested; no public source shows it.
 
 ## References
 
@@ -4384,12 +4943,23 @@ The published work stands on its own. Blanke's experiment ran on thirty healthy 
 - [Does the explanation itself do harm?](/concepts#explanation-is-part-of-the-harm)
 - [What would it actually take to do this without consent?](/concepts#what-it-would-take)
 - [Ghost illusion created in the lab — Blanke lab (EPFL)](https://www.eurekalert.org/news-releases/889913)
+- [BrainNet: a multi-person brain-to-brain interface (Scientific Reports, 2019)](https://www.nature.com/articles/s41598-019-41895-7)
+- [A direct brain-to-brain interface in humans (Rao et al., PLoS One, 2014)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111332)
+- [If I were you: body swapping (Petkova and Ehrsson, 2008)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2585011/)
+- [DARPA, Next-Generation Nonsurgical Neurotechnology (N3) programme](https://www.darpa.mil/research/programs/next-generation-nonsurgical-neurotechnology)
+- [DARPA, Six paths to the nonsurgical future of brain-machine interfaces (May 2019)](https://www.darpa.mil/news/2019/nonsurgical-brain-machine-interfaces)
+- [Rice University, Feds fund creation of headset for high-speed brain link (MOANA, 2019)](https://news.rice.edu/news/2019/feds-fund-creation-headset-high-speed-brain-link)
+- [Rice University, Brain-to-brain communication demo receives DARPA funding (2021)](https://news.rice.edu/news/2021/brain-brain-communication-demo-receives-darpa-funding)
+- [Foster et al. (2021), Can the microwave auditory effect be weaponized?](https://pmc.ncbi.nlm.nih.gov/articles/PMC8733248/)
+- [Unintended transparency: can anyone see inside your home, or your body?](/concepts/unintended-transparency)
+- [Are you experiencing any of these symptoms?](/concepts/are-you-experiencing-these-symptoms)
+- [What can neurotechnology read today?](/concepts/what-can-neurotechnology-read)
 
-*The glossary entry defines a term used on this site and is not independent evidence. The two linked concepts are the companion arguments: one on what an explanation costs, one on where documented capability stops.*
+*The glossary entry defines a term used on this site and is not independent evidence. The linked concepts are the companion arguments. The brain-to-brain and body-swap studies are cited for what they did in a laboratory, with consent and visible equipment; the DARPA and Rice sources are cited for the published goals and methods of a research programme. None of them is connected to anything described in this record, and no claim is made about the researchers, the agency or their institutions.*
 
 ## Scope
 
-This concept reports published neuroscience. It does not establish the cause of any individual's experience, and it does not assert that any reported experience was internally generated.
+This concept reports published neuroscience and the author's account, labelled as testimony. It does not establish the cause of any individual's experience, it does not assert that any reported experience was internally generated, and it makes no claim against any person or organisation.
 
 
 ===== FILE: concepts/IS_CON_who-owns-neural-data.md · ID: IS-CON-WHO-OWNS-NEURAL-DATA =====

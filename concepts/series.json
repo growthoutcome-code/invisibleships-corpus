@@ -2,6 +2,16 @@
   "about": "Concept series for invisibleships.com/concepts, in the order they appear on the page. Each series lists its concepts in reading order. A concept can be in more than one series. This file is the only place series are defined; lib/concepts.ts, the download and Supabase are generated from it (scripts/apply_concept_series.py).",
   "series": [
     {
+      "key": "home-body-mind",
+      "name": "Home, body, mind: research concepts",
+      "description": "Assumptions tested against published research: what technology can reach in your home, your body and your mind, what it needs to do it, and the rights each one touches.",
+      "concepts": [
+        "are-you-experiencing-these-symptoms",
+        "what-can-neurotechnology-read",
+        "unintended-transparency"
+      ]
+    },
+    {
       "key": "telepathic-communication",
       "name": "Telepathic communication",
       "description": "The author's hypothesis of a telepathic communication system, and of how a person might use it.",

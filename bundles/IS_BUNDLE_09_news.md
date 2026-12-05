@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1266
-approx_tokens: 731,066
+files: 1292
+approx_tokens: 745,397
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,13 +15,14 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1266 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1292 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
 ## Contents
 
 - `news/README-news.md`
+- `news/IS_NEWS_2011-09-21-bystander-sues-city-of-pittsburgh-over-pain-and-hearing-loss-caused-by-lrad.md` — Bystander Sues City of Pittsburgh Over Pain and Hearing Loss Caused by Use of Long Range Acoustic Device at G-20 Protest
 - `news/IS_NEWS_2011-09-28-former-guard-charged-with-attempting-to-communicate-national.md` — Former Guard Charged with Attempting to Communicate National Defense Information to People's Republic of China
 - `news/IS_NEWS_2013-01-30-nestle-found-liable-over-spying-on-ngo.md` — Nestle found liable over spying on NGO
 - `news/IS_NEWS_2014-11-06-a-robot-induces-a-felt-presence-blanke.md` — A robot induces a felt presence (Blanke)
@@ -29,6 +30,7 @@ This file joins 1266 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2016-11-29-ibm-blamed-for-australian-census-website-crash.md` — IBM blamed for Australian census website crash
 - `news/IS_NEWS_2017-03-16-microsoft-azure-govt-cloud-gets-fedramp-high-ato-from-va.md` — Microsoft Azure Govt Cloud Gets FedRAMP High ATO From VA
 - `news/IS_NEWS_2017-06-22-virginia-man-arrested-and-charged-with-espionage.md` — Virginia Man Arrested and Charged With Espionage
+- `news/IS_NEWS_2018-06-13-second-circuit-gets-loud-with-nypd-on-sound-cannons.md` — Second Circuit Gets Loud With NYPD on Sound Cannons
 - `news/IS_NEWS_2018-07-16-russian-national-charged-in-conspiracy-to-act-as-an-agent-of.md` — Russian National Charged in Conspiracy to Act as an Agent of the Russian Federation Within the United States
 - `news/IS_NEWS_2018-09-25-chinese-national-arrested-for-allegedly-acting-within-the.md` — Chinese National Arrested for Allegedly Acting Within the United States as an Illegal Agent of the People's Republic of China
 - `news/IS_NEWS_2018-10-10-chinese-intelligence-officer-charged-with-economic-espionage.md` — Chinese Intelligence Officer Charged with Economic Espionage Involving Theft of Trade Secrets from Leading U.S. Aviation Companies
@@ -213,6 +215,7 @@ This file joins 1266 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2024-01-06-analysis-kafka-s-fiction-and-why-giving-people-control-over-their-data-is-a-dead-end-for-privacy-law.md` — Kafka's fiction and why giving people control over their data is a dead end for privacy law
 - `news/IS_NEWS_2024-01-08-aws-wins-gbp94m-contract-with-uk-dwp.md` — AWS wins GBP94m contract with UK DWP
 - `news/IS_NEWS_2024-01-18-analysis-freedom-of-thought-has-a-social-side-so-control-of-online-feeds-should-return-to-the-people-reading.md` — Freedom of thought has a social side, so control of online feeds should return to the people reading them
+- `news/IS_NEWS_2024-01-19-no-place-to-hide-a-look-into-chinas-geosynchronous-surveillance-capabilities.md` — No Place to Hide: A Look into China's Geosynchronous Surveillance Capabilities
 - `news/IS_NEWS_2024-01-22-analysis-five-lessons-from-the-patchwork-of-us-federal-rules-and-guidance-on-ai-in-health-care.md` — Five lessons from the patchwork of US federal rules and guidance on AI in health care
 - `news/IS_NEWS_2024-01-23-analysis-how-the-singapore-us-crosswalk-maps-ai-verify-onto-the-nist-ai-risk-management-framework.md` — How the Singapore–US crosswalk maps AI Verify onto the NIST AI Risk Management Framework
 - `news/IS_NEWS_2024-01-29-one-iranian-and-two-canadian-nationals-indicted-in-murder.md` — One Iranian and two Canadian nationals indicted in murder-for-hire scheme
@@ -1261,6 +1264,7 @@ This file joins 1266 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-01-polands-parliament-takes-the-spyware-inquirys-final-report-in-a-closed-session-after-the-report-finds-the-tool-was-used.md` — Poland's parliament takes the spyware inquiry's final report in a closed session, after the report finds the tool was used without the required security accreditation
 - `news/IS_NEWS_2026-12-01-researchers-find-spyware-from-a-vendor-that-sells-to-italian-government-customers-hidden-in-an-app-store-support-app-for.md` — Researchers find spyware from a vendor that sells to Italian government customers hidden in an App Store support app for about six months, able to switch on the microphone and track location
 - `news/IS_NEWS_2026-12-01-south-korea-plans-to-treat-tracking-a-partners-location-as-stalking-and-to-extend-pre-trial-electronic-location-monitor.md` — South Korea plans to treat tracking a partner's location as stalking and to extend pre-trial electronic location monitoring to domestic-violence and child-abuse cases
+- `news/IS_NEWS_2026-12-01-south-koreas-president-orders-changes-to-administrative-psychiatric-admissions-as-the-health-ministry-reports-rising-eme.md` — South Korea's president orders changes to administrative psychiatric admissions as the health ministry reports rising emergency admissions and a new crisis-response plan
 - `news/IS_NEWS_2026-12-01-us-grand-jury-charges-a-chinese-citizen-stopped-at-detroit-airport-with-acting-as-an-unregistered-agent-of-chinas-govern.md` — US grand jury charges a Chinese citizen stopped at Detroit airport with acting as an unregistered agent of China's government and lying to federal agents
 - `news/IS_NEWS_2026-12-01-white-house-release-childrens-investment-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-s.md` — White House release: [name] Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start
 - `news/IS_NEWS_2026-12-01-white-house-release-most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-the-pres.md` — White House release: “Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President [name]’s Desk
@@ -1284,7 +1288,29 @@ This file joins 1266 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-02-white-house-release-first-lady-name-todays-acts-of-generosity-can-inspire-tomorrows-innovators.md` — White House release: First Lady [name]: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators
 - `news/IS_NEWS_2026-12-02-white-house-release-presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine.md` — White House release: Presidential Message on the 203rd Anniversary of the Monroe Doctrine
 - `news/IS_NEWS_2026-12-02-white-house-release-tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings.md` — White House release: TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings
+- `news/IS_NEWS_2026-12-03-analysis-future-of-privacy-forum-reports-on-the-10th-brussels-privacy-symposium-and-the-eus-proposed-data-protection-reforms.md` — Future of Privacy Forum reports on the 10th Brussels Privacy Symposium and the EU's proposed data-protection reforms
+- `news/IS_NEWS_2026-12-03-brazils-supreme-court-keeps-a-federal-police-officer-in-custody-on-suspicion-of-belonging-to-a-group-accused-of-spying-o.md` — Brazil's Supreme Court keeps a federal police officer in custody on suspicion of belonging to a group accused of spying on and intimidating a failed bank owner's opponents
+- `news/IS_NEWS_2026-12-03-cdc-reports-us-overdose-deaths-fell-by-about-a-quarter-in-2024-and-finds-rising-fentanyl-concentrations-in-urine-tests-i.md` — CDC reports US overdose deaths fell by about a quarter in 2024 and finds rising fentanyl concentrations in urine tests in the West
+- `news/IS_NEWS_2026-12-03-dhs-release-dhs-condemns-dangerous-targeting-of-ice-officers-at-hilton-garden-inn-burbank-by-far-left-activists-commends.md` — DHS release: DHS Condemns Dangerous Targeting of ICE Officers at Hilton Garden Inn Burbank by Far-Left Activists, Commends Hilton for Launching an Investigation
+- `news/IS_NEWS_2026-12-03-dhs-release-ice-lodges-detainers-for-four-illegal-aliens-arrested-for-animal-cruelty-in-joint-operation-in-florida.md` — DHS release: ICE Lodges Detainers for Four Illegal Aliens Arrested for Animal Cruelty in Joint Operation in Florida
+- `news/IS_NEWS_2026-12-03-dhs-release-new-saver-report-thermal-imagers-assessment-quicklook.md` — DHS release: New SAVER Report: Thermal Imagers Assessment QuickLook
+- `news/IS_NEWS_2026-12-03-dhs-release-sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-for-releasing-illegal-alien-charged-wi.md` — DHS release: SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking
+- `news/IS_NEWS_2026-12-03-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers
+- `news/IS_NEWS_2026-12-03-israels-defence-ministry-says-it-is-developing-high-powered-microwave-directed-energy-technology-for-missile-defence-wit.md` — Israel's defence ministry says it is developing high-powered microwave directed-energy technology for missile defence, with field tests of prototypes expected
+- `news/IS_NEWS_2026-12-03-spains-data-protection-authority-publishes-a-guide-on-biometric-access-control-saying-worker-consent-is-valid-only-with.md` — Spain's data-protection authority publishes a guide on biometric access control, saying worker consent is valid only with a real non-biometric alternative
+- `news/IS_NEWS_2026-12-03-taiwan-court-sentences-a-hong-kong-gang-member-to-four-and-a-half-years-for-an-assault-that-prosecutors-called-transnati.md` — Taiwan court sentences a Hong Kong gang member to four and a half years for an assault that prosecutors called transnational repression
 - `news/IS_NEWS_2026-12-03-taiwanese-legislators-and-scholars-call-for-security-law-changes-so-that-cross-border-intimidation-by-china-can-be-prose.md` — Taiwanese legislators and scholars call for security-law changes so that cross-border intimidation by China can be prosecuted, citing a surveillance case charged only as a data offence
+- `news/IS_NEWS_2026-12-03-us-justice-department-issues-guidance-on-how-prosecutors-will-judge-corporate-compliance-programmes-at-companies-that-de.md` — US Justice Department issues guidance on how prosecutors will judge corporate compliance programmes at companies that develop or use advanced AI
+- `news/IS_NEWS_2026-12-03-us-residency-accreditor-proposes-dropping-a-common-requirement-to-teach-pain-management-and-recognition-of-substance-use.md` — US residency accreditor proposes dropping a common requirement to teach pain management and recognition of substance-use disorder, STAT reports
+- `news/IS_NEWS_2026-12-03-us-state-department-procurement-papers-estimate-about-180-million-facial-recognition-searches-a-year-in-its-passport-and.md` — US State Department procurement papers estimate about 180 million facial-recognition searches a year in its passport and visa biometric system
+- `news/IS_NEWS_2026-12-03-white-house-release-congressional-bill-h-r-2347-signed-into-law.md` — White House release: Congressional Bill H.R. 2347 Signed into Law
+- `news/IS_NEWS_2026-12-03-white-house-release-fact-sheet-president-signs-bipartisan-american-affordability-and-jobs-act-into-law.md` — White House release: Fact Sheet: President [name] Signs Bipartisan American Affordability and Jobs Act into Law
+- `news/IS_NEWS_2026-12-03-white-house-release-nominations-sent-to-the-senate.md` — White House release: Nominations Sent to the Senate
+- `news/IS_NEWS_2026-12-03-white-house-release-president-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again.md` — White House release: President [name] Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again
+- `news/IS_NEWS_2026-12-03-white-house-release-presidential-message-on-national-impaired-driving-prevention-month.md` — White House release: Presidential Message on National Impaired Driving Prevention Month
+- `news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md` — Former police officer in Australia pleads guilty to stalking 27 people, after tracking tags were found fixed to women's cars
+- `news/IS_NEWS_2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho.md` — Japan's National Police Agency tells parliament that 14 orders forcing suspects to hand over smartphone data used a method the Supreme Court has ruled unlawful
+- `news/IS_NEWS_2026-12-04-security-researchers-report-a-cyber-espionage-campaign-they-attribute-to-china-based-operators-that-targeted-taiwans-thr.md` — Security researchers report a cyber-espionage campaign they attribute to China-based operators that targeted Taiwan's three main political parties and drone suppliers
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1303,23 +1329,23 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1265 items, 2011-09-28 to 2026-12-03: 449 official, 341 analysis, 266 news, 183 trade press, 26 research.
-- 1265 of 1265 carry a summary so far; the rest say so.
+- 1291 items, 2011-09-21 to 2026-12-04: 463 official, 342 analysis, 275 news, 183 trade press, 28 research.
+- 1291 of 1291 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 381 |
-|  | 157 |
-| Contracts & deployments | 145 |
-| Courts & litigation | 134 |
-| Espionage & foreign agents | 105 |
-| Research & breakthroughs | 90 |
+| Regulation & law | 386 |
+|  | 167 |
+| Contracts & deployments | 146 |
+| Courts & litigation | 139 |
+| Espionage & foreign agents | 106 |
+| Research & breakthroughs | 91 |
 | Technology theft & export control | 61 |
-| Transnational repression | 49 |
-| Reports & statistics | 47 |
+| Transnational repression | 50 |
+| Reports & statistics | 49 |
 | Murder for hire & violent plots | 25 |
 | Public health | 23 |
 | Outages & disruptions | 21 |
@@ -1332,6 +1358,41 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 `related` may hold several values separated by " · ". `date_precision` is `month`
 where the source gave only a month; those dates read as the first of the month.
 `country` is the foreign state an official release itself names.
+
+
+===== FILE: news/IS_NEWS_2011-09-21-bystander-sues-city-of-pittsburgh-over-pain-and-hearing-loss-caused-by-lrad.md · ID: IS-NEWS-2011-09-21-BYSTANDER-SUES-CITY-OF-PITTSBURGH-OVER-PAIN-AND-HEARING-LOSS-CAUSED-BY-LRAD =====
+
+```yaml
+id: IS-NEWS-2011-09-21-BYSTANDER-SUES-CITY-OF-PITTSBURGH-OVER-PAIN-AND-HEARING-LOSS-CAUSED-BY-LRAD
+slug: 2011-09-21-bystander-sues-city-of-pittsburgh-over-pain-and-hearing-loss-caused-by-lrad
+title: Bystander Sues City of Pittsburgh Over Pain and Hearing Loss Caused by Use of Long Range Acoustic Device at G-20 Protest
+collection: news
+doc_type: news-item
+date: 2011-09-21
+date_precision: day
+publisher: ACLU of Pennsylvania
+source_type: Research
+issuing_office: 
+url: https://www.aclupa.org/?p=8362
+archived_url: 
+industry: Biotechnology & health
+event: Courts & litigation
+country: 
+stage: settled
+related: 2018-06-13-second-circuit-gets-loud-with-nypd-on-sound-cannons
+summary_status: draft
+found_via: bullhorn and symptoms research (4 Dec 2026); date confirmed on the page by Sean; settlement: ACLU-PA release (https://www.aclupa.org/?p=8389) and WESA, 14 Nov 2012 (https://www.wesa.fm/politics-government/2012-11-14/city-settles-g20-suits-for-215-000); case formally ended Aug 2013 (WESA)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Bystander Sues City of Pittsburgh Over Pain and Hearing Loss Caused by Use of Long Range Acoustic Device at G-20 Protest
+
+*ACLU of Pennsylvania, 2011-09-21. Original: <https://www.aclupa.org/?p=8362>*
+
+The ACLU of Pennsylvania filed a federal lawsuit on behalf of a bystander against the City of Pittsburgh and individual police officers over the police use of a Long Range Acoustic Device (LRAD) during the G-20 protests in September 2009. According to the ACLU, police switched the device on a short distance from her, without warning, as she walked away from the area, and it emitted a continuous, piercing sound for several minutes.
+
+The suit says she felt immediate pain, nausea, dizziness and a severe headache, and later had tinnitus, barotrauma, ear pain and drainage, nerve damage and permanent hearing loss. It claims violations of her rights to assemble and to due process. The ACLU describes the LRAD as a military-developed device that projects painful sound over long distances. In November 2012 the city agreed to pay $72,000 to settle the case.
 
 
 ===== FILE: news/IS_NEWS_2011-09-28-former-guard-charged-with-attempting-to-communicate-national.md · ID: IS-NEWS-2011-09-28-FORMER-GUARD-CHARGED-WITH-ATTEMPTING-TO-COMMUNICATE-NATIONAL =====
@@ -1576,6 +1637,41 @@ disclaimer: meta/IS_META_terms.md
 A self-employed consultant from Virginia who had worked for government agencies and defense contractors was arrested in Leesburg, Virginia, and charged with delivering defense information to aid a foreign government and making false statements, the Justice Department announced on 22 June 2017. According to the complaint, he travelled to Shanghai in March and April 2017 to meet people he believed were Chinese intelligence officers and sent them Top Secret and Secret documents.
 
 The department says four classified documents were found on his device. These are charges only: every defendant is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2018-06-13-second-circuit-gets-loud-with-nypd-on-sound-cannons.md · ID: IS-NEWS-2018-06-13-SECOND-CIRCUIT-GETS-LOUD-WITH-NYPD-ON-SOUND-CANNONS =====
+
+```yaml
+id: IS-NEWS-2018-06-13-SECOND-CIRCUIT-GETS-LOUD-WITH-NYPD-ON-SOUND-CANNONS
+slug: 2018-06-13-second-circuit-gets-loud-with-nypd-on-sound-cannons
+title: Second Circuit Gets Loud With NYPD on Sound Cannons
+collection: news
+doc_type: news-item
+date: 2018-06-13
+date_precision: day
+publisher: Courthouse News Service
+source_type: News
+issuing_office: 
+url: https://www.courthousenews.com/second-circuit-gets-loud-with-nypd-on-sound-cannons/
+archived_url: 
+industry: Biotechnology & health
+event: Courts & litigation
+country: 
+stage: settled
+related: 2011-09-21-bystander-sues-city-of-pittsburgh-over-pain-and-hearing-loss-caused-by-lrad
+summary_status: draft
+found_via: bullhorn and symptoms research (4 Dec 2026); date set to the ruling it reports (Edrei v. Bratton, 2d Cir. No. 17-2065, 13 Jun 2018: https://law.justia.com/cases/federal/appellate-courts/ca2/17-2065/17-2065-2018-06-13.html); the page shows only a site date of 23 Apr 2025, confirm the article's own date line; settlement: New York Law Journal, 19 Apr 2021 (https://law.com/newyorklawjournal/2021/04/19/new-york-city-reaches-settlement-over-police-use-of-sound-cannon-in-protest)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Second Circuit Gets Loud With NYPD on Sound Cannons
+
+*Courthouse News Service, 2018-06-13. Original: <https://www.courthousenews.com/second-circuit-gets-loud-with-nypd-on-sound-cannons/>*
+
+Courthouse News reports that a federal appeals court in New York rejected the city's attempt to have a lawsuit over police use of an LRAD dismissed, so the case could go forward. Six journalists, photographers and activists sued after New York police fired the device at a December 2014 protest; they reported pain, migraines, tinnitus and hearing loss, and one said nerve damage needed medical treatment.
+
+According to the article, the court found a stark gap between the threat the protest posed and the force used, while calling its decision narrow: police may still use the devices after careful study and training. In April 2021 the city settled for about $748,000, including legal fees, and the police department agreed to written limits on the devices' use, without conceding wrongdoing.
 
 
 ===== FILE: news/IS_NEWS_2018-07-16-russian-national-charged-in-conspiracy-to-act-as-an-agent-of.md · ID: IS-NEWS-2018-07-16-RUSSIAN-NATIONAL-CHARGED-IN-CONSPIRACY-TO-ACT-AS-AN-AGENT-OF =====
@@ -8077,6 +8173,41 @@ disclaimer: meta/IS_META_terms.md
 Richard Reisman, a non-resident senior fellow at the Foundation for American Innovation and a contributor to the Centre for International Governance Innovation's freedom-of-thought project, argues that debates over platform speech rules miss a social side of thought, which he calls freedom of impression: people's freedom to choose whom they listen to. He says engagement-driven algorithmic feeds have replaced the communities and institutions that once mediated what people heard, and that deciding what to remove raises hard problems of legitimacy.
 
 His remedy is to let users choose intermediary services that compose and filter their feeds, in a bottom-up, federated structure with limited top-down rules for clearly illegal content, which he argues would stay consistent with the First Amendment.
+
+
+===== FILE: news/IS_NEWS_2024-01-19-no-place-to-hide-a-look-into-chinas-geosynchronous-surveillance-capabilities.md · ID: IS-NEWS-2024-01-19-NO-PLACE-TO-HIDE-A-LOOK-INTO-CHINAS-GEOSYNCHRONOUS-SURVEILLANCE-CAPABILITIES =====
+
+```yaml
+id: IS-NEWS-2024-01-19-NO-PLACE-TO-HIDE-A-LOOK-INTO-CHINAS-GEOSYNCHRONOUS-SURVEILLANCE-CAPABILITIES
+slug: 2024-01-19-no-place-to-hide-a-look-into-chinas-geosynchronous-surveillance-capabilities
+title: No Place to Hide: A Look into China's Geosynchronous Surveillance Capabilities
+collection: news
+doc_type: news-item
+date: 2024-01-19
+date_precision: day
+publisher: Center for Strategic and International Studies
+source_type: Research
+issuing_office: Aerospace Security Project
+url: https://www.csis.org/analysis/no-place-hide-look-chinas-geosynchronous-surveillance-capabilities
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: satellite research (4 Dec 2026); the page carries no date; date from a RAND testimony that cites it as 19 Jan 2024 (https://www.rand.org/content/dam/rand/pubs/testimonies/CTA3900/CTA3951-2/RAND_CTA3951-2.pdf)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# No Place to Hide: A Look into China's Geosynchronous Surveillance Capabilities
+
+*Center for Strategic and International Studies, 2024-01-19. Original: <https://www.csis.org/analysis/no-place-hide-look-chinas-geosynchronous-surveillance-capabilities>*
+
+CSIS analyses Yaogan-41, a remote-sensing satellite China launched on 15 December 2023 into geostationary orbit, about 36,000 km up, where it keeps a constant view of the same region. China describes it as civilian; Western observers judge it mainly military, and analysts expect it to watch the Pacific and Indian Oceans, Taiwan and mainland China.
+
+Experts estimate its cameras might resolve objects about 2.5 metres across, enough to follow car-sized objects such as vehicles and ships across the region. CSIS notes that this is an estimate, not a measured figure, that cloud blocks its optical sensors, and that automated analysis of its images can make mistakes.
 
 
 ===== FILE: news/IS_NEWS_2024-01-22-analysis-five-lessons-from-the-patchwork-of-us-federal-rules-and-guidance-on-ai-in-health-care.md · ID: IS-NEWS-2024-01-22-ANALYSIS-FIVE-LESSONS-FROM-THE-PATCHWORK-OF-US-FEDERAL-RULES-AND-GUIDANCE-ON-AI-IN-HEALTH-CARE =====
@@ -46016,6 +46147,43 @@ Edaily reports that South Korea's gender-equality and justice ministries and the
 The justice ministry also plans to pilot an AI system next year to predict reoffending among people under electronic supervision for sex crimes, later extending it to violent crimes, the paper says. The measures are plans and need legislation. (Summary translated from the Korean.)
 
 
+===== FILE: news/IS_NEWS_2026-12-01-south-koreas-president-orders-changes-to-administrative-psychiatric-admissions-as-the-health-ministry-reports-rising-eme.md · ID: IS-NEWS-2026-12-01-SOUTH-KOREAS-PRESIDENT-ORDERS-CHANGES-TO-ADMINISTRATIVE-PSYCHIATRIC-ADMISSIONS-AS-THE-HEALTH-MINISTRY-REPORTS-RISING-EME =====
+
+```yaml
+id: IS-NEWS-2026-12-01-SOUTH-KOREAS-PRESIDENT-ORDERS-CHANGES-TO-ADMINISTRATIVE-PSYCHIATRIC-ADMISSIONS-AS-THE-HEALTH-MINISTRY-REPORTS-RISING-EME
+slug: 2026-12-01-south-koreas-president-orders-changes-to-administrative-psychiatric-admissions-as-the-health-ministry-reports-rising-eme
+title: South Korea's president orders changes to administrative psychiatric admissions as the health ministry reports rising emergency admissions and a new crisis-response plan
+title_original: 이 대통령 "무슨 수 써도 행정입원 결정 합리적으로 할 수 있게 만들어줘야"
+title_language: Korean
+collection: news
+doc_type: news-item
+date: 2026-12-01
+date_precision: day
+publisher: Kormedi
+source_type: News
+issuing_office: 
+url: https://kormedi.com/2916426
+archived_url: 
+industry: Biotechnology & health
+event: Regulation & law
+country: South Korea
+stage: 
+related: 
+summary_status: draft
+found_via: Korean-language search, 4 Dec 2026; title translated and reworded; the ministry's own release was not found
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# South Korea's president orders changes to administrative psychiatric admissions as the health ministry reports rising emergency admissions and a new crisis-response plan
+
+*Kormedi, 2026-12-01. Original, in Korean: <https://kormedi.com/2916426>. Title translated from the Korean.*
+
+Kormedi reports that at a cabinet meeting on 1 December South Korea's president said local officials avoid administrative psychiatric admissions for fear of complaints and lawsuits, and ordered the system fixed. The health ministry reported figures showing emergency psychiatric admissions rising from about 5,000 in 2020 to about 17,000 in 2024, involuntary admissions steady at about 30,000 a year, and 45.6% of emergency admissions becoming involuntary.
+
+According to the report, the ministry's plan includes joint police, fire and mental-health teams to transport psychiatric emergencies, piloted from late 2027, a national suicide response office and 2,000 acute beds by 2030. (Summary translated from the Korean.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-01-us-grand-jury-charges-a-chinese-citizen-stopped-at-detroit-airport-with-acting-as-an-unregistered-agent-of-chinas-govern.md · ID: IS-NEWS-2026-12-01-US-GRAND-JURY-CHARGES-A-CHINESE-CITIZEN-STOPPED-AT-DETROIT-AIRPORT-WITH-ACTING-AS-AN-UNREGISTERED-AGENT-OF-CHINAS-GOVERN =====
 
 ```yaml
@@ -46848,6 +47016,402 @@ The White House said six Democratic governors have declined to take part in the 
 It said only two Democratic governors have joined a related savings programme for foster children, and attributed the refusals to political opposition and teachers' unions. Those characterisations are the White House's own.
 
 
+===== FILE: news/IS_NEWS_2026-12-03-analysis-future-of-privacy-forum-reports-on-the-10th-brussels-privacy-symposium-and-the-eus-proposed-data-protection-reforms.md · ID: IS-NEWS-2026-12-03-ANALYSIS-FUTURE-OF-PRIVACY-FORUM-REPORTS-ON-THE-10TH-BRUSSELS-PRIVACY-SYMPOSIUM-AND-THE-EUS-PROPOSED-DATA-PROTECTION-REFORMS =====
+
+```yaml
+id: IS-NEWS-2026-12-03-ANALYSIS-FUTURE-OF-PRIVACY-FORUM-REPORTS-ON-THE-10TH-BRUSSELS-PRIVACY-SYMPOSIUM-AND-THE-EUS-PROPOSED-DATA-PROTECTION-REFORMS
+slug: 2026-12-03-analysis-future-of-privacy-forum-reports-on-the-10th-brussels-privacy-symposium-and-the-eus-proposed-data-protection-reforms
+title: Future of Privacy Forum reports on the 10th Brussels Privacy Symposium and the EU's proposed data-protection reforms
+collection: news
+doc_type: analysis-item
+date: 2026-12-03
+date_precision: day
+publisher: Future of Privacy Forum
+source_type: Analysis
+issuing_office: 
+url: https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/
+archived_url: 
+industry: Artificial intelligence
+event: Regulation & law
+country: European Union
+stage: 
+related: 
+kind: analysis
+commentator: Andreea Șerban and Valentina Curatella
+summary_status: draft
+found_via: thought-leader analysis (decision 0031), FPF blog listing, 4 Dec 2026; read from the original (free, with a free PDF report); title in our own words
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Future of Privacy Forum reports on the 10th Brussels Privacy Symposium and the EU's proposed data-protection reforms
+
+*Andreea Șerban and Valentina Curatella, Future of Privacy Forum, 2026-12-03. Original: <https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/>*
+
+Andreea Șerban and Valentina Curatella of the Future of Privacy Forum report on the 10th Brussels Privacy Symposium, held on 13 October 2026, which asked whether the EU's proposed data-protection reforms, known as the Digital Omnibus, amount to a rollback, a redesign or a recalibration.
+
+The authors say the panels covered how personal data is defined, whether legitimate interests can be the legal basis for training AI, how the GDPR and the Digital Markets Act interact, and whether EU rules can keep pace with new technology. They credit a speaker from the Forum with the view that a shift from language models to systems that perceive physical space makes the privacy of bystanders the next issue.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-brazils-supreme-court-keeps-a-federal-police-officer-in-custody-on-suspicion-of-belonging-to-a-group-accused-of-spying-o.md · ID: IS-NEWS-2026-12-03-BRAZILS-SUPREME-COURT-KEEPS-A-FEDERAL-POLICE-OFFICER-IN-CUSTODY-ON-SUSPICION-OF-BELONGING-TO-A-GROUP-ACCUSED-OF-SPYING-O =====
+
+```yaml
+id: IS-NEWS-2026-12-03-BRAZILS-SUPREME-COURT-KEEPS-A-FEDERAL-POLICE-OFFICER-IN-CUSTODY-ON-SUSPICION-OF-BELONGING-TO-A-GROUP-ACCUSED-OF-SPYING-O
+slug: 2026-12-03-brazils-supreme-court-keeps-a-federal-police-officer-in-custody-on-suspicion-of-belonging-to-a-group-accused-of-spying-o
+title: Brazil's Supreme Court keeps a federal police officer in custody on suspicion of belonging to a group accused of spying on and intimidating a failed bank owner's opponents
+title_original: Caso Master: STF mantém prisão de policial federal suspeito de integrar grupo 'A Turma'
+title_language: Portuguese
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Supremo Tribunal Federal
+source_type: Official
+issuing_office: Press office
+url: https://noticias.stf.jus.br/postsnoticias/caso-master-stf-mantem-prisao-de-policial-federal-suspeito-de-integrar-grupo-a-turma/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Brazil
+stage: 
+related: 
+summary_status: draft
+found_via: Portuguese-language search, 4 Dec 2026; title translated and reworded to leave out names; follows the 30 Nov Federal Police item in the archive
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Brazil's Supreme Court keeps a federal police officer in custody on suspicion of belonging to a group accused of spying on and intimidating a failed bank owner's opponents
+
+*Supremo Tribunal Federal, 2026-12-03. Original, in Portuguese: <https://noticias.stf.jus.br/postsnoticias/caso-master-stf-mantem-prisao-de-policial-federal-suspeito-de-integrar-grupo-a-turma/>. Title translated from the Portuguese.*
+
+Brazil's Supreme Federal Court reports that its president upheld the pre-trial detention of a federal police officer suspected of belonging to a group called "A Turma". According to the court, the Federal Police allege that the group monitored, spied on and intimidated opponents of the former owner of a failed bank, and that the officer used his official powers, with other agents, to obtain information for that purpose.
+
+The court says the decision followed the prosecutor-general's opinion and cited the seriousness of the alleged offences and the risk of interference with the investigation. These are allegations at the investigation stage; the officer is presumed innocent. (Summary translated from the Portuguese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-03-cdc-reports-us-overdose-deaths-fell-by-about-a-quarter-in-2024-and-finds-rising-fentanyl-concentrations-in-urine-tests-i.md · ID: IS-NEWS-2026-12-03-CDC-REPORTS-US-OVERDOSE-DEATHS-FELL-BY-ABOUT-A-QUARTER-IN-2024-AND-FINDS-RISING-FENTANYL-CONCENTRATIONS-IN-URINE-TESTS-I =====
+
+```yaml
+id: IS-NEWS-2026-12-03-CDC-REPORTS-US-OVERDOSE-DEATHS-FELL-BY-ABOUT-A-QUARTER-IN-2024-AND-FINDS-RISING-FENTANYL-CONCENTRATIONS-IN-URINE-TESTS-I
+slug: 2026-12-03-cdc-reports-us-overdose-deaths-fell-by-about-a-quarter-in-2024-and-finds-rising-fentanyl-concentrations-in-urine-tests-i
+title: CDC reports US overdose deaths fell by about a quarter in 2024 and finds rising fentanyl concentrations in urine tests in the West
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Centers for Disease Control and Prevention (MMWR)
+source_type: Official
+issuing_office: Morbidity and Mortality Weekly Report
+url: https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a3.htm
+archived_url: 
+industry: Biotechnology & health
+event: Reports & statistics
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: CDC MMWR feed, 4 Dec 2026 (health sources, step 5 c2)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# CDC reports US overdose deaths fell by about a quarter in 2024 and finds rising fentanyl concentrations in urine tests in the West
+
+*Centers for Disease Control and Prevention (MMWR), 2026-12-03. Original: <https://www.cdc.gov/mmwr/volumes/75/wr/mm7547a3.htm>*
+
+The CDC's Morbidity and Mortality Weekly Report says US overdose deaths fell 24.4%, from 105,007 in 2023 to 79,384 in 2024. In the West, the report finds evidence of fentanyl powder at death scenes rose 73.6% from 2023 to the end of 2025, while counterfeit pills fell 72.4%.
+
+The authors report that median fentanyl concentrations in urine tests in the West rose 268.4% between the third quarters of 2024 and 2026, which they say suggests the drug has become more potent. They recommend wider access to naloxone.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-dhs-release-dhs-condemns-dangerous-targeting-of-ice-officers-at-hilton-garden-inn-burbank-by-far-left-activists-commends.md · ID: IS-NEWS-2026-12-03-DHS-RELEASE-DHS-CONDEMNS-DANGEROUS-TARGETING-OF-ICE-OFFICERS-AT-HILTON-GARDEN-INN-BURBANK-BY-FAR-LEFT-ACTIVISTS-COMMENDS =====
+
+```yaml
+id: IS-NEWS-2026-12-03-DHS-RELEASE-DHS-CONDEMNS-DANGEROUS-TARGETING-OF-ICE-OFFICERS-AT-HILTON-GARDEN-INN-BURBANK-BY-FAR-LEFT-ACTIVISTS-COMMENDS
+slug: 2026-12-03-dhs-release-dhs-condemns-dangerous-targeting-of-ice-officers-at-hilton-garden-inn-burbank-by-far-left-activists-commends
+title: DHS release: DHS Condemns Dangerous Targeting of ICE Officers at Hilton Garden Inn Burbank by Far-Left Activists, Commends Hilton for Launching an Investigation
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/03/dhs-condemns-dangerous-targeting-ice-officers-hilton-garden-inn-burbank-far-left
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 3 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: DHS Condemns Dangerous Targeting of ICE Officers at Hilton Garden Inn Burbank by Far-Left Activists, Commends Hilton for Launching an Investigation
+
+*U.S. Department of Homeland Security, 2026-12-03. Original: <https://www.dhs.gov/news/2026/12/03/dhs-condemns-dangerous-targeting-ice-officers-hilton-garden-inn-burbank-far-left>*
+
+DHS said a letter styled as a hotel notice and dated 14 November 2026 was placed under guest-room doors at a hotel in Burbank, California, telling guests that ICE officers were staying there and listing the weapons they might carry. DHS said the hotel company has stated the letter was not authorised by management and has opened an investigation.
+
+DHS attributed the letters to an activist group and said exposing officers' locations is an attempt to intimidate them. These are the department's statements; no charge is described in the release.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-dhs-release-ice-lodges-detainers-for-four-illegal-aliens-arrested-for-animal-cruelty-in-joint-operation-in-florida.md · ID: IS-NEWS-2026-12-03-DHS-RELEASE-ICE-LODGES-DETAINERS-FOR-FOUR-ILLEGAL-ALIENS-ARRESTED-FOR-ANIMAL-CRUELTY-IN-JOINT-OPERATION-IN-FLORIDA =====
+
+```yaml
+id: IS-NEWS-2026-12-03-DHS-RELEASE-ICE-LODGES-DETAINERS-FOR-FOUR-ILLEGAL-ALIENS-ARRESTED-FOR-ANIMAL-CRUELTY-IN-JOINT-OPERATION-IN-FLORIDA
+slug: 2026-12-03-dhs-release-ice-lodges-detainers-for-four-illegal-aliens-arrested-for-animal-cruelty-in-joint-operation-in-florida
+title: DHS release: ICE Lodges Detainers for Four Illegal Aliens Arrested for Animal Cruelty in Joint Operation in Florida
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/03/ice-lodges-detainers-four-illegal-aliens-arrested-animal-cruelty-joint-operation
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 3 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: ICE Lodges Detainers for Four Illegal Aliens Arrested for Animal Cruelty in Joint Operation in Florida
+
+*U.S. Department of Homeland Security, 2026-12-03. Original: <https://www.dhs.gov/news/2026/12/03/ice-lodges-detainers-four-illegal-aliens-arrested-animal-cruelty-joint-operation>*
+
+DHS said a joint operation with Florida's agriculture department and local partners on 20 November 2026 led to the arrest of four people, from Mexico (two), Pakistan and Haiti, charged with aggravated animal cruelty. DHS said ICE lodged detainers with the county jail in Orlando asking that they be handed over rather than released.
+
+These are charges; the four are presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-dhs-release-new-saver-report-thermal-imagers-assessment-quicklook.md · ID: IS-NEWS-2026-12-03-DHS-RELEASE-NEW-SAVER-REPORT-THERMAL-IMAGERS-ASSESSMENT-QUICKLOOK =====
+
+```yaml
+id: IS-NEWS-2026-12-03-DHS-RELEASE-NEW-SAVER-REPORT-THERMAL-IMAGERS-ASSESSMENT-QUICKLOOK
+slug: 2026-12-03-dhs-release-new-saver-report-thermal-imagers-assessment-quicklook
+title: DHS release: New SAVER Report: Thermal Imagers Assessment QuickLook
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Science and Technology Directorate
+url: https://www.dhs.gov/publication/handheld-thermal-imagers
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS Science and Technology email of 3 Dec 2026 (decision 0052); the email links the publication page, used as the source; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: New SAVER Report: Thermal Imagers Assessment QuickLook
+
+*U.S. Department of Homeland Security, 2026-12-03. Original: <https://www.dhs.gov/publication/handheld-thermal-imagers>*
+
+DHS's Science and Technology Directorate said its SAVER programme published a short summary of an operational assessment of four commercially available handheld thermal imagers for fire services. DHS said eight experienced firefighters evaluated the products in realistic scenarios at the Delaware State Fire School in June 2026, against 20 procurement-focused criteria.
+
+DHS said a final report with full results will follow on the same page.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-dhs-release-sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-for-releasing-illegal-alien-charged-wi.md · ID: IS-NEWS-2026-12-03-DHS-RELEASE-SANCTUARY-INSANITY-DHS-CALLS-OUT-FAIRFAX-COUNTY-SANCTUARY-POLITICIANS-FOR-RELEASING-ILLEGAL-ALIEN-CHARGED-WI =====
+
+```yaml
+id: IS-NEWS-2026-12-03-DHS-RELEASE-SANCTUARY-INSANITY-DHS-CALLS-OUT-FAIRFAX-COUNTY-SANCTUARY-POLITICIANS-FOR-RELEASING-ILLEGAL-ALIEN-CHARGED-WI
+slug: 2026-12-03-dhs-release-sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-for-releasing-illegal-alien-charged-wi
+title: DHS release: SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 3 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking
+
+*U.S. Department of Homeland Security, 2026-12-03. Original: <https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing>*
+
+DHS said police in Fairfax County, Virginia, arrested a man from Honduras on 9 October 2026 on a felony drug-distribution charge, and that the county released him on 30 November without honouring an ICE detainer. DHS said he had previously been deported and re-entered the country, and it criticised Virginia's state policy on cooperation with ICE.
+
+The charge is an allegation; he is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers.md · ID: IS-NEWS-2026-12-03-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-PEDOPHILES-DRUG-TRAFFICKERS-AND-ROBBERS =====
+
+```yaml
+id: IS-NEWS-2026-12-03-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-PEDOPHILES-DRUG-TRAFFICKERS-AND-ROBBERS
+slug: 2026-12-03-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers
+title: DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/03/worst-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 3 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers
+
+*U.S. Department of Homeland Security, 2026-12-03. Original: <https://www.dhs.gov/news/2026/12/03/worst-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers>*
+
+DHS listed five people ICE arrested on 2 December 2026, from Mexico (two), Nigeria, El Salvador and Cuba. DHS said their prior convictions include child sexual offences in Wisconsin, California and Idaho, drug trafficking in Arkansas, and robbery and assault in Florida.
+
+The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-israels-defence-ministry-says-it-is-developing-high-powered-microwave-directed-energy-technology-for-missile-defence-wit.md · ID: IS-NEWS-2026-12-03-ISRAELS-DEFENCE-MINISTRY-SAYS-IT-IS-DEVELOPING-HIGH-POWERED-MICROWAVE-DIRECTED-ENERGY-TECHNOLOGY-FOR-MISSILE-DEFENCE-WIT =====
+
+```yaml
+id: IS-NEWS-2026-12-03-ISRAELS-DEFENCE-MINISTRY-SAYS-IT-IS-DEVELOPING-HIGH-POWERED-MICROWAVE-DIRECTED-ENERGY-TECHNOLOGY-FOR-MISSILE-DEFENCE-WIT
+slug: 2026-12-03-israels-defence-ministry-says-it-is-developing-high-powered-microwave-directed-energy-technology-for-missile-defence-wit
+title: Israel's defence ministry says it is developing high-powered microwave directed-energy technology for missile defence, with field tests of prototypes expected
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: The Jerusalem Post
+source_type: News
+issuing_office: 
+url: https://jpost.com/defense-and-tech/article-917011
+archived_url: 
+industry: 
+event: Research & breakthroughs
+country: Israel
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 4 Dec 2026 (acknowledgement watch: directed energy)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Israel's defence ministry says it is developing high-powered microwave directed-energy technology for missile defence, with field tests of prototypes expected
+
+*The Jerusalem Post, 2026-12-03. Original: <https://jpost.com/defense-and-tech/article-917011>*
+
+The Jerusalem Post reports that the research directorate of Israel's defence ministry is developing high-powered microwave directed-energy technology with two domestic defence companies, aimed at ballistic missile defence. An official told the paper there have been "breakthroughs" but that the technology is not yet ready to deploy, with first prototypes expected to reach field testing in the coming months and years.
+
+According to the report, an official said the system must be highly directional so that it does not affect unintended targets. The report concerns defence against missiles, not use on people.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-spains-data-protection-authority-publishes-a-guide-on-biometric-access-control-saying-worker-consent-is-valid-only-with.md · ID: IS-NEWS-2026-12-03-SPAINS-DATA-PROTECTION-AUTHORITY-PUBLISHES-A-GUIDE-ON-BIOMETRIC-ACCESS-CONTROL-SAYING-WORKER-CONSENT-IS-VALID-ONLY-WITH =====
+
+```yaml
+id: IS-NEWS-2026-12-03-SPAINS-DATA-PROTECTION-AUTHORITY-PUBLISHES-A-GUIDE-ON-BIOMETRIC-ACCESS-CONTROL-SAYING-WORKER-CONSENT-IS-VALID-ONLY-WITH
+slug: 2026-12-03-spains-data-protection-authority-publishes-a-guide-on-biometric-access-control-saying-worker-consent-is-valid-only-with
+title: Spain's data-protection authority publishes a guide on biometric access control, saying worker consent is valid only with a real non-biometric alternative
+title_original: La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones
+title_language: Spanish
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Agencia Española de Protección de Datos
+source_type: Official
+issuing_office: Press office
+url: https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Spain
+stage: 
+related: 
+summary_status: draft
+found_via: Spanish-language search, 4 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Spain's data-protection authority publishes a guide on biometric access control, saying worker consent is valid only with a real non-biometric alternative
+
+*Agencia Española de Protección de Datos, 2026-12-03. Original, in Spanish: <https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones>. Title translated from the Spanish.*
+
+Spain's data-protection authority (AEPD) says its new guide for companies, public bodies and professionals separates biometric identification, matching one person against many, from verification against a single record, and says "not all biometric systems carry the same risk". The authority says an operator must document whether a less intrusive option, such as a card or code, would work as well.
+
+According to the AEPD, a worker's consent is valid only when a real non-biometric alternative is offered without penalty. The authority notes that the guide may change if the EU's proposed Digital Omnibus reform alters the rules. (Summary translated from the Spanish.)
+
+
+===== FILE: news/IS_NEWS_2026-12-03-taiwan-court-sentences-a-hong-kong-gang-member-to-four-and-a-half-years-for-an-assault-that-prosecutors-called-transnati.md · ID: IS-NEWS-2026-12-03-TAIWAN-COURT-SENTENCES-A-HONG-KONG-GANG-MEMBER-TO-FOUR-AND-A-HALF-YEARS-FOR-AN-ASSAULT-THAT-PROSECUTORS-CALLED-TRANSNATI =====
+
+```yaml
+id: IS-NEWS-2026-12-03-TAIWAN-COURT-SENTENCES-A-HONG-KONG-GANG-MEMBER-TO-FOUR-AND-A-HALF-YEARS-FOR-AN-ASSAULT-THAT-PROSECUTORS-CALLED-TRANSNATI
+slug: 2026-12-03-taiwan-court-sentences-a-hong-kong-gang-member-to-four-and-a-half-years-for-an-assault-that-prosecutors-called-transnati
+title: Taiwan court sentences a Hong Kong gang member to four and a half years for an assault that prosecutors called transnational repression
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Taipei Times
+source_type: News
+issuing_office: 
+url: https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868826
+archived_url: 
+industry: 
+event: Transnational repression
+country: Taiwan
+stage: 
+related: 
+summary_status: draft
+found_via: Asia-Pacific search, 4 Dec 2026; also reported by Focus Taiwan (https://focustaiwan.tw/society/202612030021); title reworded to leave out names
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Taiwan court sentences a Hong Kong gang member to four and a half years for an assault that prosecutors called transnational repression
+
+*Taipei Times, 2026-12-03. Original: <https://www.taipeitimes.com/News/taiwan/archives/2026/12/03/2003868826>*
+
+The Taipei Times reports that the Taichung District Court sentenced a man from Hong Kong to four years and six months under Taiwan's organised crime law for assaulting the head of a think tank in a hotel lobby in July. Prosecutors said a triad figure funded a cross-border team to silence speech, and described the attack as transnational repression, according to the report.
+
+The ruling can be appealed, and wanted notices have been issued for four other suspects, the paper reports. Those not yet tried are presumed innocent.
+
+
 ===== FILE: news/IS_NEWS_2026-12-03-taiwanese-legislators-and-scholars-call-for-security-law-changes-so-that-cross-border-intimidation-by-china-can-be-prose.md · ID: IS-NEWS-2026-12-03-TAIWANESE-LEGISLATORS-AND-SCHOLARS-CALL-FOR-SECURITY-LAW-CHANGES-SO-THAT-CROSS-BORDER-INTIMIDATION-BY-CHINA-CAN-BE-PROSE =====
 
 ```yaml
@@ -46881,6 +47445,388 @@ disclaimer: meta/IS_META_terms.md
 The Taipei Times reports that a governing-party legislator says Taiwan's Anti-Infiltration Act and National Security Act cannot deter transnational repression, and that he has filed amendments.
 
 According to the paper, a private investigation firm hired by a Hong Kong resident to follow a legislator pleaded guilty but could be charged only under the Personal Data Protection Act, and men allegedly linked to a Hong Kong triad who assaulted a think-tank head were charged only with assault and organised-crime offences. A scholar proposed that "gray zone" actors be required to disclose their funding; no government response is reported.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-us-justice-department-issues-guidance-on-how-prosecutors-will-judge-corporate-compliance-programmes-at-companies-that-de.md · ID: IS-NEWS-2026-12-03-US-JUSTICE-DEPARTMENT-ISSUES-GUIDANCE-ON-HOW-PROSECUTORS-WILL-JUDGE-CORPORATE-COMPLIANCE-PROGRAMMES-AT-COMPANIES-THAT-DE =====
+
+```yaml
+id: IS-NEWS-2026-12-03-US-JUSTICE-DEPARTMENT-ISSUES-GUIDANCE-ON-HOW-PROSECUTORS-WILL-JUDGE-CORPORATE-COMPLIANCE-PROGRAMMES-AT-COMPANIES-THAT-DE
+slug: 2026-12-03-us-justice-department-issues-guidance-on-how-prosecutors-will-judge-corporate-compliance-programmes-at-companies-that-de
+title: US Justice Department issues guidance on how prosecutors will judge corporate compliance programmes at companies that develop or use advanced AI
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: U.S. Department of Justice
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance
+archived_url: 
+industry: Artificial intelligence
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: justice.gov press-release feed, 4 Dec 2026 (release 26-1430)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US Justice Department issues guidance on how prosecutors will judge corporate compliance programmes at companies that develop or use advanced AI
+
+*U.S. Department of Justice, 2026-12-03. Original: <https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance>*
+
+The Justice Department says its Super Intelligence Task Force has issued guidance that prosecutors will use to assess the compliance programmes of companies that develop, deploy or use what it calls super intelligence. The department says such systems can create new ways for crimes to be committed and that it will keep investigating and prosecuting misconduct involving them.
+
+A task-force co-chair is quoted saying companies should account for these risks, including by limiting what AI agents are authorised to do, monitoring their impact in real time and welcoming independent testing.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-us-residency-accreditor-proposes-dropping-a-common-requirement-to-teach-pain-management-and-recognition-of-substance-use.md · ID: IS-NEWS-2026-12-03-US-RESIDENCY-ACCREDITOR-PROPOSES-DROPPING-A-COMMON-REQUIREMENT-TO-TEACH-PAIN-MANAGEMENT-AND-RECOGNITION-OF-SUBSTANCE-USE =====
+
+```yaml
+id: IS-NEWS-2026-12-03-US-RESIDENCY-ACCREDITOR-PROPOSES-DROPPING-A-COMMON-REQUIREMENT-TO-TEACH-PAIN-MANAGEMENT-AND-RECOGNITION-OF-SUBSTANCE-USE
+slug: 2026-12-03-us-residency-accreditor-proposes-dropping-a-common-requirement-to-teach-pain-management-and-recognition-of-substance-use
+title: US residency accreditor proposes dropping a common requirement to teach pain management and recognition of substance-use disorder, STAT reports
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: STAT
+source_type: News
+issuing_office: 
+url: https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/
+archived_url: 
+industry: Biotechnology & health
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language health search, 4 Dec 2026 (open question on what doctors are taught)
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US residency accreditor proposes dropping a common requirement to teach pain management and recognition of substance-use disorder, STAT reports
+
+*STAT, 2026-12-03. Original: <https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/>*
+
+STAT reports that the body that accredits US medical residency programmes has proposed removing a common requirement to teach residents pain management and how to recognise substance-use disorder, as part of a 43% cut in common requirements that would take effect in July 2028. A board decision is expected in June 2027, according to the report.
+
+STAT reports that family-medicine and addiction-medicine groups have signed a letter opposing the change, and that the accreditor says specialty committees can still set their own requirements.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-us-state-department-procurement-papers-estimate-about-180-million-facial-recognition-searches-a-year-in-its-passport-and.md · ID: IS-NEWS-2026-12-03-US-STATE-DEPARTMENT-PROCUREMENT-PAPERS-ESTIMATE-ABOUT-180-MILLION-FACIAL-RECOGNITION-SEARCHES-A-YEAR-IN-ITS-PASSPORT-AND =====
+
+```yaml
+id: IS-NEWS-2026-12-03-US-STATE-DEPARTMENT-PROCUREMENT-PAPERS-ESTIMATE-ABOUT-180-MILLION-FACIAL-RECOGNITION-SEARCHES-A-YEAR-IN-ITS-PASSPORT-AND
+slug: 2026-12-03-us-state-department-procurement-papers-estimate-about-180-million-facial-recognition-searches-a-year-in-its-passport-and
+title: US State Department procurement papers estimate about 180 million facial-recognition searches a year in its passport and visa biometric system
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Biometric Update
+source_type: News
+issuing_office: 
+url: https://www.biometricupdate.com/202612/us-puts-passport-and-visa-facial-recognition-workload-at-180m-searches-a-year
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Contracts & deployments
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 4 Dec 2026
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US State Department procurement papers estimate about 180 million facial-recognition searches a year in its passport and visa biometric system
+
+*Biometric Update, 2026-12-03. Original: <https://www.biometricupdate.com/202612/us-puts-passport-and-visa-facial-recognition-workload-at-180m-searches-a-year>*
+
+Biometric Update reports that a State Department procurement amendment, revised on 2 December, estimates about 180 million facial-recognition searches a year in its integrated biometric system, about 105 million of them against two watchlists. The outlet notes that the figures count transactions, not people.
+
+According to the report, the documents list a gallery that does not appear in the department's 2024 privacy impact assessment, and the department has not explained it. Responses are due on 11 December, and the contract could run to 2032.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-white-house-release-congressional-bill-h-r-2347-signed-into-law.md · ID: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-CONGRESSIONAL-BILL-H-R-2347-SIGNED-INTO-LAW =====
+
+```yaml
+id: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-CONGRESSIONAL-BILL-H-R-2347-SIGNED-INTO-LAW
+slug: 2026-12-03-white-house-release-congressional-bill-h-r-2347-signed-into-law
+title: White House release: Congressional Bill H.R. 2347 Signed into Law
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov briefings and statements listing, 4 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Congressional Bill H.R. 2347 Signed into Law
+
+*The White House, 2026-12-03. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/>*
+
+The White House said the President signed H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026. It said the act streamlines reviews under several environmental laws, expands federal authority over interstate power transmission, speeds approval of energy projects, and excludes non-punitive damages for sexual assault from taxable income.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-white-house-release-fact-sheet-president-signs-bipartisan-american-affordability-and-jobs-act-into-law.md · ID: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-FACT-SHEET-PRESIDENT-SIGNS-BIPARTISAN-AMERICAN-AFFORDABILITY-AND-JOBS-ACT-INTO-LAW =====
+
+```yaml
+id: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-FACT-SHEET-PRESIDENT-SIGNS-BIPARTISAN-AMERICAN-AFFORDABILITY-AND-JOBS-ACT-INTO-LAW
+slug: 2026-12-03-white-house-release-fact-sheet-president-signs-bipartisan-american-affordability-and-jobs-act-into-law
+title: White House release: Fact Sheet: President [name] Signs Bipartisan American Affordability and Jobs Act into Law
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov fact-sheets listing, 4 Dec 2026 (decision 0052); title is the department's own, quoted, with the President's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Fact Sheet: President [name] Signs Bipartisan American Affordability and Jobs Act into Law
+
+*The White House, 2026-12-03. Original: <https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/>*
+
+The White House said the newly signed permitting law sets deadlines for federal reviews to speed up infrastructure and energy projects. It said the law also requires data centres to cover their own electricity costs.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-white-house-release-nominations-sent-to-the-senate.md · ID: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE =====
+
+```yaml
+id: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-NOMINATIONS-SENT-TO-THE-SENATE
+slug: 2026-12-03-white-house-release-nominations-sent-to-the-senate
+title: White House release: Nominations Sent to the Senate
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential-actions listing, 4 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Nominations Sent to the Senate
+
+*The White House, 2026-12-03. Original: <https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/>*
+
+The White House said the President sent the Senate five nominations to the Tennessee Valley Authority Board of Directors. One fills an unexpired term, one is a reappointment and three are new terms ending between 2027 and 2032.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-white-house-release-president-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again.md · ID: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-PRESIDENT-SIGNS-LANDMARK-PERMITTING-REFORM-TO-CUT-ENERGY-BILLS-AND-GET-AMERICA-BUILDING-AGAIN =====
+
+```yaml
+id: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-PRESIDENT-SIGNS-LANDMARK-PERMITTING-REFORM-TO-CUT-ENERGY-BILLS-AND-GET-AMERICA-BUILDING-AGAIN
+slug: 2026-12-03-white-house-release-president-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again
+title: White House release: President [name] Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov releases listing, 4 Dec 2026 (decision 0052); title is the department's own, quoted, with the President's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: President [name] Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again
+
+*The White House, 2026-12-03. Original: <https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/>*
+
+The White House said the President signed the Bipartisan American Affordability and Jobs Act of 2026, which it called the most significant permitting overhaul in generations. It said the law will shorten environmental reviews, limit lawsuits that stall projects and lower household energy costs, and it quoted officials and industry groups who support it.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-white-house-release-presidential-message-on-national-impaired-driving-prevention-month.md · ID: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-PRESIDENTIAL-MESSAGE-ON-NATIONAL-IMPAIRED-DRIVING-PREVENTION-MONTH =====
+
+```yaml
+id: IS-NEWS-2026-12-03-WHITE-HOUSE-RELEASE-PRESIDENTIAL-MESSAGE-ON-NATIONAL-IMPAIRED-DRIVING-PREVENTION-MONTH
+slug: 2026-12-03-white-house-release-presidential-message-on-national-impaired-driving-prevention-month
+title: White House release: Presidential Message on National Impaired Driving Prevention Month
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-03
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov briefings and statements listing, 4 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Presidential Message on National Impaired Driving Prevention Month
+
+*The White House, 2026-12-03. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/>*
+
+The White House said the President is marking National Impaired Driving Prevention Month and urged drivers never to drive impaired, citing about 12,000 deaths a year in the United States from alcohol-impaired driving. The message credits enforcement campaigns with lowering traffic deaths and links road safety to immigration enforcement.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md · ID: IS-NEWS-2026-12-04-FORMER-POLICE-OFFICER-IN-AUSTRALIA-PLEADS-GUILTY-TO-STALKING-27-PEOPLE-AFTER-TRACKING-TAGS-WERE-FOUND-FIXED-TO-WOMENS-CA =====
+
+```yaml
+id: IS-NEWS-2026-12-04-FORMER-POLICE-OFFICER-IN-AUSTRALIA-PLEADS-GUILTY-TO-STALKING-27-PEOPLE-AFTER-TRACKING-TAGS-WERE-FOUND-FIXED-TO-WOMENS-CA
+slug: 2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca
+title: Former police officer in Australia pleads guilty to stalking 27 people, after tracking tags were found fixed to women's cars
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: ABC News (Australia)
+source_type: News
+issuing_office: 
+url: https://www.abc.net.au/news/2026-12-04/former-police-officer-admits-using-airtags-to-stalk-victims/107461628
+archived_url: 
+industry: 
+event: Courts & litigation
+country: Australia
+stage: 
+related: 
+summary_status: draft
+found_via: Asia-Pacific search, 4 Dec 2026; reworded to leave out the defendant's name and the product name
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Former police officer in Australia pleads guilty to stalking 27 people, after tracking tags were found fixed to women's cars
+
+*ABC News (Australia), 2026-12-04. Original: <https://www.abc.net.au/news/2026-12-04/former-police-officer-admits-using-airtags-to-stalk-victims/107461628>*
+
+ABC News reports that a former Victorian police officer pleaded guilty in Frankston Magistrates' Court to stalking 27 people. According to the report, four women found tracking tags attached to their cars with magnets between June and August, and police traced the tags to his account; a search of his home found a diary of vehicle registrations and movements.
+
+The defence told the court he was experiencing delusions at the time, while prosecutors are seeking a prison term, the ABC reports. He is due back in court on 16 December. The report does not say how he obtained the registrations.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho.md · ID: IS-NEWS-2026-12-04-JAPANS-NATIONAL-POLICE-AGENCY-TELLS-PARLIAMENT-THAT-14-ORDERS-FORCING-SUSPECTS-TO-HAND-OVER-SMARTPHONE-DATA-USED-A-METHO =====
+
+```yaml
+id: IS-NEWS-2026-12-04-JAPANS-NATIONAL-POLICE-AGENCY-TELLS-PARLIAMENT-THAT-14-ORDERS-FORCING-SUSPECTS-TO-HAND-OVER-SMARTPHONE-DATA-USED-A-METHO
+slug: 2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho
+title: Japan's National Police Agency tells parliament that 14 orders forcing suspects to hand over smartphone data used a method the Supreme Court has ruled unlawful
+title_original: 違法手法、全国で１４件　スマホデータ提供命令―警察庁
+title_language: Japanese
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Jiji Press
+source_type: News
+issuing_office: 
+url: https://www.jiji.com/jc/article?k=2026120404211&g=soc
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Japan
+stage: 
+related: 
+summary_status: draft
+found_via: Japanese-language search, 4 Dec 2026; title translated; the questioning legislator's name left out
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Japan's National Police Agency tells parliament that 14 orders forcing suspects to hand over smartphone data used a method the Supreme Court has ruled unlawful
+
+*Jiji Press, 2026-12-04. Original, in Japanese: <https://www.jiji.com/jc/article?k=2026120404211&g=soc>. Title translated from the Japanese.*
+
+Jiji Press reports that Japan's National Police Agency told the lower house judicial affairs committee on 4 December that investigators used a method the Supreme Court has ruled unlawful in 14 orders requiring suspects and others to hand over electronic records such as smartphone data. The orders were introduced in May 2026 under the revised Code of Criminal Procedure, and according to the Supreme Court, courts had issued 112 such warrants by the end of October.
+
+The justice ministry said it has not counted similar orders issued by prosecutors, Jiji reports. Jiji links the disclosure to an earlier report that the Supreme Court had cancelled one such order as unlawful, the first ruling under the revised law. (Summary translated from the Japanese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-04-security-researchers-report-a-cyber-espionage-campaign-they-attribute-to-china-based-operators-that-targeted-taiwans-thr.md · ID: IS-NEWS-2026-12-04-SECURITY-RESEARCHERS-REPORT-A-CYBER-ESPIONAGE-CAMPAIGN-THEY-ATTRIBUTE-TO-CHINA-BASED-OPERATORS-THAT-TARGETED-TAIWANS-THR =====
+
+```yaml
+id: IS-NEWS-2026-12-04-SECURITY-RESEARCHERS-REPORT-A-CYBER-ESPIONAGE-CAMPAIGN-THEY-ATTRIBUTE-TO-CHINA-BASED-OPERATORS-THAT-TARGETED-TAIWANS-THR
+slug: 2026-12-04-security-researchers-report-a-cyber-espionage-campaign-they-attribute-to-china-based-operators-that-targeted-taiwans-thr
+title: Security researchers report a cyber-espionage campaign they attribute to China-based operators that targeted Taiwan's three main political parties and drone suppliers
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Taipei Times
+source_type: News
+issuing_office: 
+url: https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868848
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: Taiwan
+stage: 
+related: 
+summary_status: draft
+found_via: Asia-Pacific search, 4 Dec 2026; title reworded to leave out party and company names
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Security researchers report a cyber-espionage campaign they attribute to China-based operators that targeted Taiwan's three main political parties and drone suppliers
+
+*Taipei Times, 2026-12-04. Original: <https://www.taipeitimes.com/News/front/archives/2026/12/04/2003868848>*
+
+The Taipei Times reports that a security firm described a campaign in which operators used code-hosting repositories to send commands to malware, with targets including Taiwan's three main political parties, two military drone suppliers and contractors handling water and industrial-control files. The firm attributes the campaign to China-based operators, citing working hours and holiday patterns, and the paper says two other security companies also link it to China-based or Chinese-speaking groups.
+
+According to the report, the hosting platform removed 104 repositories and emergency response teams in 17 countries were notified. The attribution is the researchers'; the paper does not report a response from Beijing.
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====
