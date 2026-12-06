@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1292
-approx_tokens: 745,397
+files: 1312
+approx_tokens: 757,693
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1292 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1312 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1277,6 +1277,7 @@ This file joins 1292 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-02-dhs-release-worst-of-the-worst-ice-arrests-murderers-pedophiles-and-sexual-predators.md` — DHS release: WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators
 - `news/IS_NEWS_2026-12-02-former-interpol-presidents-wife-asks-the-police-organisation-to-demand-proof-of-life-from-china-as-its-general-assembly.md` — Former Interpol president's wife asks the police organisation to demand proof of life from China, as its general assembly meets in Hong Kong
 - `news/IS_NEWS_2026-12-02-japans-parliament-passes-a-law-letting-police-remotely-analyse-data-on-phones-used-by-fluid-criminal-groups-under-a-judg.md` — Japan's parliament passes a law letting police remotely analyse data on phones used by fluid criminal groups, under a judge's warrant
+- `news/IS_NEWS_2026-12-02-montana-bill-would-extend-the-states-neural-data-consent-rules-expressly-to-neurotechnology-companies.md` — Montana bill would extend the state's neural-data consent rules expressly to neurotechnology companies
 - `news/IS_NEWS_2026-12-02-polands-prosecutor-general-tells-parliament-the-spyware-investigation-has-44-injured-parties-and-nine-suspects-as-the-pr.md` — Poland's prosecutor general tells parliament the spyware investigation has 44 injured parties and nine suspects, as the prime minister says he, his family and his lawyer were surveilled
 - `news/IS_NEWS_2026-12-02-relatives-of-belarusians-abroad-receive-calls-from-people-presenting-as-security-officials-urging-emigrants-to-visit-emb.md` — Relatives of Belarusians abroad receive calls from people presenting as security officials, urging emigrants to visit embassies for an amnesty, an exile outlet reports
 - `news/IS_NEWS_2026-12-02-uk-counter-terrorism-police-arrest-two-people-on-suspicion-of-assisting-irans-intelligence-services-a-persian-language-o.md` — UK counter-terrorism police arrest two people on suspicion of assisting Iran's intelligence services, a Persian-language outlet reports
@@ -1288,6 +1289,7 @@ This file joins 1292 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-02-white-house-release-first-lady-name-todays-acts-of-generosity-can-inspire-tomorrows-innovators.md` — White House release: First Lady [name]: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators
 - `news/IS_NEWS_2026-12-02-white-house-release-presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine.md` — White House release: Presidential Message on the 203rd Anniversary of the Monroe Doctrine
 - `news/IS_NEWS_2026-12-02-white-house-release-tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings.md` — White House release: TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings
+- `news/IS_NEWS_2026-12-03-a-japanese-company-plans-ai-that-infers-disaster-survivors-fatigue-and-tension-from-faces-voices-and-involuntary-body-signals-i.md` — A Japanese company plans AI that infers disaster survivors' fatigue and tension from faces, voices and involuntary body signals in evacuation shelters
 - `news/IS_NEWS_2026-12-03-analysis-future-of-privacy-forum-reports-on-the-10th-brussels-privacy-symposium-and-the-eus-proposed-data-protection-reforms.md` — Future of Privacy Forum reports on the 10th Brussels Privacy Symposium and the EU's proposed data-protection reforms
 - `news/IS_NEWS_2026-12-03-brazils-supreme-court-keeps-a-federal-police-officer-in-custody-on-suspicion-of-belonging-to-a-group-accused-of-spying-o.md` — Brazil's Supreme Court keeps a federal police officer in custody on suspicion of belonging to a group accused of spying on and intimidating a failed bank owner's opponents
 - `news/IS_NEWS_2026-12-03-cdc-reports-us-overdose-deaths-fell-by-about-a-quarter-in-2024-and-finds-rising-fentanyl-concentrations-in-urine-tests-i.md` — CDC reports US overdose deaths fell by about a quarter in 2024 and finds rising fentanyl concentrations in urine tests in the West
@@ -1297,6 +1299,7 @@ This file joins 1292 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-03-dhs-release-sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-for-releasing-illegal-alien-charged-wi.md` — DHS release: SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking
 - `news/IS_NEWS_2026-12-03-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers
 - `news/IS_NEWS_2026-12-03-israels-defence-ministry-says-it-is-developing-high-powered-microwave-directed-energy-technology-for-missile-defence-wit.md` — Israel's defence ministry says it is developing high-powered microwave directed-energy technology for missile defence, with field tests of prototypes expected
+- `news/IS_NEWS_2026-12-03-nhs-figures-show-mental-health-prescribing-in-england-rose-in-every-main-drug-group-from-july-to-september-2026-with-adhd-medic.md` — NHS figures show mental-health prescribing in England rose in every main drug group from July to September 2026, with ADHD medicine items and patients up 8% in a quarter
 - `news/IS_NEWS_2026-12-03-spains-data-protection-authority-publishes-a-guide-on-biometric-access-control-saying-worker-consent-is-valid-only-with.md` — Spain's data-protection authority publishes a guide on biometric access control, saying worker consent is valid only with a real non-biometric alternative
 - `news/IS_NEWS_2026-12-03-taiwan-court-sentences-a-hong-kong-gang-member-to-four-and-a-half-years-for-an-assault-that-prosecutors-called-transnati.md` — Taiwan court sentences a Hong Kong gang member to four and a half years for an assault that prosecutors called transnational repression
 - `news/IS_NEWS_2026-12-03-taiwanese-legislators-and-scholars-call-for-security-law-changes-so-that-cross-border-intimidation-by-china-can-be-prose.md` — Taiwanese legislators and scholars call for security-law changes so that cross-border intimidation by China can be prosecuted, citing a surveillance case charged only as a data offence
@@ -1308,9 +1311,26 @@ This file joins 1292 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-03-white-house-release-nominations-sent-to-the-senate.md` — White House release: Nominations Sent to the Senate
 - `news/IS_NEWS_2026-12-03-white-house-release-president-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again.md` — White House release: President [name] Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again
 - `news/IS_NEWS_2026-12-03-white-house-release-presidential-message-on-national-impaired-driving-prevention-month.md` — White House release: Presidential Message on National Impaired Driving Prevention Month
+- `news/IS_NEWS_2026-12-04-analysis-does-the-united-states-have-an-ai-policy-without-a-federal-ai-law-a-class-comparing-the-2025-ai-action-plan-with-what.md` — Does the United States have an AI policy without a federal AI law? A class comparing the 2025 AI Action Plan with what has happened since
+- `news/IS_NEWS_2026-12-04-dhs-release-dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-for-providing-material-support-to-a-foreign-te.md` — DHS release: DHS, DOJ, and Homeland Security Task Force Partners Indict Florida Man for Providing Material Support to a Foreign Terrorist Organization
+- `news/IS_NEWS_2026-12-04-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sexual Predators, and Violent Assailants
+- `news/IS_NEWS_2026-12-04-draft-council-of-europe-assembly-resolution-would-call-russias-three-intelligence-services-terrorist-organisations-citing-trans.md` — Draft Council of Europe assembly resolution would call Russia's three intelligence services terrorist organisations, citing transnational repression and poisonings
 - `news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md` — Former police officer in Australia pleads guilty to stalking 27 people, after tracking tags were found fixed to women's cars
+- `news/IS_NEWS_2026-12-04-hungarys-prime-minister-says-a-government-review-found-the-domestic-intelligence-agency-was-used-to-monitor-opposition-politici.md` — Hungary's prime minister says a government review found the domestic intelligence agency was used to monitor opposition politicians, activists and critics under the previous government
 - `news/IS_NEWS_2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho.md` — Japan's National Police Agency tells parliament that 14 orders forcing suspects to hand over smartphone data used a method the Supreme Court has ruled unlawful
+- `news/IS_NEWS_2026-12-04-reuters-reports-that-hackers-us-officials-link-to-irans-intelligence-ministry-stole-us-jail-data-and-used-inmates-tablets-to-se.md` — Reuters reports that hackers US officials link to Iran's intelligence ministry stole US jail data and used inmates' tablets to send bomb threats
 - `news/IS_NEWS_2026-12-04-security-researchers-report-a-cyber-espionage-campaign-they-attribute-to-china-based-operators-that-targeted-taiwans-thr.md` — Security researchers report a cyber-espionage campaign they attribute to China-based operators that targeted Taiwan's three main political parties and drone suppliers
+- `news/IS_NEWS_2026-12-04-serbias-prosecutorial-council-opens-disciplinary-proceedings-against-belgrades-higher-public-prosecutor-and-six-prosecutors-ove.md` — Serbia's prosecutorial council opens disciplinary proceedings against Belgrade's higher public prosecutor and six prosecutors over cases that include the sound-cannon inquiry
+- `news/IS_NEWS_2026-12-04-taiwans-premier-says-private-investigation-firms-must-not-become-local-helpers-in-transnational-repression-and-orders-draft-rul.md` — Taiwan's premier says private investigation firms must not become local helpers in transnational repression and orders draft rules for the industry by the end of the year
+- `news/IS_NEWS_2026-12-04-ukraine-and-poland-say-they-exposed-a-network-run-for-russian-intelligence-that-planned-car-bombs-and-poisoned-parcels-for-ukra.md` — Ukraine and Poland say they exposed a network run for Russian intelligence that planned car bombs and poisoned parcels for Ukrainian soldiers
+- `news/IS_NEWS_2026-12-04-us-justice-department-says-a-former-national-security-adviser-was-sentenced-to-six-months-for-keeping-and-sending-classified-ma.md` — US Justice Department says a former national security adviser was sentenced to six months for keeping and sending classified material through personal accounts, one of which was later hacked
+- `news/IS_NEWS_2026-12-04-white-house-release-fact-sheet-president-name-preserves-american-icon-name-s-legacy-against-radicals-who-seek-to-tear-down-amer.md` — White House release: Fact Sheet: President [name] Preserves American Icon [name]’s Legacy Against Radicals Who Seek to Tear Down American Culture
+- `news/IS_NEWS_2026-12-04-white-house-release-name-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highw.md` — White House release: [name] Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways
+- `news/IS_NEWS_2026-12-04-white-house-release-national-pearl-harbor-remembrance-day-2026.md` — White House release: NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026
+- `news/IS_NEWS_2026-12-04-white-house-release-presidential-message-on-hanukkah.md` — White House release: Presidential Message on Hanukkah
+- `news/IS_NEWS_2026-12-04-white-house-release-renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-name.md` — White House release: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON [name]
+- `news/IS_NEWS_2026-12-05-china-begins-preparing-a-national-brain-computer-interface-data-centre-to-pool-clinical-and-research-brain-data-and-train-found.md` — China begins preparing a national brain-computer interface data centre to pool clinical and research brain data and train foundation models
+- `news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md` — US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1329,23 +1349,23 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1291 items, 2011-09-21 to 2026-12-04: 463 official, 342 analysis, 275 news, 183 trade press, 28 research.
-- 1291 of 1291 carry a summary so far; the rest say so.
+- 1311 items, 2011-09-21 to 2026-12-05: 472 official, 343 analysis, 283 news, 185 trade press, 28 research.
+- 1311 of 1311 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 386 |
-|  | 167 |
-| Contracts & deployments | 146 |
-| Courts & litigation | 139 |
-| Espionage & foreign agents | 106 |
-| Research & breakthroughs | 91 |
+| Regulation & law | 390 |
+|  | 171 |
+| Contracts & deployments | 147 |
+| Courts & litigation | 141 |
+| Espionage & foreign agents | 110 |
+| Research & breakthroughs | 92 |
 | Technology theft & export control | 61 |
-| Transnational repression | 50 |
-| Reports & statistics | 49 |
+| Transnational repression | 52 |
+| Reports & statistics | 51 |
 | Murder for hire & violent plots | 25 |
 | Public health | 23 |
 | Outages & disruptions | 21 |
@@ -46618,6 +46638,41 @@ Kyodo News, carried by Tokyo Shimbun, reports that the House of Councillors pass
 According to the report, police must first obtain a judge's warrant, must delete information outside its scope and must in principle notify the people targeted afterwards; the government is considering reporting the number of cases to the Diet. The law takes effect within six months of promulgation, Kyodo says. (Summary translated from the Japanese.)
 
 
+===== FILE: news/IS_NEWS_2026-12-02-montana-bill-would-extend-the-states-neural-data-consent-rules-expressly-to-neurotechnology-companies.md · ID: IS-NEWS-2026-12-02-MONTANA-BILL-WOULD-EXTEND-THE-STATES-NEURAL-DATA-CONSENT-RULES-EXPRESSLY-TO-NEUROTECHNOLOGY-COMPANIES =====
+
+```yaml
+id: IS-NEWS-2026-12-02-MONTANA-BILL-WOULD-EXTEND-THE-STATES-NEURAL-DATA-CONSENT-RULES-EXPRESSLY-TO-NEUROTECHNOLOGY-COMPANIES
+slug: 2026-12-02-montana-bill-would-extend-the-states-neural-data-consent-rules-expressly-to-neurotechnology-companies
+title: Montana bill would extend the state's neural-data consent rules expressly to neurotechnology companies
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Cooley (law firm analysis)
+source_type: Trade press
+issuing_office: 
+url: https://www.cooley.com/news/insight/2026/2026-12-03-montana-on-the-brain-again-proposed-neural-privacy-changes-for-neurotech-companies
+archived_url: 
+industry: Neurotechnology
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 5 Dec 2026; law-firm client alert (the official bill page was not opened); the sponsoring senator is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Montana bill would extend the state's neural-data consent rules expressly to neurotechnology companies
+
+*Cooley (law firm analysis), 2026-12-02. Original: <https://www.cooley.com/news/insight/2026/2026-12-03-montana-on-the-brain-again-proposed-neural-privacy-changes-for-neurotech-companies>*
+
+Cooley, a law firm, reports that Montana Senate Bill 23 would add neurotechnology to the definitions of entity, express consent and processor in the state's Genetic Information Privacy Act, to which neural data was added in 2025. In Cooley's reading, the bill would apply the act's consent disclosures, separate consent for secondary uses and consent for third-party marketing to neurotechnology products, while excluding data inferred from non-neural signals such as pupil dilation or breathing rate.
+
+Cooley notes that some of the act's exceptions, for research and de-identified data, would still refer only to genetic data. The bill has been introduced and has not passed.
+
+
 ===== FILE: news/IS_NEWS_2026-12-02-polands-prosecutor-general-tells-parliament-the-spyware-investigation-has-44-injured-parties-and-nine-suspects-as-the-pr.md · ID: IS-NEWS-2026-12-02-POLANDS-PROSECUTOR-GENERAL-TELLS-PARLIAMENT-THE-SPYWARE-INVESTIGATION-HAS-44-INJURED-PARTIES-AND-NINE-SUSPECTS-AS-THE-PR =====
 
 ```yaml
@@ -47016,6 +47071,41 @@ The White House said six Democratic governors have declined to take part in the 
 It said only two Democratic governors have joined a related savings programme for foster children, and attributed the refusals to political opposition and teachers' unions. Those characterisations are the White House's own.
 
 
+===== FILE: news/IS_NEWS_2026-12-03-a-japanese-company-plans-ai-that-infers-disaster-survivors-fatigue-and-tension-from-faces-voices-and-involuntary-body-signals-i.md · ID: IS-NEWS-2026-12-03-A-JAPANESE-COMPANY-PLANS-AI-THAT-INFERS-DISASTER-SURVIVORS-FATIGUE-AND-TENSION-FROM-FACES-VOICES-AND-INVOLUNTARY-BODY-SIGNALS-I =====
+
+```yaml
+id: IS-NEWS-2026-12-03-A-JAPANESE-COMPANY-PLANS-AI-THAT-INFERS-DISASTER-SURVIVORS-FATIGUE-AND-TENSION-FROM-FACES-VOICES-AND-INVOLUNTARY-BODY-SIGNALS-I
+slug: 2026-12-03-a-japanese-company-plans-ai-that-infers-disaster-survivors-fatigue-and-tension-from-faces-voices-and-involuntary-body-signals-i
+title: A Japanese company plans AI that infers disaster survivors' fatigue and tension from faces, voices and involuntary body signals in evacuation shelters
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Biometric Update
+source_type: Trade press
+issuing_office: 
+url: https://www.biometricupdate.com/202612/nec-wants-ai-to-assess-disaster-survivors-distress-who-answers-when-its-wrong
+archived_url: 
+industry: Artificial intelligence
+event: Research & breakthroughs
+country: Japan
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 5 Dec 2026; company announcement of 1 Dec 2026 reported by Biometric Update
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A Japanese company plans AI that infers disaster survivors' fatigue and tension from faces, voices and involuntary body signals in evacuation shelters
+
+*Biometric Update, 2026-12-03. Original: <https://www.biometricupdate.com/202612/nec-wants-ai-to-assess-disaster-survivors-distress-who-answers-when-its-wrong>*
+
+Biometric Update reports that a Japanese electronics company plans a system that infers fatigue, tension, physical condition and other states from facial expression, voice and involuntary physiological responses, with a language model then suggesting questions and handover steps to shelter volunteers. The company is aiming for practical use in its 2027 financial year and plans facial recognition for identity checks.
+
+The outlet notes that the announcement says nothing about accuracy, data retention or privacy, mentions consent only for profile data rather than the audio and video analysis, and that the link between facial expression and inner state is scientifically disputed.
+
+
 ===== FILE: news/IS_NEWS_2026-12-03-analysis-future-of-privacy-forum-reports-on-the-10th-brussels-privacy-symposium-and-the-eus-proposed-data-protection-reforms.md · ID: IS-NEWS-2026-12-03-ANALYSIS-FUTURE-OF-PRIVACY-FORUM-REPORTS-ON-THE-10TH-BRUSSELS-PRIVACY-SYMPOSIUM-AND-THE-EUS-PROPOSED-DATA-PROTECTION-REFORMS =====
 
 ```yaml
@@ -47338,6 +47428,41 @@ disclaimer: meta/IS_META_terms.md
 The Jerusalem Post reports that the research directorate of Israel's defence ministry is developing high-powered microwave directed-energy technology with two domestic defence companies, aimed at ballistic missile defence. An official told the paper there have been "breakthroughs" but that the technology is not yet ready to deploy, with first prototypes expected to reach field testing in the coming months and years.
 
 According to the report, an official said the system must be highly directional so that it does not affect unintended targets. The report concerns defence against missiles, not use on people.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-nhs-figures-show-mental-health-prescribing-in-england-rose-in-every-main-drug-group-from-july-to-september-2026-with-adhd-medic.md · ID: IS-NEWS-2026-12-03-NHS-FIGURES-SHOW-MENTAL-HEALTH-PRESCRIBING-IN-ENGLAND-ROSE-IN-EVERY-MAIN-DRUG-GROUP-FROM-JULY-TO-SEPTEMBER-2026-WITH-ADHD-MEDIC =====
+
+```yaml
+id: IS-NEWS-2026-12-03-NHS-FIGURES-SHOW-MENTAL-HEALTH-PRESCRIBING-IN-ENGLAND-ROSE-IN-EVERY-MAIN-DRUG-GROUP-FROM-JULY-TO-SEPTEMBER-2026-WITH-ADHD-MEDIC
+slug: 2026-12-03-nhs-figures-show-mental-health-prescribing-in-england-rose-in-every-main-drug-group-from-july-to-september-2026-with-adhd-medic
+title: NHS figures show mental-health prescribing in England rose in every main drug group from July to September 2026, with ADHD medicine items and patients up 8% in a quarter
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: NHS Business Services Authority
+source_type: Official
+issuing_office: 
+url: https://www.nhsbsa.nhs.uk/statistical-collections/medicines-used-mental-health-england/medicines-used-mental-health-england-quarterly-summary-statistics-20262027/medicines-used-mental-health-england-quarterly-summary-statistics-july-september-2026
+archived_url: 
+industry: Biotechnology & health
+event: Reports & statistics
+country: United Kingdom
+stage: 
+related: 
+summary_status: draft
+found_via: health sources (step 5 c2), NHSBSA official statistics, 5 Dec 2026
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# NHS figures show mental-health prescribing in England rose in every main drug group from July to September 2026, with ADHD medicine items and patients up 8% in a quarter
+
+*NHS Business Services Authority, 2026-12-03. Original: <https://www.nhsbsa.nhs.uk/statistical-collections/medicines-used-mental-health-england/medicines-used-mental-health-england-quarterly-summary-statistics-20262027/medicines-used-mental-health-england-quarterly-summary-statistics-july-september-2026>*
+
+The NHS Business Services Authority reports that 25 million antidepressant items were prescribed in England to an estimated 7.3 million identified patients from July to September 2026, up 2.4% in items on the previous quarter. Items for ADHD and other central nervous system stimulants rose 8% to 1.4 million, for 427,000 patients, also up 8%.
+
+Antipsychotic items rose 2.1% to 3.6 million and hypnotic and anxiolytic items rose 2.7% to 3.5 million, for 1.1 million patients. The authority notes that a September data issue counted some Welsh prescriptions as English and says it does not change the main findings.
 
 
 ===== FILE: news/IS_NEWS_2026-12-03-spains-data-protection-authority-publishes-a-guide-on-biometric-access-control-saying-worker-consent-is-valid-only-with.md · ID: IS-NEWS-2026-12-03-SPAINS-DATA-PROTECTION-AUTHORITY-PUBLISHES-A-GUIDE-ON-BIOMETRIC-ACCESS-CONTROL-SAYING-WORKER-CONSENT-IS-VALID-ONLY-WITH =====
@@ -47722,6 +47847,152 @@ disclaimer: meta/IS_META_terms.md
 The White House said the President is marking National Impaired Driving Prevention Month and urged drivers never to drive impaired, citing about 12,000 deaths a year in the United States from alcohol-impaired driving. The message credits enforcement campaigns with lowering traffic deaths and links road safety to immigration enforcement.
 
 
+===== FILE: news/IS_NEWS_2026-12-04-analysis-does-the-united-states-have-an-ai-policy-without-a-federal-ai-law-a-class-comparing-the-2025-ai-action-plan-with-what.md · ID: IS-NEWS-2026-12-04-ANALYSIS-DOES-THE-UNITED-STATES-HAVE-AN-AI-POLICY-WITHOUT-A-FEDERAL-AI-LAW-A-CLASS-COMPARING-THE-2025-AI-ACTION-PLAN-WITH-WHAT =====
+
+```yaml
+id: IS-NEWS-2026-12-04-ANALYSIS-DOES-THE-UNITED-STATES-HAVE-AN-AI-POLICY-WITHOUT-A-FEDERAL-AI-LAW-A-CLASS-COMPARING-THE-2025-AI-ACTION-PLAN-WITH-WHAT
+slug: 2026-12-04-analysis-does-the-united-states-have-an-ai-policy-without-a-federal-ai-law-a-class-comparing-the-2025-ai-action-plan-with-what
+title: Does the United States have an AI policy without a federal AI law? A class comparing the 2025 AI Action Plan with what has happened since
+collection: news
+doc_type: analysis-item
+date: 2026-12-04
+date_precision: day
+publisher: Thinking Freely (Substack)
+source_type: Analysis
+issuing_office: 
+url: https://nitafarahany.substack.com/p/is-there-really-no-us-ai-policy-inside
+archived_url: 
+industry: Artificial intelligence
+event: Regulation & law
+country: United States
+stage: 
+related: 
+kind: analysis
+commentator: Nita Farahany
+summary_status: draft
+found_via: thought-leader analysis (decision 0031), new post, 4 Dec 2026; read from the newsletter email (the full class is free); title in our own words; people named in the class other than the author are not named in the summary
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Does the United States have an AI policy without a federal AI law? A class comparing the 2025 AI Action Plan with what has happened since
+
+*Nita Farahany, Thinking Freely (Substack), 2026-12-04. Original: <https://nitafarahany.substack.com/p/is-there-really-no-us-ai-policy-inside>*
+
+Nita Farahany, a Duke law professor, uses class 22 of her AI law course to argue that the lack of a comprehensive federal AI statute is not the same as having no US AI policy. She sets the July 2025 AI Action Plan's three pillars (innovation, infrastructure, and international diplomacy and security) beside the EU's rights-based approach, and traces what has since become executive orders, including a voluntary pre-release review of frontier models and limits on federal funds for states with AI laws the administration calls onerous.
+
+Drawing on a former White House science official and a think-tank panel, she sets out four views she calls myths: that the policy is only deregulation, that the plan is clear and complete, that the administration speaks with one voice, and that industry wants no regulation. She points to export-control and tariff decisions on advanced chips, a withheld set of records on the model-review framework now in freedom-of-information litigation, federal intervention against a Colorado AI law that was later replaced, and an AI developer's pending court dispute with the Defense Department over limits it set on surveillance and autonomous weapons.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-dhs-release-dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-for-providing-material-support-to-a-foreign-te.md · ID: IS-NEWS-2026-12-04-DHS-RELEASE-DHS-DOJ-AND-HOMELAND-SECURITY-TASK-FORCE-PARTNERS-INDICT-FLORIDA-MAN-FOR-PROVIDING-MATERIAL-SUPPORT-TO-A-FOREIGN-TE =====
+
+```yaml
+id: IS-NEWS-2026-12-04-DHS-RELEASE-DHS-DOJ-AND-HOMELAND-SECURITY-TASK-FORCE-PARTNERS-INDICT-FLORIDA-MAN-FOR-PROVIDING-MATERIAL-SUPPORT-TO-A-FOREIGN-TE
+slug: 2026-12-04-dhs-release-dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-for-providing-material-support-to-a-foreign-te
+title: DHS release: DHS, DOJ, and Homeland Security Task Force Partners Indict Florida Man for Providing Material Support to a Foreign Terrorist Organization
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/04/dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-providing
+archived_url: 
+industry: 
+event: Courts & litigation
+country: United States
+stage: charged
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 4 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version (read through a page fetch; the site refuses plain automated requests); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: DHS, DOJ, and Homeland Security Task Force Partners Indict Florida Man for Providing Material Support to a Foreign Terrorist Organization
+
+*U.S. Department of Homeland Security, 2026-12-04. Original: <https://www.dhs.gov/news/2026/12/04/dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-providing>*
+
+DHS said a federal grand jury in El Paso, Texas, indicted a 29-year-old Florida man on six counts, including conspiracy to provide and providing material support to a designated foreign terrorist organization, and interstate transportation of stolen property. According to the indictment as DHS describes it, he took possession of three rental vehicles under false pretences and drove or delivered them toward Mexico in October for a cartel that the United States designated a foreign terrorist organization in February 2025.
+
+DHS said he was arrested on 29 October and faces up to 20 years in prison on each material-support count if convicted. These are charges; he is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants.md · ID: IS-NEWS-2026-12-04-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-PEDOPHILES-SEXUAL-PREDATORS-AND-VIOLENT-ASSAILANTS =====
+
+```yaml
+id: IS-NEWS-2026-12-04-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-PEDOPHILES-SEXUAL-PREDATORS-AND-VIOLENT-ASSAILANTS
+slug: 2026-12-04-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants
+title: DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sexual Predators, and Violent Assailants
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/04/worst-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 4 Dec 2026 (decision 0052); dhs.gov press-release listing gives the web version (read through a page fetch; the site refuses plain automated requests); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sexual Predators, and Violent Assailants
+
+*U.S. Department of Homeland Security, 2026-12-04. Original: <https://www.dhs.gov/news/2026/12/04/worst-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants>*
+
+DHS listed five people ICE arrested on 3 December 2026, from Honduras (two), Guatemala (two) and Bolivia. DHS said their prior convictions include child sexual offences in Massachusetts and Virginia, sexual conduct and strangulation offences in Minnesota and Pennsylvania, and burglary in Texas.
+
+The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-draft-council-of-europe-assembly-resolution-would-call-russias-three-intelligence-services-terrorist-organisations-citing-trans.md · ID: IS-NEWS-2026-12-04-DRAFT-COUNCIL-OF-EUROPE-ASSEMBLY-RESOLUTION-WOULD-CALL-RUSSIAS-THREE-INTELLIGENCE-SERVICES-TERRORIST-ORGANISATIONS-CITING-TRANS =====
+
+```yaml
+id: IS-NEWS-2026-12-04-DRAFT-COUNCIL-OF-EUROPE-ASSEMBLY-RESOLUTION-WOULD-CALL-RUSSIAS-THREE-INTELLIGENCE-SERVICES-TERRORIST-ORGANISATIONS-CITING-TRANS
+slug: 2026-12-04-draft-council-of-europe-assembly-resolution-would-call-russias-three-intelligence-services-terrorist-organisations-citing-trans
+title: Draft Council of Europe assembly resolution would call Russia's three intelligence services terrorist organisations, citing transnational repression and poisonings
+title_original: В ПАСЕ внесли проект резолюции о признании ФСБ, СВР и ГРУ террористическими организациями
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Novaya Gazeta Europe
+source_type: News
+issuing_office: 
+url: https://novayagazeta.eu/articles/2026/12/04/v-pase-vnesli-proekt-rezoliutsii-o-priznanii-fsb-svr-i-gru-terroristicheskimi-organizatsiiami-news
+archived_url: 
+industry: 
+event: Transnational repression
+country: 
+stage: 
+related: 
+summary_status: draft
+found_via: Russian-language search, 4-5 Dec 2026; Novaya Gazeta Europe (Russian independent outlet in exile); title translated; the member who tabled it is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Draft Council of Europe assembly resolution would call Russia's three intelligence services terrorist organisations, citing transnational repression and poisonings
+
+*Novaya Gazeta Europe, 2026-12-04. Original, in Russian: <https://novayagazeta.eu/articles/2026/12/04/v-pase-vnesli-proekt-rezoliutsii-o-priznanii-fsb-svr-i-gru-terroristicheskimi-organizatsiiami-news>. Title translated from the Russian.*
+
+Novaya Gazeta Europe reports that a member of the Parliamentary Assembly of the Council of Europe has tabled a draft resolution, co-signed by 26 members from several countries, that would call Russia's FSB, SVR and GRU terrorist organisations. The draft condemns the services for transnational repression, killings outside the law, poisonings, arson and sabotage, and accuses them of running filtration camps in occupied Ukraine.
+
+According to the report, the assembly's legal affairs and human rights committee has begun discussing the draft, which is expected at the January 2027 part-session. It is a draft and has not been adopted. (Summary translated from the Russian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md · ID: IS-NEWS-2026-12-04-FORMER-POLICE-OFFICER-IN-AUSTRALIA-PLEADS-GUILTY-TO-STALKING-27-PEOPLE-AFTER-TRACKING-TAGS-WERE-FOUND-FIXED-TO-WOMENS-CA =====
 
 ```yaml
@@ -47755,6 +48026,41 @@ disclaimer: meta/IS_META_terms.md
 ABC News reports that a former Victorian police officer pleaded guilty in Frankston Magistrates' Court to stalking 27 people. According to the report, four women found tracking tags attached to their cars with magnets between June and August, and police traced the tags to his account; a search of his home found a diary of vehicle registrations and movements.
 
 The defence told the court he was experiencing delusions at the time, while prosecutors are seeking a prison term, the ABC reports. He is due back in court on 16 December. The report does not say how he obtained the registrations.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-hungarys-prime-minister-says-a-government-review-found-the-domestic-intelligence-agency-was-used-to-monitor-opposition-politici.md · ID: IS-NEWS-2026-12-04-HUNGARYS-PRIME-MINISTER-SAYS-A-GOVERNMENT-REVIEW-FOUND-THE-DOMESTIC-INTELLIGENCE-AGENCY-WAS-USED-TO-MONITOR-OPPOSITION-POLITICI =====
+
+```yaml
+id: IS-NEWS-2026-12-04-HUNGARYS-PRIME-MINISTER-SAYS-A-GOVERNMENT-REVIEW-FOUND-THE-DOMESTIC-INTELLIGENCE-AGENCY-WAS-USED-TO-MONITOR-OPPOSITION-POLITICI
+slug: 2026-12-04-hungarys-prime-minister-says-a-government-review-found-the-domestic-intelligence-agency-was-used-to-monitor-opposition-politici
+title: Hungary's prime minister says a government review found the domestic intelligence agency was used to monitor opposition politicians, activists and critics under the previous government
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Daily News Hungary
+source_type: News
+issuing_office: 
+url: https://dailynewshungary.com/magyar-accuses-orban-intelligence/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: Hungary
+stage: 
+related: 
+summary_status: draft
+found_via: Hebrew-language search (Haaretz, carrying Reuters, 4 Dec 2026, paywalled), then the English-language report used as the source, 5 Dec 2026; the current and former prime ministers are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Hungary's prime minister says a government review found the domestic intelligence agency was used to monitor opposition politicians, activists and critics under the previous government
+
+*Daily News Hungary, 2026-12-04. Original: <https://dailynewshungary.com/magyar-accuses-orban-intelligence/>*
+
+Daily News Hungary reports that Hungary's prime minister told a press conference on 4 December that a government review of the Constitution Protection Office, the domestic intelligence agency, found it had gathered information covertly, unlawfully and on political orders under the previous government. He said the agency was used against opposition politicians, activists, online commentators and critics, including his party, himself, his family and people who registered or organised its demonstrations.
+
+According to the report, he said the preliminary review found information pointing to possible criminal offences in 40 cases and that the real number may be higher. The two reports discussed by the government are classified; he said he will ask parliament's national security committee to examine them and release the parts in the public interest, and that people monitored unlawfully should receive redress. The report carries no response from the previous government, and the findings have not been tested by a court or an independent body.
 
 
 ===== FILE: news/IS_NEWS_2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho.md · ID: IS-NEWS-2026-12-04-JAPANS-NATIONAL-POLICE-AGENCY-TELLS-PARLIAMENT-THAT-14-ORDERS-FORCING-SUSPECTS-TO-HAND-OVER-SMARTPHONE-DATA-USED-A-METHO =====
@@ -47794,6 +48100,43 @@ Jiji Press reports that Japan's National Police Agency told the lower house judi
 The justice ministry said it has not counted similar orders issued by prosecutors, Jiji reports. Jiji links the disclosure to an earlier report that the Supreme Court had cancelled one such order as unlawful, the first ruling under the revised law. (Summary translated from the Japanese.)
 
 
+===== FILE: news/IS_NEWS_2026-12-04-reuters-reports-that-hackers-us-officials-link-to-irans-intelligence-ministry-stole-us-jail-data-and-used-inmates-tablets-to-se.md · ID: IS-NEWS-2026-12-04-REUTERS-REPORTS-THAT-HACKERS-US-OFFICIALS-LINK-TO-IRANS-INTELLIGENCE-MINISTRY-STOLE-US-JAIL-DATA-AND-USED-INMATES-TABLETS-TO-SE =====
+
+```yaml
+id: IS-NEWS-2026-12-04-REUTERS-REPORTS-THAT-HACKERS-US-OFFICIALS-LINK-TO-IRANS-INTELLIGENCE-MINISTRY-STOLE-US-JAIL-DATA-AND-USED-INMATES-TABLETS-TO-SE
+slug: 2026-12-04-reuters-reports-that-hackers-us-officials-link-to-irans-intelligence-ministry-stole-us-jail-data-and-used-inmates-tablets-to-se
+title: Reuters reports that hackers US officials link to Iran's intelligence ministry stole US jail data and used inmates' tablets to send bomb threats
+title_original: رویترز: هکرهای مرتبط با حکومت ایران چند بازداشتگاه در آمریکا را تهدید به بمب‌گذاری کردند
+title_language: Persian
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Iran International
+source_type: News
+issuing_office: 
+url: https://www.iranintl.com/202612040112
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Persian-language search, 4-5 Dec 2026; Iran International (London-based Persian-language broadcaster) reporting a Reuters investigation; title translated; officials and executives named in the report are left out
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Reuters reports that hackers US officials link to Iran's intelligence ministry stole US jail data and used inmates' tablets to send bomb threats
+
+*Iran International, 2026-12-04. Original, in Persian: <https://www.iranintl.com/202612040112>. Title translated from the Persian.*
+
+Iran International, reporting a Reuters investigation, says a hacking group that US officials link to Iran's Ministry of Intelligence stole data on inmates from jails in several US states and used access to detainees' tablets to send bomb threats. Officials at three facilities, in Texas, Oklahoma and Iowa, told Reuters the threat text appeared on inmate devices.
+
+According to the report, the group gave Reuters about 130 GB of data, including messages between inmates and outsiders, about 1,300 recordings of calls and a file of 1,644 active arrest warrants with personal details; Reuters could verify only part of it. Officials at two facilities said a jail-technology supplier told them of a cybersecurity incident on 16 November; the supplier would neither confirm nor deny a breach, a county deputy said the FBI is investigating, and the FBI declined to comment. (Summary translated from the Persian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-04-security-researchers-report-a-cyber-espionage-campaign-they-attribute-to-china-based-operators-that-targeted-taiwans-thr.md · ID: IS-NEWS-2026-12-04-SECURITY-RESEARCHERS-REPORT-A-CYBER-ESPIONAGE-CAMPAIGN-THEY-ATTRIBUTE-TO-CHINA-BASED-OPERATORS-THAT-TARGETED-TAIWANS-THR =====
 
 ```yaml
@@ -47827,6 +48170,394 @@ disclaimer: meta/IS_META_terms.md
 The Taipei Times reports that a security firm described a campaign in which operators used code-hosting repositories to send commands to malware, with targets including Taiwan's three main political parties, two military drone suppliers and contractors handling water and industrial-control files. The firm attributes the campaign to China-based operators, citing working hours and holiday patterns, and the paper says two other security companies also link it to China-based or Chinese-speaking groups.
 
 According to the report, the hosting platform removed 104 repositories and emergency response teams in 17 countries were notified. The attribution is the researchers'; the paper does not report a response from Beijing.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-serbias-prosecutorial-council-opens-disciplinary-proceedings-against-belgrades-higher-public-prosecutor-and-six-prosecutors-ove.md · ID: IS-NEWS-2026-12-04-SERBIAS-PROSECUTORIAL-COUNCIL-OPENS-DISCIPLINARY-PROCEEDINGS-AGAINST-BELGRADES-HIGHER-PUBLIC-PROSECUTOR-AND-SIX-PROSECUTORS-OVE =====
+
+```yaml
+id: IS-NEWS-2026-12-04-SERBIAS-PROSECUTORIAL-COUNCIL-OPENS-DISCIPLINARY-PROCEEDINGS-AGAINST-BELGRADES-HIGHER-PUBLIC-PROSECUTOR-AND-SIX-PROSECUTORS-OVE
+slug: 2026-12-04-serbias-prosecutorial-council-opens-disciplinary-proceedings-against-belgrades-higher-public-prosecutor-and-six-prosecutors-ove
+title: Serbia's prosecutorial council opens disciplinary proceedings against Belgrade's higher public prosecutor and six prosecutors over cases that include the sound-cannon inquiry
+title_original: Pokrenut disciplinski postupak protiv tužioca [name] i njegovih zamenika
+title_language: Serbian
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: N1
+source_type: News
+issuing_office: 
+url: https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Serbia
+stage: 
+related: 
+summary_status: draft
+found_via: Serbian-language search, 5 Dec 2026; title translated; the chief prosecutor's name is left out of the title and summary and replaced with [name] in the original title; N1 carries a Nova.rs report
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Serbia's prosecutorial council opens disciplinary proceedings against Belgrade's higher public prosecutor and six prosecutors over cases that include the sound-cannon inquiry
+
+*N1, 2026-12-04. Original, in Serbian: <https://n1info.rs/vesti/pokrenut-disciplinski-postupak-protiv-tuzioca-nenada-stefanovica-i-njegovih-zamenika>. Title translated from the Serbian.*
+
+N1, carrying a report by Nova.rs, says the disciplinary commission of Serbia's High Prosecutorial Council has opened proceedings against the head of the Higher Public Prosecutor's Office in Belgrade and six other prosecutors in that office, on a proposal by the council's disciplinary prosecutor citing serious and lesser disciplinary offences under the Law on Public Prosecution. The proceedings follow a review by a commission of the Supreme Public Prosecutor's Office, which logged more than 30 cases it believes the Belgrade office handled contrary to law.
+
+According to N1, the published part of that review covers seven cases, among them the investigation into the alleged use of a "sound cannon" at the 15 March 2025 protest in Belgrade. The report adds that the case files have been sent to the organised-crime prosecutor, so criminal liability is possible, and that the chief prosecutor has disputed the legality of the commission's report in an open letter. No finding of misconduct has been made. (Summary translated from the Serbian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-04-taiwans-premier-says-private-investigation-firms-must-not-become-local-helpers-in-transnational-repression-and-orders-draft-rul.md · ID: IS-NEWS-2026-12-04-TAIWANS-PREMIER-SAYS-PRIVATE-INVESTIGATION-FIRMS-MUST-NOT-BECOME-LOCAL-HELPERS-IN-TRANSNATIONAL-REPRESSION-AND-ORDERS-DRAFT-RUL =====
+
+```yaml
+id: IS-NEWS-2026-12-04-TAIWANS-PREMIER-SAYS-PRIVATE-INVESTIGATION-FIRMS-MUST-NOT-BECOME-LOCAL-HELPERS-IN-TRANSNATIONAL-REPRESSION-AND-ORDERS-DRAFT-RUL
+slug: 2026-12-04-taiwans-premier-says-private-investigation-firms-must-not-become-local-helpers-in-transnational-repression-and-orders-draft-rul
+title: Taiwan's premier says private investigation firms must not become local helpers in transnational repression and orders draft rules for the industry by the end of the year
+title_original: 制止徵信業幫跨境鎮壓 [name]：不容許成為在地協力者
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Newtalk
+source_type: News
+issuing_office: 
+url: https://newtalk.tw/news/view/2026-12-04/1075401
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Taiwan
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language (traditional) search, 5 Dec 2026; title translated; the premier's and legislators' names are left out, and the premier's name is replaced with [name] in the original title
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Taiwan's premier says private investigation firms must not become local helpers in transnational repression and orders draft rules for the industry by the end of the year
+
+*Newtalk, 2026-12-04. Original, in Chinese: <https://newtalk.tw/news/view/2026-12-04/1075401>. Title translated from the Chinese.*
+
+Newtalk reports that a governing-party legislator told Taiwan's Legislative Yuan on 4 December that private investigation firms have become part of transnational repression: clients stay anonymous, orders are placed from abroad and local firms carry out the surveillance. The premier replied that the government will not allow such firms to act as local helpers or agents for foreign entities, and said that some firms are run by former personnel or controlled by criminal gangs and have taken on special assignments.
+
+According to the report, a task force led by two ministers without portfolio will decide which ministry should oversee the industry and whether new legislation is needed, and the economics minister said a draft is expected by the end of the year. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-04-ukraine-and-poland-say-they-exposed-a-network-run-for-russian-intelligence-that-planned-car-bombs-and-poisoned-parcels-for-ukra.md · ID: IS-NEWS-2026-12-04-UKRAINE-AND-POLAND-SAY-THEY-EXPOSED-A-NETWORK-RUN-FOR-RUSSIAN-INTELLIGENCE-THAT-PLANNED-CAR-BOMBS-AND-POISONED-PARCELS-FOR-UKRA =====
+
+```yaml
+id: IS-NEWS-2026-12-04-UKRAINE-AND-POLAND-SAY-THEY-EXPOSED-A-NETWORK-RUN-FOR-RUSSIAN-INTELLIGENCE-THAT-PLANNED-CAR-BOMBS-AND-POISONED-PARCELS-FOR-UKRA
+slug: 2026-12-04-ukraine-and-poland-say-they-exposed-a-network-run-for-russian-intelligence-that-planned-car-bombs-and-poisoned-parcels-for-ukra
+title: Ukraine and Poland say they exposed a network run for Russian intelligence that planned car bombs and poisoned parcels for Ukrainian soldiers
+title_original: Украина и Польша разоблачили агентурно-диверсионную сеть российских спецслужб, которая готовила покушения на военных
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Zerkalo
+source_type: News
+issuing_office: 
+url: https://news.zerkalo.io/world/141919.html
+archived_url: 
+industry: 
+event: Espionage & foreign agents
+country: Ukraine
+stage: charged
+related: 
+summary_status: draft
+found_via: Russian-language search, 4-5 Dec 2026; Zerkalo (Belarusian independent outlet in exile) reporting a Security Service of Ukraine statement; the SBU's own site refused automated requests; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Ukraine and Poland say they exposed a network run for Russian intelligence that planned car bombs and poisoned parcels for Ukrainian soldiers
+
+*Zerkalo, 2026-12-04. Original, in Russian: <https://news.zerkalo.io/world/141919.html>. Title translated from the Russian.*
+
+Zerkalo reports that the Security Service of Ukraine (SBU), Ukraine's national police and Polish law enforcement carried out the first stage of an operation against a network that, the SBU says, worked in Ukraine and the EU on tasks from Russia's security and military intelligence services. The SBU says it identified 42 members in Ukraine, many recruited through "easy money" channels on Telegram.
+
+According to the SBU, the planned methods included explosives under military vehicles and drugs disguised as volunteer aid parcels of medicine and food sent to soldiers. Zerkalo reports 40 searches, the discovery of components of a homemade bomb, and one notice of suspicion on a narcotics charge; anyone suspected is presumed innocent unless proven guilty in court. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-04-us-justice-department-says-a-former-national-security-adviser-was-sentenced-to-six-months-for-keeping-and-sending-classified-ma.md · ID: IS-NEWS-2026-12-04-US-JUSTICE-DEPARTMENT-SAYS-A-FORMER-NATIONAL-SECURITY-ADVISER-WAS-SENTENCED-TO-SIX-MONTHS-FOR-KEEPING-AND-SENDING-CLASSIFIED-MA =====
+
+```yaml
+id: IS-NEWS-2026-12-04-US-JUSTICE-DEPARTMENT-SAYS-A-FORMER-NATIONAL-SECURITY-ADVISER-WAS-SENTENCED-TO-SIX-MONTHS-FOR-KEEPING-AND-SENDING-CLASSIFIED-MA
+slug: 2026-12-04-us-justice-department-says-a-former-national-security-adviser-was-sentenced-to-six-months-for-keeping-and-sending-classified-ma
+title: US Justice Department says a former national security adviser was sentenced to six months for keeping and sending classified material through personal accounts, one of which was later hacked
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: U.S. Department of Justice
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: United States
+stage: sentenced
+related: 
+summary_status: draft
+found_via: English-language search, 5 Dec 2026; DOJ release; the defendant is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US Justice Department says a former national security adviser was sentenced to six months for keeping and sending classified material through personal accounts, one of which was later hacked
+
+*U.S. Department of Justice, 2026-12-04. Original: <https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act>*
+
+The Justice Department says a former US national security adviser was sentenced to six months in prison and a fine of $2.25 million for transmitting and keeping national defence information. It says he recorded material classified up to Top Secret in diary entries, sent them to two family members by personal email and a messaging app, and kept copies at home.
+
+According to the department, after he left office a cyber actor believed to be associated with Iran hacked his personal email account; he reported the hack but did not tell investigators the account held national defence information.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-white-house-release-fact-sheet-president-name-preserves-american-icon-name-s-legacy-against-radicals-who-seek-to-tear-down-amer.md · ID: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-FACT-SHEET-PRESIDENT-NAME-PRESERVES-AMERICAN-ICON-NAME-S-LEGACY-AGAINST-RADICALS-WHO-SEEK-TO-TEAR-DOWN-AMER =====
+
+```yaml
+id: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-FACT-SHEET-PRESIDENT-NAME-PRESERVES-AMERICAN-ICON-NAME-S-LEGACY-AGAINST-RADICALS-WHO-SEEK-TO-TEAR-DOWN-AMER
+slug: 2026-12-04-white-house-release-fact-sheet-president-name-preserves-american-icon-name-s-legacy-against-radicals-who-seek-to-tear-down-amer
+title: White House release: Fact Sheet: President [name] Preserves American Icon [name]’s Legacy Against Radicals Who Seek to Tear Down American Culture
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov fact-sheets listing, 5 Dec 2026 (decision 0052); title is the department's own, quoted; personal names in the headline are replaced with [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Fact Sheet: President [name] Preserves American Icon [name]’s Legacy Against Radicals Who Seek to Tear Down American Culture
+
+*The White House, 2026-12-04. Original: <https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/>*
+
+The White House said the President signed an executive order renaming a national forest and a mountain peak in California after a film actor of the mid-twentieth century. The fact sheet describes the order as honouring the actor's legacy and American heritage.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-white-house-release-name-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highw.md · ID: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-NAME-ADMINISTRATION-PURGES-TENS-OF-THOUSANDS-OF-UNQUALIFIED-ILLEGAL-ALIEN-TRUCK-DRIVERS-FROM-AMERICAS-HIGHW =====
+
+```yaml
+id: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-NAME-ADMINISTRATION-PURGES-TENS-OF-THOUSANDS-OF-UNQUALIFIED-ILLEGAL-ALIEN-TRUCK-DRIVERS-FROM-AMERICAS-HIGHW
+slug: 2026-12-04-white-house-release-name-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highw
+title: White House release: [name] Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov releases listing, 5 Dec 2026 (decision 0052); title is the department's own, quoted; personal names in the headline are replaced with [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: [name] Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways
+
+*The White House, 2026-12-04. Original: <https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/>*
+
+The White House said the administration has taken more than 35,000 commercial truck drivers out of service for failing English-proficiency checks, cancelled more than 31,000 commercial licences it says were improperly issued, removed more than 10,000 driver-training schools and made more than 5,000 arrests connected to commercial licences held by people without legal status. The figures and their framing are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-white-house-release-national-pearl-harbor-remembrance-day-2026.md · ID: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-NATIONAL-PEARL-HARBOR-REMEMBRANCE-DAY-2026 =====
+
+```yaml
+id: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-NATIONAL-PEARL-HARBOR-REMEMBRANCE-DAY-2026
+slug: 2026-12-04-white-house-release-national-pearl-harbor-remembrance-day-2026
+title: White House release: NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Proclamations
+url: https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential-actions listing, 5 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026
+
+*The White House, 2026-12-04. Original: <https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/>*
+
+The proclamation marks 7 December 2026 as National Pearl Harbor Remembrance Day, 85 years after the 1941 attack. It says the attack killed more than 2,400 people and wounded more than 1,100, and describes the United States–Japan alliance today as a cornerstone of peace in the Indo-Pacific.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-white-house-release-presidential-message-on-hanukkah.md · ID: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-PRESIDENTIAL-MESSAGE-ON-HANUKKAH =====
+
+```yaml
+id: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-PRESIDENTIAL-MESSAGE-ON-HANUKKAH
+slug: 2026-12-04-white-house-release-presidential-message-on-hanukkah
+title: White House release: Presidential Message on Hanukkah
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: 
+url: https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov briefings-and-statements listing, 5 Dec 2026 (decision 0052); title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Presidential Message on Hanukkah
+
+*The White House, 2026-12-04. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/>*
+
+The White House published the President's message to Jewish communities in the United States and abroad celebrating Hanukkah. The message recounts the festival's origins and says the administration renews its commitment to fighting antisemitism and protecting the right to worship.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-white-house-release-renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-name.md · ID: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-RENAMING-GEOGRAPHIC-FEATURES-IN-THE-STATE-OF-CALIFORNIA-TO-PRESERVE-THE-LEGACY-OF-AMERICAN-ICON-NAME =====
+
+```yaml
+id: IS-NEWS-2026-12-04-WHITE-HOUSE-RELEASE-RENAMING-GEOGRAPHIC-FEATURES-IN-THE-STATE-OF-CALIFORNIA-TO-PRESERVE-THE-LEGACY-OF-AMERICAN-ICON-NAME
+slug: 2026-12-04-white-house-release-renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-name
+title: White House release: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON [name]
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Executive Orders
+url: https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/
+archived_url: 
+industry: 
+event: Regulation & law
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov presidential-actions listing, 5 Dec 2026 (decision 0052); title is the department's own, quoted; personal names in the headline are replaced with [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON [name]
+
+*The White House, 2026-12-04. Original: <https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/>*
+
+The executive order renames the San Bernardino National Forest in California and directs the Secretary of the Interior to rename Santiago Peak, both after a film actor. The order says it is to be carried out consistent with applicable law and creates no enforceable rights.
+
+
+===== FILE: news/IS_NEWS_2026-12-05-china-begins-preparing-a-national-brain-computer-interface-data-centre-to-pool-clinical-and-research-brain-data-and-train-found.md · ID: IS-NEWS-2026-12-05-CHINA-BEGINS-PREPARING-A-NATIONAL-BRAIN-COMPUTER-INTERFACE-DATA-CENTRE-TO-POOL-CLINICAL-AND-RESEARCH-BRAIN-DATA-AND-TRAIN-FOUND =====
+
+```yaml
+id: IS-NEWS-2026-12-05-CHINA-BEGINS-PREPARING-A-NATIONAL-BRAIN-COMPUTER-INTERFACE-DATA-CENTRE-TO-POOL-CLINICAL-AND-RESEARCH-BRAIN-DATA-AND-TRAIN-FOUND
+slug: 2026-12-05-china-begins-preparing-a-national-brain-computer-interface-data-centre-to-pool-clinical-and-research-brain-data-and-train-found
+title: China begins preparing a national brain-computer interface data centre to pool clinical and research brain data and train foundation models
+title_original: 国家级脑机接口数据中心启动筹建
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: Yicai (via Sina)
+source_type: News
+issuing_office: 
+url: https://k.sina.cn/article_5953466437_162dab0450670bjdcx.html
+archived_url: 
+industry: Neurotechnology
+event: Contracts & deployments
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language (simplified) search, 5 Dec 2026; Yicai report hosted on Sina; follow-up to the archive's 13 Nov, 21 Nov and 1 Dec items on the plan; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# China begins preparing a national brain-computer interface data centre to pool clinical and research brain data and train foundation models
+
+*Yicai (via Sina), 2026-12-05. Original, in Chinese: <https://k.sina.cn/article_5953466437_162dab0450670bjdcx.html>. Title translated from the Chinese.*
+
+Yicai reports that preparation of a national brain-computer interface data centre began at the opening of a brain-computer interface conference at the Pujiang Innovation Forum in Shanghai on 5 December, led by Lingang Laboratory. The centre is meant to gather clinical and research data of all kinds from brain-computer interfaces and offer data management, privacy-computing analysis and training of brain-computer interface foundation models.
+
+The report describes a "self-controllable" governance system and a trusted data space for the industry, but says nothing about patient consent or security safeguards. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md · ID: IS-NEWS-2026-12-05-US-OFFICIALS-SUSPECT-CHINA-LINKED-HACKERS-USED-AN-AI-POWERED-TOOL-TO-BREAK-INTO-SEVERAL-US-GOVERNMENT-AGENCIES-REUTERS-REPORTS =====
+
+```yaml
+id: IS-NEWS-2026-12-05-US-OFFICIALS-SUSPECT-CHINA-LINKED-HACKERS-USED-AN-AI-POWERED-TOOL-TO-BREAK-INTO-SEVERAL-US-GOVERNMENT-AGENCIES-REUTERS-REPORTS
+slug: 2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports
+title: US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: The Korea Times (Reuters)
+source_type: News
+issuing_office: 
+url: https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports
+archived_url: 
+industry: Artificial intelligence · Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 5 Dec 2026; Reuters report carried by The Korea Times, citing The New York Times; a legislator and a company executive named in the report are left out
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports
+
+*The Korea Times (Reuters), 2026-12-05. Original: <https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports>*
+
+Reuters, citing a New York Times report that quoted US officials, says hackers linked to China are suspected of using an AI-powered tool to break into several US government agencies, including networks used by intelligence and federal law-enforcement agencies. Reuters says the tool automates attacks and lets operators move quickly between organisations.
+
+According to Reuters, the US cyber-defence agency declined to comment and neither the Chinese embassy nor the White House responded; Beijing generally denies such accusations. No official attribution or charge has been announced.
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====
