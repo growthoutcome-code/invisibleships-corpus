@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1312
-approx_tokens: 757,693
+files: 1325
+approx_tokens: 766,343
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1312 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1325 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1279,6 +1279,7 @@ This file joins 1312 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-02-japans-parliament-passes-a-law-letting-police-remotely-analyse-data-on-phones-used-by-fluid-criminal-groups-under-a-judg.md` — Japan's parliament passes a law letting police remotely analyse data on phones used by fluid criminal groups, under a judge's warrant
 - `news/IS_NEWS_2026-12-02-montana-bill-would-extend-the-states-neural-data-consent-rules-expressly-to-neurotechnology-companies.md` — Montana bill would extend the state's neural-data consent rules expressly to neurotechnology companies
 - `news/IS_NEWS_2026-12-02-polands-prosecutor-general-tells-parliament-the-spyware-investigation-has-44-injured-parties-and-nine-suspects-as-the-pr.md` — Poland's prosecutor general tells parliament the spyware investigation has 44 injured parties and nine suspects, as the prime minister says he, his family and his lawyer were surveilled
+- `news/IS_NEWS_2026-12-02-proposed-amended-complaint-in-a-florida-wrongful-arrest-suit-alleges-police-relied-on-a-93-facial-recognition-score-and.md` — Proposed amended complaint in a Florida wrongful-arrest suit alleges police relied on a 93% facial-recognition score and left negative searches out of the warrant application
 - `news/IS_NEWS_2026-12-02-relatives-of-belarusians-abroad-receive-calls-from-people-presenting-as-security-officials-urging-emigrants-to-visit-emb.md` — Relatives of Belarusians abroad receive calls from people presenting as security officials, urging emigrants to visit embassies for an amnesty, an exile outlet reports
 - `news/IS_NEWS_2026-12-02-uk-counter-terrorism-police-arrest-two-people-on-suspicion-of-assisting-irans-intelligence-services-a-persian-language-o.md` — UK counter-terrorism police arrest two people on suspicion of assisting Iran's intelligence services, a Persian-language outlet reports
 - `news/IS_NEWS_2026-12-02-ukraines-prosecutors-open-criminal-proceedings-over-alleged-obstruction-of-an-independent-outlets-journalists-who-say-th.md` — Ukraine's prosecutors open criminal proceedings over alleged obstruction of an independent outlet's journalists, who say they were followed by vehicles linked to the security service, as a press-freedom group calls for an inquiry
@@ -1293,11 +1294,13 @@ This file joins 1312 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-03-analysis-future-of-privacy-forum-reports-on-the-10th-brussels-privacy-symposium-and-the-eus-proposed-data-protection-reforms.md` — Future of Privacy Forum reports on the 10th Brussels Privacy Symposium and the EU's proposed data-protection reforms
 - `news/IS_NEWS_2026-12-03-brazils-supreme-court-keeps-a-federal-police-officer-in-custody-on-suspicion-of-belonging-to-a-group-accused-of-spying-o.md` — Brazil's Supreme Court keeps a federal police officer in custody on suspicion of belonging to a group accused of spying on and intimidating a failed bank owner's opponents
 - `news/IS_NEWS_2026-12-03-cdc-reports-us-overdose-deaths-fell-by-about-a-quarter-in-2024-and-finds-rising-fentanyl-concentrations-in-urine-tests-i.md` — CDC reports US overdose deaths fell by about a quarter in 2024 and finds rising fentanyl concentrations in urine tests in the West
+- `news/IS_NEWS_2026-12-03-colombias-supreme-court-closes-the-criminal-case-against-a-former-director-of-the-abolished-das-intelligence-agency-over.md` — Colombia's Supreme Court closes the criminal case against a former director of the abolished DAS intelligence agency over illegal wiretaps of judges, journalists and opposition figures, because the time limit has run out
 - `news/IS_NEWS_2026-12-03-dhs-release-dhs-condemns-dangerous-targeting-of-ice-officers-at-hilton-garden-inn-burbank-by-far-left-activists-commends.md` — DHS release: DHS Condemns Dangerous Targeting of ICE Officers at Hilton Garden Inn Burbank by Far-Left Activists, Commends Hilton for Launching an Investigation
 - `news/IS_NEWS_2026-12-03-dhs-release-ice-lodges-detainers-for-four-illegal-aliens-arrested-for-animal-cruelty-in-joint-operation-in-florida.md` — DHS release: ICE Lodges Detainers for Four Illegal Aliens Arrested for Animal Cruelty in Joint Operation in Florida
 - `news/IS_NEWS_2026-12-03-dhs-release-new-saver-report-thermal-imagers-assessment-quicklook.md` — DHS release: New SAVER Report: Thermal Imagers Assessment QuickLook
 - `news/IS_NEWS_2026-12-03-dhs-release-sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-for-releasing-illegal-alien-charged-wi.md` — DHS release: SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking
 - `news/IS_NEWS_2026-12-03-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers
+- `news/IS_NEWS_2026-12-03-home-brain-stimulation-trial-in-young-people-with-adhd-finds-no-working-memory-benefit-with-a-possible-effect-on-parent.md` — Home brain-stimulation trial in young people with ADHD finds no working-memory benefit, with a possible effect on parent-rated inattention that needs confirming
 - `news/IS_NEWS_2026-12-03-israels-defence-ministry-says-it-is-developing-high-powered-microwave-directed-energy-technology-for-missile-defence-wit.md` — Israel's defence ministry says it is developing high-powered microwave directed-energy technology for missile defence, with field tests of prototypes expected
 - `news/IS_NEWS_2026-12-03-nhs-figures-show-mental-health-prescribing-in-england-rose-in-every-main-drug-group-from-july-to-september-2026-with-adhd-medic.md` — NHS figures show mental-health prescribing in England rose in every main drug group from July to September 2026, with ADHD medicine items and patients up 8% in a quarter
 - `news/IS_NEWS_2026-12-03-spains-data-protection-authority-publishes-a-guide-on-biometric-access-control-saying-worker-consent-is-valid-only-with.md` — Spain's data-protection authority publishes a guide on biometric access control, saying worker consent is valid only with a real non-biometric alternative
@@ -1312,12 +1315,17 @@ This file joins 1312 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-03-white-house-release-president-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again.md` — White House release: President [name] Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again
 - `news/IS_NEWS_2026-12-03-white-house-release-presidential-message-on-national-impaired-driving-prevention-month.md` — White House release: Presidential Message on National Impaired Driving Prevention Month
 - `news/IS_NEWS_2026-12-04-analysis-does-the-united-states-have-an-ai-policy-without-a-federal-ai-law-a-class-comparing-the-2025-ai-action-plan-with-what.md` — Does the United States have an AI policy without a federal AI law? A class comparing the 2025 AI Action Plan with what has happened since
+- `news/IS_NEWS_2026-12-04-argentinas-supreme-court-reopens-the-case-over-alleged-illegal-intelligence-gathering-on-detained-former-officials-in-fe.md` — Argentina's Supreme Court reopens the case over alleged illegal intelligence-gathering on detained former officials in federal prisons under the previous government
 - `news/IS_NEWS_2026-12-04-dhs-release-dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-for-providing-material-support-to-a-foreign-te.md` — DHS release: DHS, DOJ, and Homeland Security Task Force Partners Indict Florida Man for Providing Material Support to a Foreign Terrorist Organization
 - `news/IS_NEWS_2026-12-04-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sexual Predators, and Violent Assailants
 - `news/IS_NEWS_2026-12-04-draft-council-of-europe-assembly-resolution-would-call-russias-three-intelligence-services-terrorist-organisations-citing-trans.md` — Draft Council of Europe assembly resolution would call Russia's three intelligence services terrorist organisations, citing transnational repression and poisonings
 - `news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md` — Former police officer in Australia pleads guilty to stalking 27 people, after tracking tags were found fixed to women's cars
 - `news/IS_NEWS_2026-12-04-hungarys-prime-minister-says-a-government-review-found-the-domestic-intelligence-agency-was-used-to-monitor-opposition-politici.md` — Hungary's prime minister says a government review found the domestic intelligence agency was used to monitor opposition politicians, activists and critics under the previous government
+- `news/IS_NEWS_2026-12-04-illinois-state-police-arrest-a-local-police-officer-on-stalking-and-official-misconduct-charges-over-alleged-misuse-of-a.md` — Illinois state police arrest a local police officer on stalking and official misconduct charges over alleged misuse of a county licence-plate camera system
+- `news/IS_NEWS_2026-12-04-japanese-court-sends-two-public-security-intelligence-agency-officials-to-trial-for-abuse-of-authority-over-repeated-int.md` — Japanese court sends two Public Security Intelligence Agency officials to trial for abuse of authority over repeated intercom ringing and door-knocking at a religious group's shared house
+- `news/IS_NEWS_2026-12-04-japanese-police-copied-driving-licence-data-into-an-organised-crime-database-in-bulk-including-people-unrelated-to-any-i.md` — Japanese police copied driving-licence data into an organised-crime database in bulk, including people unrelated to any investigation, Jiji reports
 - `news/IS_NEWS_2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho.md` — Japan's National Police Agency tells parliament that 14 orders forcing suspects to hand over smartphone data used a method the Supreme Court has ruled unlawful
+- `news/IS_NEWS_2026-12-04-more-than-55-000-credentials-for-italian-police-forces-and-ministries-are-found-on-criminal-markets-and-a-leaked-prefect.md` — More than 55,000 credentials for Italian police forces and ministries are found on criminal markets, and a leaked prefecture email account is the likely source of a fake investigation order that got a bank to hand over customer data
 - `news/IS_NEWS_2026-12-04-reuters-reports-that-hackers-us-officials-link-to-irans-intelligence-ministry-stole-us-jail-data-and-used-inmates-tablets-to-se.md` — Reuters reports that hackers US officials link to Iran's intelligence ministry stole US jail data and used inmates' tablets to send bomb threats
 - `news/IS_NEWS_2026-12-04-security-researchers-report-a-cyber-espionage-campaign-they-attribute-to-china-based-operators-that-targeted-taiwans-thr.md` — Security researchers report a cyber-espionage campaign they attribute to China-based operators that targeted Taiwan's three main political parties and drone suppliers
 - `news/IS_NEWS_2026-12-04-serbias-prosecutorial-council-opens-disciplinary-proceedings-against-belgrades-higher-public-prosecutor-and-six-prosecutors-ove.md` — Serbia's prosecutorial council opens disciplinary proceedings against Belgrade's higher public prosecutor and six prosecutors over cases that include the sound-cannon inquiry
@@ -1329,8 +1337,13 @@ This file joins 1312 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-04-white-house-release-national-pearl-harbor-remembrance-day-2026.md` — White House release: NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026
 - `news/IS_NEWS_2026-12-04-white-house-release-presidential-message-on-hanukkah.md` — White House release: Presidential Message on Hanukkah
 - `news/IS_NEWS_2026-12-04-white-house-release-renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-name.md` — White House release: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON [name]
+- `news/IS_NEWS_2026-12-05-chair-of-serbias-parliamentary-security-services-oversight-committee-says-a-political-bot-centre-at-a-military-site-exis.md` — Chair of Serbia's parliamentary security-services oversight committee says a political bot centre at a military site exists and that the committee will investigate
 - `news/IS_NEWS_2026-12-05-china-begins-preparing-a-national-brain-computer-interface-data-centre-to-pool-clinical-and-research-brain-data-and-train-found.md` — China begins preparing a national brain-computer interface data centre to pool clinical and research brain data and train foundation models
+- `news/IS_NEWS_2026-12-05-exile-broadcaster-reports-that-prisoners-in-several-iranian-prisons-describe-headaches-and-nausea-as-more-signal-jammers.md` — Exile broadcaster reports that prisoners in several Iranian prisons describe headaches and nausea as more signal jammers are run near where they sleep
 - `news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md` — US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports
+- `news/IS_NEWS_2026-12-05-white-house-release-president-name-delivers-historic-investment-in-american-technological-dominance.md` — White House release: President [name] Delivers Historic Investment in American Technological Dominance
+- `news/IS_NEWS_2026-12-06-taiwan-court-sentences-a-retired-police-squad-leader-to-14-months-for-abusing-his-position-to-collect-personal-data-and.md` — Taiwan court sentences a retired police squad leader to 14 months for abusing his position to collect personal data and falsely accuse a colleague
+- `news/IS_NEWS_2026-12-06-taiwanese-prosecutor-calls-for-a-separate-criminal-offence-of-transnational-repression-describing-people-photographed-at.md` — Taiwanese prosecutor calls for a separate criminal offence of transnational repression, describing people photographed at rallies and the photos sent back
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1349,8 +1362,8 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1311 items, 2011-09-21 to 2026-12-05: 472 official, 343 analysis, 283 news, 185 trade press, 28 research.
-- 1311 of 1311 carry a summary so far; the rest say so.
+- 1324 items, 2011-09-21 to 2026-12-06: 473 official, 343 analysis, 294 news, 185 trade press, 29 research.
+- 1324 of 1324 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
@@ -1359,15 +1372,15 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 |---|---|
 | Regulation & law | 390 |
 |  | 171 |
-| Contracts & deployments | 147 |
-| Courts & litigation | 141 |
-| Espionage & foreign agents | 110 |
-| Research & breakthroughs | 92 |
+| Contracts & deployments | 148 |
+| Courts & litigation | 147 |
+| Espionage & foreign agents | 111 |
+| Research & breakthroughs | 93 |
 | Technology theft & export control | 61 |
-| Transnational repression | 52 |
-| Reports & statistics | 51 |
+| Transnational repression | 53 |
+| Reports & statistics | 53 |
 | Murder for hire & violent plots | 25 |
-| Public health | 23 |
+| Public health | 24 |
 | Outages & disruptions | 21 |
 | Protests | 14 |
 | Global conflict | 13 |
@@ -46712,6 +46725,41 @@ According to Euronews, the prime minister wrote that the findings confirm that t
 Former ruling-party figures quoted by Euronews deny that anyone was surveilled unlawfully and say every operation had court approval. Everyone charged is presumed innocent. (Summary translated from the Polish.)
 
 
+===== FILE: news/IS_NEWS_2026-12-02-proposed-amended-complaint-in-a-florida-wrongful-arrest-suit-alleges-police-relied-on-a-93-facial-recognition-score-and.md · ID: 2026-12-02-PROPOSED-AMENDED-COMPLAINT-IN-A-FLORIDA-WRONGFUL-ARREST-SUIT-ALLEGES-POLICE-RELIED-ON-A-93-FACIAL-RECOGNITION-SCORE-AND =====
+
+```yaml
+id: 2026-12-02-PROPOSED-AMENDED-COMPLAINT-IN-A-FLORIDA-WRONGFUL-ARREST-SUIT-ALLEGES-POLICE-RELIED-ON-A-93-FACIAL-RECOGNITION-SCORE-AND
+slug: 2026-12-02-proposed-amended-complaint-in-a-florida-wrongful-arrest-suit-alleges-police-relied-on-a-93-facial-recognition-score-and
+title: Proposed amended complaint in a Florida wrongful-arrest suit alleges police relied on a 93% facial-recognition score and left negative searches out of the warrant application
+collection: news
+doc_type: news-item
+date: 2026-12-02
+date_precision: day
+publisher: Gizmodo
+source_type: News
+issuing_office: 
+url: https://gizmodo.com/a-93-ai-facial-recognition-match-helped-get-him-arrested-police-didnt-share-the-whole-picture-2000848161
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 6 Dec 2026 (dated 2 Dec; not found by earlier runs); the plaintiff's and officers' names are left out
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Proposed amended complaint in a Florida wrongful-arrest suit alleges police relied on a 93% facial-recognition score and left negative searches out of the warrant application
+
+*Gizmodo, 2026-12-02. Original: <https://gizmodo.com/a-93-ai-facial-recognition-match-helped-get-him-arrested-police-didnt-share-the-whole-picture-2000848161>*
+
+Gizmodo reports that lawyers for a man arrested in 2024 on the strength of a facial-recognition result have asked a federal court in Florida for leave to file an amended complaint in his civil suit against a beach city. According to the proposed complaint, an officer passed on a 93% similarity score as a match, although the image was a low-resolution photo of a screen and, the filing argues, a confidence score is not a probability that two images show the same person.
+
+The proposed complaint alleges that a crime analyst's negative results across several facial-recognition programmes, and a licence-plate reader search with no hits, were not passed to prosecutors or to the judge who signed the warrant. Gizmodo reports that prosecutors dropped all charges against the man in October 2024, that the city opposes the motion, and that the court had not ruled. These are allegations in a civil case and have not been tested in court.
+
+
 ===== FILE: news/IS_NEWS_2026-12-02-relatives-of-belarusians-abroad-receive-calls-from-people-presenting-as-security-officials-urging-emigrants-to-visit-emb.md · ID: IS-NEWS-2026-12-02-RELATIVES-OF-BELARUSIANS-ABROAD-RECEIVE-CALLS-FROM-PEOPLE-PRESENTING-AS-SECURITY-OFFICIALS-URGING-EMIGRANTS-TO-VISIT-EMB =====
 
 ```yaml
@@ -47215,6 +47263,43 @@ The CDC's Morbidity and Mortality Weekly Report says US overdose deaths fell 24.
 The authors report that median fentanyl concentrations in urine tests in the West rose 268.4% between the third quarters of 2024 and 2026, which they say suggests the drug has become more potent. They recommend wider access to naloxone.
 
 
+===== FILE: news/IS_NEWS_2026-12-03-colombias-supreme-court-closes-the-criminal-case-against-a-former-director-of-the-abolished-das-intelligence-agency-over.md · ID: 2026-12-03-COLOMBIAS-SUPREME-COURT-CLOSES-THE-CRIMINAL-CASE-AGAINST-A-FORMER-DIRECTOR-OF-THE-ABOLISHED-DAS-INTELLIGENCE-AGENCY-OVER =====
+
+```yaml
+id: 2026-12-03-COLOMBIAS-SUPREME-COURT-CLOSES-THE-CRIMINAL-CASE-AGAINST-A-FORMER-DIRECTOR-OF-THE-ABOLISHED-DAS-INTELLIGENCE-AGENCY-OVER
+slug: 2026-12-03-colombias-supreme-court-closes-the-criminal-case-against-a-former-director-of-the-abolished-das-intelligence-agency-over
+title: Colombia's Supreme Court closes the criminal case against a former director of the abolished DAS intelligence agency over illegal wiretaps of judges, journalists and opposition figures, because the time limit has run out
+title_original: Corte Suprema de Justicia precluyó el proceso penal contra [name], exdirector del DAS, por el caso de las 'chuzadas'
+title_language: Spanish
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: Infobae
+source_type: News
+issuing_office: 
+url: https://www.infobae.com/colombia/2026/12/03/corte-suprema-de-justicia-precluyo-el-proceso-penal-contra-andres-penate-exdirector-del-das-por-el-caso-de-las-chuzadas/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Colombia
+stage: 
+related: 
+summary_status: draft
+found_via: Spanish-language search, 6 Dec 2026; title translated; the former director's name is replaced with [name] in the original title and left out of the summary; Semana and IFM Noticias report the same ruling
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Colombia's Supreme Court closes the criminal case against a former director of the abolished DAS intelligence agency over illegal wiretaps of judges, journalists and opposition figures, because the time limit has run out
+
+*Infobae, 2026-12-03. Original, in Spanish: <https://www.infobae.com/colombia/2026/12/03/corte-suprema-de-justicia-precluyo-el-proceso-penal-contra-andres-penate-exdirector-del-das-por-el-caso-de-las-chuzadas/>. Title translated from the Spanish.*
+
+Infobae reports that the Special First-Instance Chamber of Colombia's Supreme Court has declared the criminal action extinguished against a former director of the DAS, the intelligence agency abolished in 2011, in a ruling approved on 26 November. The charges of breach of duty and aggravated unlawful interception of communications had passed their time limit, and an abuse-of-authority charge was dropped because no formal complaint had been filed; prosecutors had asked for the case to be closed.
+
+According to Infobae, the alleged targets of the surveillance between 2005 and 2007 included opposition leaders, journalists, high-court judges and former lawmakers. The ruling does not decide guilt or innocence, and the court sent copies to the Attorney General's Office and the judicial disciplinary commission. IFM Noticias reports that people affected by the wiretaps have appealed. (Summary translated from the Spanish.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-03-dhs-release-dhs-condemns-dangerous-targeting-of-ice-officers-at-hilton-garden-inn-burbank-by-far-left-activists-commends.md · ID: IS-NEWS-2026-12-03-DHS-RELEASE-DHS-CONDEMNS-DANGEROUS-TARGETING-OF-ICE-OFFICERS-AT-HILTON-GARDEN-INN-BURBANK-BY-FAR-LEFT-ACTIVISTS-COMMENDS =====
 
 ```yaml
@@ -47393,6 +47478,41 @@ disclaimer: meta/IS_META_terms.md
 DHS listed five people ICE arrested on 2 December 2026, from Mexico (two), Nigeria, El Salvador and Cuba. DHS said their prior convictions include child sexual offences in Wisconsin, California and Idaho, drug trafficking in Arkansas, and robbery and assault in Florida.
 
 The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-03-home-brain-stimulation-trial-in-young-people-with-adhd-finds-no-working-memory-benefit-with-a-possible-effect-on-parent.md · ID: 2026-12-03-HOME-BRAIN-STIMULATION-TRIAL-IN-YOUNG-PEOPLE-WITH-ADHD-FINDS-NO-WORKING-MEMORY-BENEFIT-WITH-A-POSSIBLE-EFFECT-ON-PARENT =====
+
+```yaml
+id: 2026-12-03-HOME-BRAIN-STIMULATION-TRIAL-IN-YOUNG-PEOPLE-WITH-ADHD-FINDS-NO-WORKING-MEMORY-BENEFIT-WITH-A-POSSIBLE-EFFECT-ON-PARENT
+slug: 2026-12-03-home-brain-stimulation-trial-in-young-people-with-adhd-finds-no-working-memory-benefit-with-a-possible-effect-on-parent
+title: Home brain-stimulation trial in young people with ADHD finds no working-memory benefit, with a possible effect on parent-rated inattention that needs confirming
+collection: news
+doc_type: news-item
+date: 2026-12-03
+date_precision: day
+publisher: JAMA Network Open
+source_type: Research
+issuing_office: 
+url: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857287
+archived_url: 
+industry: Neurotechnology
+event: Research & breakthroughs
+country: Germany
+stage: 
+related: 
+summary_status: draft
+found_via: Health-source search, 6 Dec 2026
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Home brain-stimulation trial in young people with ADHD finds no working-memory benefit, with a possible effect on parent-rated inattention that needs confirming
+
+*JAMA Network Open, 2026-12-03. Original: <https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857287>*
+
+A randomised, double-blind, sham-controlled phase 2a trial published in JAMA Network Open tested home-based transcranial direct current stimulation over the prefrontal cortex, paired with working-memory training, in people aged 10 to 18 with ADHD who were not taking medication, at sites in Germany and Portugal. The authors report that 44 were randomised and 38 analysed, and that stimulation made no significant difference to the main working-memory outcome.
+
+Parent-rated inattention was lower after real stimulation, which the authors describe as a secondary finding that needs larger trials. They report the stimulation was well tolerated with no serious adverse events, while self-rated social support was lower in the stimulation group at follow-up.
 
 
 ===== FILE: news/IS_NEWS_2026-12-03-israels-defence-ministry-says-it-is-developing-high-powered-microwave-directed-energy-technology-for-missile-defence-wit.md · ID: IS-NEWS-2026-12-03-ISRAELS-DEFENCE-MINISTRY-SAYS-IT-IS-DEVELOPING-HIGH-POWERED-MICROWAVE-DIRECTED-ENERGY-TECHNOLOGY-FOR-MISSILE-DEFENCE-WIT =====
@@ -47884,6 +48004,43 @@ Nita Farahany, a Duke law professor, uses class 22 of her AI law course to argue
 Drawing on a former White House science official and a think-tank panel, she sets out four views she calls myths: that the policy is only deregulation, that the plan is clear and complete, that the administration speaks with one voice, and that industry wants no regulation. She points to export-control and tariff decisions on advanced chips, a withheld set of records on the model-review framework now in freedom-of-information litigation, federal intervention against a Colorado AI law that was later replaced, and an AI developer's pending court dispute with the Defense Department over limits it set on surveillance and autonomous weapons.
 
 
+===== FILE: news/IS_NEWS_2026-12-04-argentinas-supreme-court-reopens-the-case-over-alleged-illegal-intelligence-gathering-on-detained-former-officials-in-fe.md · ID: 2026-12-04-ARGENTINAS-SUPREME-COURT-REOPENS-THE-CASE-OVER-ALLEGED-ILLEGAL-INTELLIGENCE-GATHERING-ON-DETAINED-FORMER-OFFICIALS-IN-FE =====
+
+```yaml
+id: 2026-12-04-ARGENTINAS-SUPREME-COURT-REOPENS-THE-CASE-OVER-ALLEGED-ILLEGAL-INTELLIGENCE-GATHERING-ON-DETAINED-FORMER-OFFICIALS-IN-FE
+slug: 2026-12-04-argentinas-supreme-court-reopens-the-case-over-alleged-illegal-intelligence-gathering-on-detained-former-officials-in-fe
+title: Argentina's Supreme Court reopens the case over alleged illegal intelligence-gathering on detained former officials in federal prisons under the previous government
+title_original: La Corte reabrió la causa por espionaje a presos del [name] en cárceles federales durante el gobierno de [name]
+title_language: Spanish
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: La Nación
+source_type: News
+issuing_office: 
+url: https://www.lanacion.com.ar/politica/la-corte-reabrio-la-causa-por-espionaje-ilegal-a-presos-del-kirchnerismo-en-carceles-federales-nid04122026/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Argentina
+stage: 
+related: 
+summary_status: draft
+found_via: Spanish-language search, 6 Dec 2026; title translated; a former president's name and the political movement named after another are replaced with [name] in the original title, and no one is named in the summary
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Argentina's Supreme Court reopens the case over alleged illegal intelligence-gathering on detained former officials in federal prisons under the previous government
+
+*La Nación, 2026-12-04. Original, in Spanish: <https://www.lanacion.com.ar/politica/la-corte-reabrio-la-causa-por-espionaje-ilegal-a-presos-del-kirchnerismo-en-carceles-federales-nid04122026/>. Title translated from the Spanish.*
+
+La Nación reports that Argentina's Supreme Court has overturned a December 2024 ruling by the Federal Criminal Cassation Court that had upheld the annulment of key testimony and the dismissal of all nine people accused in the case. Because the sitting justices recused themselves, three substitute judges decided the appeal.
+
+The case concerns an allegation that federal prison service officials with links to the Federal Intelligence Agency gathered information on detainees in two federal prison complexes, their visitors, lawyers and related organisations, and passed it on through messaging groups. According to the report, the Court did not rule on guilt; it ordered a new decision on how far the annulments reach and what evidence survives, which probably sends the case to another Cassation chamber. Everyone accused is presumed innocent. (Summary translated from the Spanish.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-04-dhs-release-dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-for-providing-material-support-to-a-foreign-te.md · ID: IS-NEWS-2026-12-04-DHS-RELEASE-DHS-DOJ-AND-HOMELAND-SECURITY-TASK-FORCE-PARTNERS-INDICT-FLORIDA-MAN-FOR-PROVIDING-MATERIAL-SUPPORT-TO-A-FOREIGN-TE =====
 
 ```yaml
@@ -48063,6 +48220,115 @@ Daily News Hungary reports that Hungary's prime minister told a press conference
 According to the report, he said the preliminary review found information pointing to possible criminal offences in 40 cases and that the real number may be higher. The two reports discussed by the government are classified; he said he will ask parliament's national security committee to examine them and release the parts in the public interest, and that people monitored unlawfully should receive redress. The report carries no response from the previous government, and the findings have not been tested by a court or an independent body.
 
 
+===== FILE: news/IS_NEWS_2026-12-04-illinois-state-police-arrest-a-local-police-officer-on-stalking-and-official-misconduct-charges-over-alleged-misuse-of-a.md · ID: 2026-12-04-ILLINOIS-STATE-POLICE-ARREST-A-LOCAL-POLICE-OFFICER-ON-STALKING-AND-OFFICIAL-MISCONDUCT-CHARGES-OVER-ALLEGED-MISUSE-OF-A =====
+
+```yaml
+id: 2026-12-04-ILLINOIS-STATE-POLICE-ARREST-A-LOCAL-POLICE-OFFICER-ON-STALKING-AND-OFFICIAL-MISCONDUCT-CHARGES-OVER-ALLEGED-MISUSE-OF-A
+slug: 2026-12-04-illinois-state-police-arrest-a-local-police-officer-on-stalking-and-official-misconduct-charges-over-alleged-misuse-of-a
+title: Illinois state police arrest a local police officer on stalking and official misconduct charges over alleged misuse of a county licence-plate camera system
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: WPSD Local 6
+source_type: News
+issuing_office: 
+url: https://www.wpsdlocal6.com/news/anna-officer-arrested-on-misconduct-stalking-charges/article_4cfc6fb0-2830-4de5-bbae-d72c9f60a53e.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: United States
+stage: arrested/charged
+related: 
+summary_status: draft
+found_via: English-language search, 6 Dec 2026; the officer's and sheriff's names are left out
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Illinois state police arrest a local police officer on stalking and official misconduct charges over alleged misuse of a county licence-plate camera system
+
+*WPSD Local 6, 2026-12-04. Original: <https://www.wpsdlocal6.com/news/anna-officer-arrested-on-misconduct-stalking-charges/article_4cfc6fb0-2830-4de5-bbae-d72c9f60a53e.html>*
+
+WPSD Local 6 reports that Illinois State Police arrested a police officer from Anna, Illinois, on 3 December after investigating how he used the Union County Sheriff's Office's licence-plate reader system. The station reports that he is charged with official misconduct and stalking, both felonies, and with computer tampering, a misdemeanour.
+
+According to the report, an audit of the county's search log, obtained by The Southern Illinoisan, shows 28 searches in two sessions on 17 and 21 October, logged against a trespassing case and a disorderly-conduct case. The sheriff said his office contacted the officer's department and the state police as soon as it found the alleged misuse, and called the arrest an example of how the audit system is meant to work. These are charges; the officer is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-japanese-court-sends-two-public-security-intelligence-agency-officials-to-trial-for-abuse-of-authority-over-repeated-int.md · ID: 2026-12-04-JAPANESE-COURT-SENDS-TWO-PUBLIC-SECURITY-INTELLIGENCE-AGENCY-OFFICIALS-TO-TRIAL-FOR-ABUSE-OF-AUTHORITY-OVER-REPEATED-INT =====
+
+```yaml
+id: 2026-12-04-JAPANESE-COURT-SENDS-TWO-PUBLIC-SECURITY-INTELLIGENCE-AGENCY-OFFICIALS-TO-TRIAL-FOR-ABUSE-OF-AUTHORITY-OVER-REPEATED-INT
+slug: 2026-12-04-japanese-court-sends-two-public-security-intelligence-agency-officials-to-trial-for-abuse-of-authority-over-repeated-int
+title: Japanese court sends two Public Security Intelligence Agency officials to trial for abuse of authority over repeated intercom ringing and door-knocking at a religious group's shared house
+title_original: 公安庁係官２人、刑事裁判に　アレフ検査巡る職権乱用罪―名古屋地裁
+title_language: Japanese
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Jiji Press
+source_type: News
+issuing_office: 
+url: https://www.jiji.com/jc/article?k=2026120404458&g=soc
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Japan
+stage: charged
+related: 
+summary_status: draft
+found_via: Japanese-language search, 6 Dec 2026; title translated; no one is named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Japanese court sends two Public Security Intelligence Agency officials to trial for abuse of authority over repeated intercom ringing and door-knocking at a religious group's shared house
+
+*Jiji Press, 2026-12-04. Original, in Japanese: <https://www.jiji.com/jc/article?k=2026120404458&g=soc>. Title translated from the Japanese.*
+
+Jiji Press reports that the Nagoya District Court decided on 2 December to refer two officials of Japan's Public Security Intelligence Agency to criminal trial on charges of abuse of authority under the Organisation Control Act. According to the report, the officials are alleged to have rung the intercom more than 100 times and knocked more than 40 times in December 2023 at a shared house in Nagoya where followers of the religious group Aleph live, to demand a meeting.
+
+Jiji reports that the court found the conduct abused their authority and infringed the residents' right to live in peace. The followers filed a complaint in August 2026; prosecutors declined to indict, and the followers asked the court to review the decision. Jiji says the decision cannot be appealed and is the first such referral of an agency official. The officials are presumed innocent unless proven guilty at trial. (Summary translated from the Japanese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-04-japanese-police-copied-driving-licence-data-into-an-organised-crime-database-in-bulk-including-people-unrelated-to-any-i.md · ID: 2026-12-04-JAPANESE-POLICE-COPIED-DRIVING-LICENCE-DATA-INTO-AN-ORGANISED-CRIME-DATABASE-IN-BULK-INCLUDING-PEOPLE-UNRELATED-TO-ANY-I =====
+
+```yaml
+id: 2026-12-04-JAPANESE-POLICE-COPIED-DRIVING-LICENCE-DATA-INTO-AN-ORGANISED-CRIME-DATABASE-IN-BULK-INCLUDING-PEOPLE-UNRELATED-TO-ANY-I
+slug: 2026-12-04-japanese-police-copied-driving-licence-data-into-an-organised-crime-database-in-bulk-including-people-unrelated-to-any-i
+title: Japanese police copied driving-licence data into an organised-crime database in bulk, including people unrelated to any investigation, Jiji reports
+title_original: 無関係な人の情報まで一括登録　組対部門データベースに―運転免許流用、広島県警もか
+title_language: Japanese
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: Jiji Press
+source_type: News
+issuing_office: 
+url: https://www.jiji.com/jc/article?k=2026120404489&g=soc
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: Japan
+stage: 
+related: 
+summary_status: draft
+found_via: Japanese-language search, 6 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Japanese police copied driving-licence data into an organised-crime database in bulk, including people unrelated to any investigation, Jiji reports
+
+*Jiji Press, 2026-12-04. Original, in Japanese: <https://www.jiji.com/jc/article?k=2026120404489&g=soc>. Title translated from the Japanese.*
+
+Jiji Press, citing police sources, reports that the organised-crime department of Kanagawa Prefectural Police used information from driving-licence renewals and change-of-details forms to build records for investigators, registering everyone in bulk without separating investigation targets from ordinary citizens. Jiji says Hiroshima police are suspected of the same practice.
+
+According to the report, the National Police Agency has disclosed this kind of misuse of licence data in 11 prefectures and has told prefectural police to trace its full extent as far back as possible and to check whether security and organised-crime units nationwide did the same. Jiji does not give the number of people affected. On 3 December, Jiji reported, the Chief Cabinet Secretary called the misuse a matter that must be taken very seriously. (Summary translated from the Japanese.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-04-japans-national-police-agency-tells-parliament-that-14-orders-forcing-suspects-to-hand-over-smartphone-data-used-a-metho.md · ID: IS-NEWS-2026-12-04-JAPANS-NATIONAL-POLICE-AGENCY-TELLS-PARLIAMENT-THAT-14-ORDERS-FORCING-SUSPECTS-TO-HAND-OVER-SMARTPHONE-DATA-USED-A-METHO =====
 
 ```yaml
@@ -48098,6 +48364,43 @@ disclaimer: meta/IS_META_terms.md
 Jiji Press reports that Japan's National Police Agency told the lower house judicial affairs committee on 4 December that investigators used a method the Supreme Court has ruled unlawful in 14 orders requiring suspects and others to hand over electronic records such as smartphone data. The orders were introduced in May 2026 under the revised Code of Criminal Procedure, and according to the Supreme Court, courts had issued 112 such warrants by the end of October.
 
 The justice ministry said it has not counted similar orders issued by prosecutors, Jiji reports. Jiji links the disclosure to an earlier report that the Supreme Court had cancelled one such order as unlawful, the first ruling under the revised law. (Summary translated from the Japanese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-04-more-than-55-000-credentials-for-italian-police-forces-and-ministries-are-found-on-criminal-markets-and-a-leaked-prefect.md · ID: 2026-12-04-MORE-THAN-55-000-CREDENTIALS-FOR-ITALIAN-POLICE-FORCES-AND-MINISTRIES-ARE-FOUND-ON-CRIMINAL-MARKETS-AND-A-LEAKED-PREFECT =====
+
+```yaml
+id: 2026-12-04-MORE-THAN-55-000-CREDENTIALS-FOR-ITALIAN-POLICE-FORCES-AND-MINISTRIES-ARE-FOUND-ON-CRIMINAL-MARKETS-AND-A-LEAKED-PREFECT
+slug: 2026-12-04-more-than-55-000-credentials-for-italian-police-forces-and-ministries-are-found-on-criminal-markets-and-a-leaked-prefect
+title: More than 55,000 credentials for Italian police forces and ministries are found on criminal markets, and a leaked prefecture email account is the likely source of a fake investigation order that got a bank to hand over customer data
+title_original: Online 55mila password di forze dell'ordine e ministeri, anche la Pec del caso Revolut
+title_language: Italian
+collection: news
+doc_type: news-item
+date: 2026-12-04
+date_precision: day
+publisher: IrpiMedia
+source_type: News
+issuing_office: 
+url: https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Reports & statistics
+country: Italy
+stage: 
+related: 
+summary_status: draft
+found_via: Italian-language search, 6 Dec 2026; title translated and shortened; the bank is not named in the English title
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# More than 55,000 credentials for Italian police forces and ministries are found on criminal markets, and a leaked prefecture email account is the likely source of a fake investigation order that got a bank to hand over customer data
+
+*IrpiMedia, 2026-12-04. Original, in Italian: <https://www.irpimedia.eu/online-55mila-password-di-forze-dell-ordine-e-ministeri-caso-revolut/>. Title translated from the Italian.*
+
+IrpiMedia reports that a Sardinian security firm found more than 55,000 credentials linked to Italy's Carabinieri, State Police, Guardia di Finanza and the interior, defence and justice ministries on criminal forums. About 64% came from logs of information-stealing malware, and 134 relate to phone-forensics tools used by investigators; the researchers cannot say how many still work.
+
+According to IrpiMedia, the certified-email login of a southern prefecture circulated on Telegram from December 2025, and the outlet calls it the most likely, but unconfirmed, source of a fake European Investigation Order on a Milan prosecutor's letterhead that led a bank to disclose the personal and financial data of 680 customers. Sources told the outlet that two-factor authentication was not enabled on that account. The article reports no official response. (Summary translated from the Italian.)
 
 
 ===== FILE: news/IS_NEWS_2026-12-04-reuters-reports-that-hackers-us-officials-link-to-irans-intelligence-ministry-stole-us-jail-data-and-used-inmates-tablets-to-se.md · ID: IS-NEWS-2026-12-04-REUTERS-REPORTS-THAT-HACKERS-US-OFFICIALS-LINK-TO-IRANS-INTELLIGENCE-MINISTRY-STOLE-US-JAIL-DATA-AND-USED-INMATES-TABLETS-TO-SE =====
@@ -48488,6 +48791,41 @@ disclaimer: meta/IS_META_terms.md
 The executive order renames the San Bernardino National Forest in California and directs the Secretary of the Interior to rename Santiago Peak, both after a film actor. The order says it is to be carried out consistent with applicable law and creates no enforceable rights.
 
 
+===== FILE: news/IS_NEWS_2026-12-05-chair-of-serbias-parliamentary-security-services-oversight-committee-says-a-political-bot-centre-at-a-military-site-exis.md · ID: 2026-12-05-CHAIR-OF-SERBIAS-PARLIAMENTARY-SECURITY-SERVICES-OVERSIGHT-COMMITTEE-SAYS-A-POLITICAL-BOT-CENTRE-AT-A-MILITARY-SITE-EXIS =====
+
+```yaml
+id: 2026-12-05-CHAIR-OF-SERBIAS-PARLIAMENTARY-SECURITY-SERVICES-OVERSIGHT-COMMITTEE-SAYS-A-POLITICAL-BOT-CENTRE-AT-A-MILITARY-SITE-EXIS
+slug: 2026-12-05-chair-of-serbias-parliamentary-security-services-oversight-committee-says-a-political-bot-centre-at-a-military-site-exis
+title: Chair of Serbia's parliamentary security-services oversight committee says a political bot centre at a military site exists and that the committee will investigate
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: N1
+source_type: News
+issuing_office: 
+url: https://n1info.rs/english/news/serbian-security-services-face-scrutiny-krstic-tells-n1-that-a-political-bot-centre-in-a-military-facility-does-exist/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: Serbia
+stage: 
+related: 
+summary_status: draft
+found_via: Balkans search, 6 Dec 2026; the committee chair, the trade-union official and the agency director are not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Chair of Serbia's parliamentary security-services oversight committee says a political bot centre at a military site exists and that the committee will investigate
+
+*N1, 2026-12-05. Original: <https://n1info.rs/english/news/serbian-security-services-face-scrutiny-krstic-tells-n1-that-a-political-bot-centre-in-a-military-facility-does-exist/>*
+
+N1 reports that the newly elected chair of the Serbian parliament's committee overseeing the security services told it that a political bot centre allegedly run from a military facility exists, and that the committee will look into it using information from the Military Security Agency. He said the committee will also examine how the civilian and military intelligence agencies have acted, and questioned the sudden retirement of the military agency's director and deputy.
+
+According to N1, a former military trade-union leader first made the allegations, saying the agency ran the centre and used it to monitor journalists, activists and opposition figures; those claims have not been confirmed by the committee. The chair said findings would be published only within the limits of classification rules. N1 carries no response from the agencies or the government.
+
+
 ===== FILE: news/IS_NEWS_2026-12-05-china-begins-preparing-a-national-brain-computer-interface-data-centre-to-pool-clinical-and-research-brain-data-and-train-found.md · ID: IS-NEWS-2026-12-05-CHINA-BEGINS-PREPARING-A-NATIONAL-BRAIN-COMPUTER-INTERFACE-DATA-CENTRE-TO-POOL-CLINICAL-AND-RESEARCH-BRAIN-DATA-AND-TRAIN-FOUND =====
 
 ```yaml
@@ -48525,6 +48863,43 @@ Yicai reports that preparation of a national brain-computer interface data centr
 The report describes a "self-controllable" governance system and a trusted data space for the industry, but says nothing about patient consent or security safeguards. (Summary translated from the Chinese.)
 
 
+===== FILE: news/IS_NEWS_2026-12-05-exile-broadcaster-reports-that-prisoners-in-several-iranian-prisons-describe-headaches-and-nausea-as-more-signal-jammers.md · ID: 2026-12-05-EXILE-BROADCASTER-REPORTS-THAT-PRISONERS-IN-SEVERAL-IRANIAN-PRISONS-DESCRIBE-HEADACHES-AND-NAUSEA-AS-MORE-SIGNAL-JAMMERS =====
+
+```yaml
+id: 2026-12-05-EXILE-BROADCASTER-REPORTS-THAT-PRISONERS-IN-SEVERAL-IRANIAN-PRISONS-DESCRIBE-HEADACHES-AND-NAUSEA-AS-MORE-SIGNAL-JAMMERS
+slug: 2026-12-05-exile-broadcaster-reports-that-prisoners-in-several-iranian-prisons-describe-headaches-and-nausea-as-more-signal-jammers
+title: Exile broadcaster reports that prisoners in several Iranian prisons describe headaches and nausea as more signal jammers are run near where they sleep
+title_original: هم‌زمان با افزایش شمار جمرها در برخی زندان‌های ایران، زندانیان از سردرد و تهوع خبر دادند
+title_language: Persian
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: Iran International
+source_type: News
+issuing_office: 
+url: https://www.iranintl.com/202612045057
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Public health
+country: Iran
+stage: 
+related: 
+summary_status: draft
+found_via: Persian-language search, 6 Dec 2026; title translated; Iran International is a London-based Persian-language broadcaster; its sources are unnamed
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Exile broadcaster reports that prisoners in several Iranian prisons describe headaches and nausea as more signal jammers are run near where they sleep
+
+*Iran International, 2026-12-05. Original, in Persian: <https://www.iranintl.com/202612045057>. Title translated from the Persian.*
+
+Iran International, citing unnamed sources, reports that more jammers for phone, wifi and satellite-positioning signals are running in several Iranian prisons, in some cases around the clock near sleeping areas. According to its sources, prisoners have had severe headaches, nausea, dizziness, eyelid twitching and digestive problems, and some prison staff have had similar symptoms.
+
+The outlet reports that some prison officials told prisoners the devices are there to stop phone use, that some linked the symptoms to the devices but said they must run all day, and that others put the symptoms down to allergies and refused hospital referrals. Iran International says no independent measurements or medical examinations have been published, and it cites no official statement on the jammers. (Summary translated from the Persian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md · ID: IS-NEWS-2026-12-05-US-OFFICIALS-SUSPECT-CHINA-LINKED-HACKERS-USED-AN-AI-POWERED-TOOL-TO-BREAK-INTO-SEVERAL-US-GOVERNMENT-AGENCIES-REUTERS-REPORTS =====
 
 ```yaml
@@ -48558,6 +48933,116 @@ disclaimer: meta/IS_META_terms.md
 Reuters, citing a New York Times report that quoted US officials, says hackers linked to China are suspected of using an AI-powered tool to break into several US government agencies, including networks used by intelligence and federal law-enforcement agencies. Reuters says the tool automates attacks and lets operators move quickly between organisations.
 
 According to Reuters, the US cyber-defence agency declined to comment and neither the Chinese embassy nor the White House responded; Beijing generally denies such accusations. No official attribution or charge has been announced.
+
+
+===== FILE: news/IS_NEWS_2026-12-05-white-house-release-president-name-delivers-historic-investment-in-american-technological-dominance.md · ID: 2026-12-05-WHITE-HOUSE-RELEASE-PRESIDENT-NAME-DELIVERS-HISTORIC-INVESTMENT-IN-AMERICAN-TECHNOLOGICAL-DOMINANCE =====
+
+```yaml
+id: 2026-12-05-WHITE-HOUSE-RELEASE-PRESIDENT-NAME-DELIVERS-HISTORIC-INVESTMENT-IN-AMERICAN-TECHNOLOGICAL-DOMINANCE
+slug: 2026-12-05-white-house-release-president-name-delivers-historic-investment-in-american-technological-dominance
+title: White House release: President [name] Delivers Historic Investment in American Technological Dominance
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-05
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Releases
+url: https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/
+archived_url: 
+industry: Artificial intelligence
+event: Contracts & deployments
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 6 Dec 2026 (decision 0052); title is the department's own, quoted, with the President's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: President [name] Delivers Historic Investment in American Technological Dominance
+
+*The White House, 2026-12-05. Original: <https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/>*
+
+The White House said the President joined business and technology leaders at the groundbreaking for an expansion of a Taiwanese chipmaker's manufacturing campus in Arizona. It said the administration secured a $365 billion investment from the company, which it calls the largest foreign direct investment in US history, and that the finished campus is slated to include several chip plants and advanced packaging facilities with more than 100,000 direct jobs.
+
+The release lists medical devices, defence systems and advanced AI among the technologies that depend on such chips. The figures and their framing are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-06-taiwan-court-sentences-a-retired-police-squad-leader-to-14-months-for-abusing-his-position-to-collect-personal-data-and.md · ID: 2026-12-06-TAIWAN-COURT-SENTENCES-A-RETIRED-POLICE-SQUAD-LEADER-TO-14-MONTHS-FOR-ABUSING-HIS-POSITION-TO-COLLECT-PERSONAL-DATA-AND =====
+
+```yaml
+id: 2026-12-06-TAIWAN-COURT-SENTENCES-A-RETIRED-POLICE-SQUAD-LEADER-TO-14-MONTHS-FOR-ABUSING-HIS-POSITION-TO-COLLECT-PERSONAL-DATA-AND
+slug: 2026-12-06-taiwan-court-sentences-a-retired-police-squad-leader-to-14-months-for-abusing-his-position-to-collect-personal-data-and
+title: Taiwan court sentences a retired police squad leader to 14 months for abusing his position to collect personal data and falsely accuse a colleague
+title_original: 高雄前偵查隊長涉假借職權非法蒐集個資　判1年2月
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: Central News Agency (CNA)
+source_type: News
+issuing_office: 
+url: https://www.cna.com.tw/news/asoc/202612060074.aspx
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Taiwan
+stage: sentenced
+related: 
+summary_status: draft
+found_via: Chinese-language (traditional) search, 6 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Taiwan court sentences a retired police squad leader to 14 months for abusing his position to collect personal data and falsely accuse a colleague
+
+*Central News Agency (CNA), 2026-12-06. Original, in Chinese: <https://www.cna.com.tw/news/asoc/202612060074.aspx>. Title translated from the Chinese.*
+
+CNA reports that the Kaohsiung District Court has convicted a retired police investigation squad leader at first instance of unlawfully using personal data by abusing his official position, and sentenced him to one year and two months. According to the report, between September 2024 and March 2025 he collected other people's personal data and then falsely claimed that a colleague had checked into a hotel during working hours.
+
+CNA says the court declined to suspend the sentence, citing his failure to fully confess and the lack of a settlement. The report does not name the police system used or say whether the ruling will be appealed. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-06-taiwanese-prosecutor-calls-for-a-separate-criminal-offence-of-transnational-repression-describing-people-photographed-at.md · ID: 2026-12-06-TAIWANESE-PROSECUTOR-CALLS-FOR-A-SEPARATE-CRIMINAL-OFFENCE-OF-TRANSNATIONAL-REPRESSION-DESCRIBING-PEOPLE-PHOTOGRAPHED-AT =====
+
+```yaml
+id: 2026-12-06-TAIWANESE-PROSECUTOR-CALLS-FOR-A-SEPARATE-CRIMINAL-OFFENCE-OF-TRANSNATIONAL-REPRESSION-DESCRIBING-PEOPLE-PHOTOGRAPHED-AT
+slug: 2026-12-06-taiwanese-prosecutor-calls-for-a-separate-criminal-offence-of-transnational-repression-describing-people-photographed-at
+title: Taiwanese prosecutor calls for a separate criminal offence of transnational repression, describing people photographed at rallies and the photos sent back
+title_original: 政府因應跨國鎮壓 檢察官[name]：有修法補強必要
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: Central News Agency (CNA)
+source_type: News
+issuing_office: 
+url: https://www.cna.com.tw/news/acn/202612060090.aspx
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Taiwan
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language (traditional) search, 6 Dec 2026; title translated; the prosecutor's name is replaced with [name] in the original title
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Taiwanese prosecutor calls for a separate criminal offence of transnational repression, describing people photographed at rallies and the photos sent back
+
+*Central News Agency (CNA), 2026-12-06. Original, in Chinese: <https://www.cna.com.tw/news/acn/202612060090.aspx>. Title translated from the Chinese.*
+
+CNA reports that a Taiwanese prosecutor told a national-security forum that assault, intimidation or property damage carried out for a hostile foreign power can now be charged only as ordinary offences, which carry light penalties and need a complaint from the person harmed. He proposed a separate offence of transnational persecution in the Anti-Infiltration Act, with heavier penalties and no complaint requirement, and said the Anti-Stalking Act covers only cases involving sex or gender.
+
+According to CNA, he said ordinary people may be threatened or watched for attending rallies or speaking out, including being photographed and having the photos sent back, and that those who help include gangs and private investigators. He did not cite a specific case. (Summary translated from the Chinese.)
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====
