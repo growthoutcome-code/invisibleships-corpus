@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1325
-approx_tokens: 766,343
+files: 1338
+approx_tokens: 774,661
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1325 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1338 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1339,11 +1339,24 @@ This file joins 1325 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-04-white-house-release-renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-name.md` — White House release: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON [name]
 - `news/IS_NEWS_2026-12-05-chair-of-serbias-parliamentary-security-services-oversight-committee-says-a-political-bot-centre-at-a-military-site-exis.md` — Chair of Serbia's parliamentary security-services oversight committee says a political bot centre at a military site exists and that the committee will investigate
 - `news/IS_NEWS_2026-12-05-china-begins-preparing-a-national-brain-computer-interface-data-centre-to-pool-clinical-and-research-brain-data-and-train-found.md` — China begins preparing a national brain-computer interface data centre to pool clinical and research brain data and train foundation models
+- `news/IS_NEWS_2026-12-05-delhi-court-asks-indias-central-government-whether-it-will-allow-prosecution-of-an-air-force-officer-accused-of-passing.md` — Delhi court asks India's central government whether it will allow prosecution of an air force officer accused of passing defence information to Pakistani intelligence and putting spyware on subordinates' phones
 - `news/IS_NEWS_2026-12-05-exile-broadcaster-reports-that-prisoners-in-several-iranian-prisons-describe-headaches-and-nausea-as-more-signal-jammers.md` — Exile broadcaster reports that prisoners in several Iranian prisons describe headaches and nausea as more signal jammers are run near where they sleep
+- `news/IS_NEWS_2026-12-05-fbi-warns-that-cyber-actors-are-using-autonomous-ai-frameworks-to-automate-attacks-on-government-law-enforcement-and-cri.md` — FBI warns that cyber actors are using autonomous AI frameworks to automate attacks on government, law enforcement and critical-infrastructure networks
+- `news/IS_NEWS_2026-12-05-head-of-the-uks-foreign-intelligence-service-says-ai-will-scale-personalised-manipulation-in-russian-cognitive-warfare-a.md` — Head of the UK's foreign intelligence service says AI will scale "personalised manipulation" in Russian cognitive warfare and warns of potentially catastrophic AI risks
+- `news/IS_NEWS_2026-12-05-russians-living-abroad-are-being-put-back-on-the-military-register-in-absentia-after-entering-russia-a-rights-group-says.md` — Russians living abroad are being put back on the military register in absentia after entering Russia, a rights group says, suggesting border data reaches enlistment offices
 - `news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md` — US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports
 - `news/IS_NEWS_2026-12-05-white-house-release-president-name-delivers-historic-investment-in-american-technological-dominance.md` — White House release: President [name] Delivers Historic Investment in American Technological Dominance
+- `news/IS_NEWS_2026-12-06-a-hacking-group-that-us-officials-link-to-irans-intelligence-ministry-publishes-personal-documents-linked-to-an-israeli.md` — A hacking group that US officials link to Iran's intelligence ministry publishes personal documents linked to an Israeli party leader's family and claims to have monitored the leader's private meetings, exile broadcaster reports
+- `news/IS_NEWS_2026-12-06-chinas-patent-office-issues-guidance-on-brain-computer-interface-patents-and-says-inventions-that-delete-alter-or-implan.md` — China's patent office issues guidance on brain-computer interface patents and says inventions that delete, alter or implant human memories or thoughts may be refused on ethical grounds
+- `news/IS_NEWS_2026-12-06-greece-takes-its-national-tax-portal-offline-for-nearly-three-hours-as-it-responds-to-a-cyberattack-on-the-governments-c.md` — Greece takes its national tax portal offline for nearly three hours as it responds to a cyberattack on the government's core digital systems
+- `news/IS_NEWS_2026-12-06-israels-security-service-and-police-say-six-young-israelis-carried-out-paid-photography-tasks-for-iranian-intelligence-a.md` — Israel's security service and police say six young Israelis carried out paid photography tasks for Iranian intelligence, and five are indicted
 - `news/IS_NEWS_2026-12-06-taiwan-court-sentences-a-retired-police-squad-leader-to-14-months-for-abusing-his-position-to-collect-personal-data-and.md` — Taiwan court sentences a retired police squad leader to 14 months for abusing his position to collect personal data and falsely accuse a colleague
 - `news/IS_NEWS_2026-12-06-taiwanese-prosecutor-calls-for-a-separate-criminal-offence-of-transnational-repression-describing-people-photographed-at.md` — Taiwanese prosecutor calls for a separate criminal offence of transnational repression, describing people photographed at rallies and the photos sent back
+- `news/IS_NEWS_2026-12-06-uk-immigration-enforcement-uses-live-facial-recognition-vans-in-manchester-city-centre-to-look-for-people-facing-removal.md` — UK immigration enforcement uses live facial recognition vans in Manchester city centre to look for people facing removal, with another deployment set for 10 December
+- `news/IS_NEWS_2026-12-06-white-house-release-ambassador-name-attorney-general-name-take-president-name-s-winning-record-to-the-sunday-shows.md` — White House release: Ambassador [name], Attorney General [name] Take President [name]'s Winning Record to the Sunday Shows
+- `news/IS_NEWS_2026-12-07-chinese-researchers-send-mice-fitted-with-a-wireless-under-the-skin-brain-computer-interface-into-orbit-to-record-brain.md` — Chinese researchers send mice fitted with a wireless, under-the-skin brain-computer interface into orbit to record brain activity in microgravity
+- `news/IS_NEWS_2026-12-07-south-koreas-2027-police-budget-pays-specialists-to-find-hidden-location-trackers-used-to-follow-people-and-triples-smar.md` — South Korea's 2027 police budget pays specialists to find hidden location trackers used to follow people and triples smart CCTV for people at high risk from stalking
+- `news/IS_NEWS_2026-12-07-thirteen-countries-issue-a-joint-statement-at-the-un-warning-of-chinas-growing-transnational-repression-and-hong-kongs-g.md` — Thirteen countries issue a joint statement at the UN warning of China's growing transnational repression, and Hong Kong's government rejects it
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1362,26 +1375,26 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1324 items, 2011-09-21 to 2026-12-06: 473 official, 343 analysis, 294 news, 185 trade press, 29 research.
-- 1324 of 1324 carry a summary so far; the rest say so.
+- 1337 items, 2011-09-21 to 2026-12-07: 475 official, 343 analysis, 304 news, 186 trade press, 29 research.
+- 1337 of 1337 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 390 |
+| Regulation & law | 392 |
 |  | 171 |
-| Contracts & deployments | 148 |
+| Contracts & deployments | 149 |
 | Courts & litigation | 147 |
-| Espionage & foreign agents | 111 |
-| Research & breakthroughs | 93 |
-| Technology theft & export control | 61 |
-| Transnational repression | 53 |
-| Reports & statistics | 53 |
+| Espionage & foreign agents | 115 |
+| Research & breakthroughs | 94 |
+| Technology theft & export control | 62 |
+| Transnational repression | 55 |
+| Reports & statistics | 54 |
 | Murder for hire & violent plots | 25 |
 | Public health | 24 |
-| Outages & disruptions | 21 |
+| Outages & disruptions | 22 |
 | Protests | 14 |
 | Global conflict | 13 |
 
@@ -48863,6 +48876,41 @@ Yicai reports that preparation of a national brain-computer interface data centr
 The report describes a "self-controllable" governance system and a trusted data space for the industry, but says nothing about patient consent or security safeguards. (Summary translated from the Chinese.)
 
 
+===== FILE: news/IS_NEWS_2026-12-05-delhi-court-asks-indias-central-government-whether-it-will-allow-prosecution-of-an-air-force-officer-accused-of-passing.md · ID: IS-NEWS-2026-12-05-DELHI-COURT-ASKS-INDIAS-CENTRAL-GOVERNMENT-WHETHER-IT-WILL-ALLOW-PROSECUTION-OF-AN-AIR-FORCE-OFFICER-ACCUSED-OF-PASSING =====
+
+```yaml
+id: IS-NEWS-2026-12-05-DELHI-COURT-ASKS-INDIAS-CENTRAL-GOVERNMENT-WHETHER-IT-WILL-ALLOW-PROSECUTION-OF-AN-AIR-FORCE-OFFICER-ACCUSED-OF-PASSING
+slug: 2026-12-05-delhi-court-asks-indias-central-government-whether-it-will-allow-prosecution-of-an-air-force-officer-accused-of-passing
+title: Delhi court asks India's central government whether it will allow prosecution of an air force officer accused of passing defence information to Pakistani intelligence and putting spyware on subordinates' phones
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: National Herald (IANS)
+source_type: News
+issuing_office: 
+url: https://www.nationalheraldindia.com/national/delhi-court-seeks-centres-report-on-prosecution-sanction-in-iaf-espionage-case
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: India
+stage: charged
+related: 
+summary_status: draft
+found_via: English-language search (India), 7 Dec 2026; the officer is referred to by rank only; the source's description of the alleged recruitment method is left out
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Delhi court asks India's central government whether it will allow prosecution of an air force officer accused of passing defence information to Pakistani intelligence and putting spyware on subordinates' phones
+
+*National Herald (IANS), 2026-12-05. Original: <https://www.nationalheraldindia.com/national/delhi-court-seeks-centres-report-on-prosecution-sanction-in-iaf-espionage-case>*
+
+National Herald, citing the IANS news agency, reports that a court at Patiala House in Delhi has asked the central government for a status report on the pending sanction to prosecute an Indian Air Force wing commander in an espionage case, and listed the matter for 13 January 2027.
+
+According to the report, police have filed a charge sheet alleging that between January and April 2026 he passed defence information to a person working for Pakistani intelligence, and that at that person's direction he installed suspected spyware on the phones of five subordinate officers. He was arrested on 31 May and is presumed innocent unless proven guilty.
+
+
 ===== FILE: news/IS_NEWS_2026-12-05-exile-broadcaster-reports-that-prisoners-in-several-iranian-prisons-describe-headaches-and-nausea-as-more-signal-jammers.md · ID: 2026-12-05-EXILE-BROADCASTER-REPORTS-THAT-PRISONERS-IN-SEVERAL-IRANIAN-PRISONS-DESCRIBE-HEADACHES-AND-NAUSEA-AS-MORE-SIGNAL-JAMMERS =====
 
 ```yaml
@@ -48898,6 +48946,113 @@ disclaimer: meta/IS_META_terms.md
 Iran International, citing unnamed sources, reports that more jammers for phone, wifi and satellite-positioning signals are running in several Iranian prisons, in some cases around the clock near sleeping areas. According to its sources, prisoners have had severe headaches, nausea, dizziness, eyelid twitching and digestive problems, and some prison staff have had similar symptoms.
 
 The outlet reports that some prison officials told prisoners the devices are there to stop phone use, that some linked the symptoms to the devices but said they must run all day, and that others put the symptoms down to allergies and refused hospital referrals. Iran International says no independent measurements or medical examinations have been published, and it cites no official statement on the jammers. (Summary translated from the Persian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-05-fbi-warns-that-cyber-actors-are-using-autonomous-ai-frameworks-to-automate-attacks-on-government-law-enforcement-and-cri.md · ID: IS-NEWS-2026-12-05-FBI-WARNS-THAT-CYBER-ACTORS-ARE-USING-AUTONOMOUS-AI-FRAMEWORKS-TO-AUTOMATE-ATTACKS-ON-GOVERNMENT-LAW-ENFORCEMENT-AND-CRI =====
+
+```yaml
+id: IS-NEWS-2026-12-05-FBI-WARNS-THAT-CYBER-ACTORS-ARE-USING-AUTONOMOUS-AI-FRAMEWORKS-TO-AUTOMATE-ATTACKS-ON-GOVERNMENT-LAW-ENFORCEMENT-AND-CRI
+slug: 2026-12-05-fbi-warns-that-cyber-actors-are-using-autonomous-ai-frameworks-to-automate-attacks-on-government-law-enforcement-and-cri
+title: FBI warns that cyber actors are using autonomous AI frameworks to automate attacks on government, law enforcement and critical-infrastructure networks
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: Federal Bureau of Investigation
+source_type: Official
+issuing_office: Internet Crime Complaint Center (IC3)
+url: https://www.ic3.gov/PSA/2026/PSA261205
+archived_url: 
+industry: Artificial intelligence
+event: Reports & statistics
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search for FBI releases, 7 Dec 2026; public service announcement I-120526-PSA read on ic3.gov
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# FBI warns that cyber actors are using autonomous AI frameworks to automate attacks on government, law enforcement and critical-infrastructure networks
+
+*Federal Bureau of Investigation, 2026-12-05. Original: <https://www.ic3.gov/PSA/2026/PSA261205>*
+
+In a public service announcement, the FBI said threat actors "have weaponized SI to conduct agentic attacks", using a framework it calls ARTEX and others to automate intrusions from reconnaissance through to data theft. It said the activity has targeted government, law enforcement and other critical-infrastructure organisations worldwide since at least October 2026.
+
+The FBI said attackers also hide instructions in emails, invoices and tickets so that an organisation's own AI tools take unauthorised actions. It recommends reducing internet-facing systems, using short-lived credentials, automating containment, and requiring a person's sign-off before AI tools that read untrusted input can make payments or change records.
+
+
+===== FILE: news/IS_NEWS_2026-12-05-head-of-the-uks-foreign-intelligence-service-says-ai-will-scale-personalised-manipulation-in-russian-cognitive-warfare-a.md · ID: IS-NEWS-2026-12-05-HEAD-OF-THE-UKS-FOREIGN-INTELLIGENCE-SERVICE-SAYS-AI-WILL-SCALE-PERSONALISED-MANIPULATION-IN-RUSSIAN-COGNITIVE-WARFARE-A =====
+
+```yaml
+id: IS-NEWS-2026-12-05-HEAD-OF-THE-UKS-FOREIGN-INTELLIGENCE-SERVICE-SAYS-AI-WILL-SCALE-PERSONALISED-MANIPULATION-IN-RUSSIAN-COGNITIVE-WARFARE-A
+slug: 2026-12-05-head-of-the-uks-foreign-intelligence-service-says-ai-will-scale-personalised-manipulation-in-russian-cognitive-warfare-a
+title: Head of the UK's foreign intelligence service says AI will scale "personalised manipulation" in Russian cognitive warfare and warns of potentially catastrophic AI risks
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: LBC
+source_type: News
+issuing_office: 
+url: https://www.lbc.co.uk/article/mi6-chief-calls-britain-buckle-up-potentially-catastrophic-ai-threats-5Hjdp4Z_2/
+archived_url: 
+industry: Artificial intelligence
+event: Espionage & foreign agents
+country: United Kingdom
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 7 Dec 2026; checked against LB.ua's report citing The Guardian; the speaker is named in the source and is referred to here by role
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Head of the UK's foreign intelligence service says AI will scale "personalised manipulation" in Russian cognitive warfare and warns of potentially catastrophic AI risks
+
+*LBC, 2026-12-05. Original: <https://www.lbc.co.uk/article/mi6-chief-calls-britain-buckle-up-potentially-catastrophic-ai-threats-5Hjdp4Z_2/>*
+
+LBC reports that the head of MI6 told a forum in Doha on 5 December that "we should expect increased cognitive warfare ahead, as Russia dramatically increases its misinformation budget and AI scales personalised manipulation." According to LBC, she said the service is tracking "catastrophic risks" in which AI could speed the development of chemical or biological weapons, and called for crisis hotlines between China and the West.
+
+LB.ua, citing The Guardian, reports that she also said British intelligence has countered sabotage, assassination attempts, espionage and cyberattacks, and that Russian services had tricked British citizens into acting for them.
+
+
+===== FILE: news/IS_NEWS_2026-12-05-russians-living-abroad-are-being-put-back-on-the-military-register-in-absentia-after-entering-russia-a-rights-group-says.md · ID: IS-NEWS-2026-12-05-RUSSIANS-LIVING-ABROAD-ARE-BEING-PUT-BACK-ON-THE-MILITARY-REGISTER-IN-ABSENTIA-AFTER-ENTERING-RUSSIA-A-RIGHTS-GROUP-SAYS =====
+
+```yaml
+id: IS-NEWS-2026-12-05-RUSSIANS-LIVING-ABROAD-ARE-BEING-PUT-BACK-ON-THE-MILITARY-REGISTER-IN-ABSENTIA-AFTER-ENTERING-RUSSIA-A-RIGHTS-GROUP-SAYS
+slug: 2026-12-05-russians-living-abroad-are-being-put-back-on-the-military-register-in-absentia-after-entering-russia-a-rights-group-says
+title: Russians living abroad are being put back on the military register in absentia after entering Russia, a rights group says, suggesting border data reaches enlistment offices
+title_original: Постоянно проживающих за границей россиян начали заочно ставить на воинский учет после поездок в РФ
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: Meduza
+source_type: News
+issuing_office: 
+url: https://meduza.io/news/2026/12/05/postoyanno-prozhivayuschih-za-granitsey-rossiyan-nachali-zaochno-stavit-na-voinskiy-uchet-posle-poezdok-v-rf
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Russia
+stage: 
+related: 
+summary_status: draft
+found_via: Russian-language exile media (Meduza front page), 7 Dec 2026; the people described are given first names only in the source and are not named here; title translated and reworded to credit the rights group
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Russians living abroad are being put back on the military register in absentia after entering Russia, a rights group says, suggesting border data reaches enlistment offices
+
+*Meduza, 2026-12-05. Original, in Russian: <https://meduza.io/news/2026/12/05/postoyanno-prozhivayuschih-za-granitsey-rossiyan-nachali-zaochno-stavit-na-voinskiy-uchet-posle-poezdok-v-rf>. Title translated from the Russian.*
+
+Meduza reports, citing the rights group School for Conscripts, that Russians living abroad who had taken themselves off the military register were put back on it in absentia after crossing into Russia, without visiting an enlistment office. The group describes two cases, one of them a 16-year-old living in Turkey.
+
+According to the group, an enlistment office said that everyone crossing the border is being re-registered, and it suspects that data passes from the border service to enlistment offices, possibly in a test phase. Meduza quotes no official Russian statement. (Summary translated from the Russian.)
 
 
 ===== FILE: news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md · ID: IS-NEWS-2026-12-05-US-OFFICIALS-SUSPECT-CHINA-LINKED-HACKERS-USED-AN-AI-POWERED-TOOL-TO-BREAK-INTO-SEVERAL-US-GOVERNMENT-AGENCIES-REUTERS-REPORTS =====
@@ -48969,6 +49124,152 @@ disclaimer: meta/IS_META_terms.md
 The White House said the President joined business and technology leaders at the groundbreaking for an expansion of a Taiwanese chipmaker's manufacturing campus in Arizona. It said the administration secured a $365 billion investment from the company, which it calls the largest foreign direct investment in US history, and that the finished campus is slated to include several chip plants and advanced packaging facilities with more than 100,000 direct jobs.
 
 The release lists medical devices, defence systems and advanced AI among the technologies that depend on such chips. The figures and their framing are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-06-a-hacking-group-that-us-officials-link-to-irans-intelligence-ministry-publishes-personal-documents-linked-to-an-israeli.md · ID: IS-NEWS-2026-12-06-A-HACKING-GROUP-THAT-US-OFFICIALS-LINK-TO-IRANS-INTELLIGENCE-MINISTRY-PUBLISHES-PERSONAL-DOCUMENTS-LINKED-TO-AN-ISRAELI =====
+
+```yaml
+id: IS-NEWS-2026-12-06-A-HACKING-GROUP-THAT-US-OFFICIALS-LINK-TO-IRANS-INTELLIGENCE-MINISTRY-PUBLISHES-PERSONAL-DOCUMENTS-LINKED-TO-AN-ISRAELI
+slug: 2026-12-06-a-hacking-group-that-us-officials-link-to-irans-intelligence-ministry-publishes-personal-documents-linked-to-an-israeli
+title: A hacking group that US officials link to Iran's intelligence ministry publishes personal documents linked to an Israeli party leader's family and claims to have monitored the leader's private meetings, exile broadcaster reports
+title_original: گروه هکری حنظله، وابسته به وزارت اطلاعات، [name] و خانواده او را تهدید کرد
+title_language: Persian
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: Iran International
+source_type: News
+issuing_office: 
+url: https://www.iranintl.com/202612069456
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: Israel
+stage: 
+related: 
+summary_status: draft
+found_via: Persian-language search and the Iran International front page, 7 Dec 2026; the party leader is named in the source and in its headline and is replaced with [name] here; the details of the threat are left out; title translated and reworded to credit the claims
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A hacking group that US officials link to Iran's intelligence ministry publishes personal documents linked to an Israeli party leader's family and claims to have monitored the leader's private meetings, exile broadcaster reports
+
+*Iran International, 2026-12-06. Original, in Persian: <https://www.iranintl.com/202612069456>. Title translated from the Persian.*
+
+Iran International reports that a hacking group known as Handala published images and documents that it attributes to the Israeli party leader tasked with forming a new government, and used them to threaten the leader and the leader's relatives. According to the broadcaster, the group also claimed to have listened in on the leader's private meetings and to have obtained a plan presented to members of parliament.
+
+Iran International says the authenticity of the material, how it was obtained and the claims of monitoring have not been independently verified. It notes that Reuters has reported that the US government and security researchers link the group to Iran's intelligence ministry. The report carries no Israeli official response. (Summary translated from the Persian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-06-chinas-patent-office-issues-guidance-on-brain-computer-interface-patents-and-says-inventions-that-delete-alter-or-implan.md · ID: IS-NEWS-2026-12-06-CHINAS-PATENT-OFFICE-ISSUES-GUIDANCE-ON-BRAIN-COMPUTER-INTERFACE-PATENTS-AND-SAYS-INVENTIONS-THAT-DELETE-ALTER-OR-IMPLAN =====
+
+```yaml
+id: IS-NEWS-2026-12-06-CHINAS-PATENT-OFFICE-ISSUES-GUIDANCE-ON-BRAIN-COMPUTER-INTERFACE-PATENTS-AND-SAYS-INVENTIONS-THAT-DELETE-ALTER-OR-IMPLAN
+slug: 2026-12-06-chinas-patent-office-issues-guidance-on-brain-computer-interface-patents-and-says-inventions-that-delete-alter-or-implan
+title: China's patent office issues guidance on brain-computer interface patents and says inventions that delete, alter or implant human memories or thoughts may be refused on ethical grounds
+title_original: 脑机接口专利如何申请？国家知识产权局发布指引强调伦理等问题
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: China News Service (state media)
+source_type: News
+issuing_office: 
+url: https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml
+archived_url: 
+industry: Neurotechnology
+event: Regulation & law
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: Chinese-language search, 7 Dec 2026; China News Service is a state news agency and its report is attributed to it; the guidance itself was not found on the patent office's website, so this rests on the agency's report; also reported by 21st Century Business Herald and Sina Finance, 6 Dec; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# China's patent office issues guidance on brain-computer interface patents and says inventions that delete, alter or implant human memories or thoughts may be refused on ethical grounds
+
+*China News Service (state media), 2026-12-06. Original, in Chinese: <https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml>. Title translated from the Chinese.*
+
+China News Service, a state news agency, reports that China's National Intellectual Property Administration published guidance on 6 December on patent applications for brain-computer interfaces combined with artificial intelligence. According to the agency, the guidance defines a brain-computer interface as a system that makes a direct link between the central nervous system of a person or animal and outside hardware or software, for one-way or two-way communication.
+
+The agency reports that the guidance says neural regulation may affect human dignity, free will, personal identity and "mental integrity", and asks applicants to weigh ethical risks before filing. It gives as examples of inventions that may be refused under the patent law's social-morality clause those that feed animal neural signals into people to change their abilities, or that delete, alter or implant human memories or thoughts. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-06-greece-takes-its-national-tax-portal-offline-for-nearly-three-hours-as-it-responds-to-a-cyberattack-on-the-governments-c.md · ID: IS-NEWS-2026-12-06-GREECE-TAKES-ITS-NATIONAL-TAX-PORTAL-OFFLINE-FOR-NEARLY-THREE-HOURS-AS-IT-RESPONDS-TO-A-CYBERATTACK-ON-THE-GOVERNMENTS-C =====
+
+```yaml
+id: IS-NEWS-2026-12-06-GREECE-TAKES-ITS-NATIONAL-TAX-PORTAL-OFFLINE-FOR-NEARLY-THREE-HOURS-AS-IT-RESPONDS-TO-A-CYBERATTACK-ON-THE-GOVERNMENTS-C
+slug: 2026-12-06-greece-takes-its-national-tax-portal-offline-for-nearly-three-hours-as-it-responds-to-a-cyberattack-on-the-governments-c
+title: Greece takes its national tax portal offline for nearly three hours as it responds to a cyberattack on the government's core digital systems
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: Security Affairs
+source_type: Trade press
+issuing_office: 
+url: https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Outages & disruptions
+country: Greece
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search for government outages, 7 Dec 2026; Security Affairs cites the BBC, whose original was not located
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Greece takes its national tax portal offline for nearly three hours as it responds to a cyberattack on the government's core digital systems
+
+*Security Affairs, 2026-12-06. Original: <https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html>*
+
+Security Affairs, citing the BBC, reports that Greece took its tax portal offline for nearly three hours on 5 December, a day after the digital governance ministry said hackers had targeted its systems. According to the report, the ministry said it was still working out how far the attack reached and has so far found no evidence that sensitive personal data was exposed.
+
+The report says Greek media mentioned possible links to North Korea, but that several outlets said officials had ruled this out for now for lack of evidence.
+
+
+===== FILE: news/IS_NEWS_2026-12-06-israels-security-service-and-police-say-six-young-israelis-carried-out-paid-photography-tasks-for-iranian-intelligence-a.md · ID: IS-NEWS-2026-12-06-ISRAELS-SECURITY-SERVICE-AND-POLICE-SAY-SIX-YOUNG-ISRAELIS-CARRIED-OUT-PAID-PHOTOGRAPHY-TASKS-FOR-IRANIAN-INTELLIGENCE-A =====
+
+```yaml
+id: IS-NEWS-2026-12-06-ISRAELS-SECURITY-SERVICE-AND-POLICE-SAY-SIX-YOUNG-ISRAELIS-CARRIED-OUT-PAID-PHOTOGRAPHY-TASKS-FOR-IRANIAN-INTELLIGENCE-A
+slug: 2026-12-06-israels-security-service-and-police-say-six-young-israelis-carried-out-paid-photography-tasks-for-iranian-intelligence-a
+title: Israel's security service and police say six young Israelis carried out paid photography tasks for Iranian intelligence, and five are indicted
+title_original: צילמו אתרים תמורת כסף: שישה ישראלים, אחד מהם חייל, נעצרו בחשד לריגול לאיראן
+title_language: Hebrew
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: Ynet
+source_type: News
+issuing_office: 
+url: https://www.ynet.co.il/news/article/bku8vkzg7g
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: Israel
+stage: charged
+related: 
+summary_status: draft
+found_via: Hebrew-language search, 7 Dec 2026; also reported in Persian (Iran International, Radio Farda) and Arabic; no one is named; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Israel's security service and police say six young Israelis carried out paid photography tasks for Iranian intelligence, and five are indicted
+
+*Ynet, 2026-12-06. Original, in Hebrew: <https://www.ynet.co.il/news/article/bku8vkzg7g>. Title translated from the Hebrew.*
+
+Ynet reports that Israel's Shin Bet and police said in a joint statement that six residents of central Israel aged 19 to 22, one of them a soldier, were arrested in November on suspicion of carrying out tasks for Iranian intelligence in return for cryptocurrency. According to the statement, the tasks were arranged through Telegram groups and included photographing sites in Eilat, Ashdod and Netanya, among them a naval base and the home of a security official.
+
+Five were indicted at the Central District Court in Lod on charges including contact with a foreign agent. They are presumed innocent unless proven guilty. (Summary translated from the Hebrew.)
 
 
 ===== FILE: news/IS_NEWS_2026-12-06-taiwan-court-sentences-a-retired-police-squad-leader-to-14-months-for-abusing-his-position-to-collect-personal-data-and.md · ID: 2026-12-06-TAIWAN-COURT-SENTENCES-A-RETIRED-POLICE-SQUAD-LEADER-TO-14-MONTHS-FOR-ABUSING-HIS-POSITION-TO-COLLECT-PERSONAL-DATA-AND =====
@@ -49043,6 +49344,184 @@ disclaimer: meta/IS_META_terms.md
 CNA reports that a Taiwanese prosecutor told a national-security forum that assault, intimidation or property damage carried out for a hostile foreign power can now be charged only as ordinary offences, which carry light penalties and need a complaint from the person harmed. He proposed a separate offence of transnational persecution in the Anti-Infiltration Act, with heavier penalties and no complaint requirement, and said the Anti-Stalking Act covers only cases involving sex or gender.
 
 According to CNA, he said ordinary people may be threatened or watched for attending rallies or speaking out, including being photographed and having the photos sent back, and that those who help include gangs and private investigators. He did not cite a specific case. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-06-uk-immigration-enforcement-uses-live-facial-recognition-vans-in-manchester-city-centre-to-look-for-people-facing-removal.md · ID: IS-NEWS-2026-12-06-UK-IMMIGRATION-ENFORCEMENT-USES-LIVE-FACIAL-RECOGNITION-VANS-IN-MANCHESTER-CITY-CENTRE-TO-LOOK-FOR-PEOPLE-FACING-REMOVAL =====
+
+```yaml
+id: IS-NEWS-2026-12-06-UK-IMMIGRATION-ENFORCEMENT-USES-LIVE-FACIAL-RECOGNITION-VANS-IN-MANCHESTER-CITY-CENTRE-TO-LOOK-FOR-PEOPLE-FACING-REMOVAL
+slug: 2026-12-06-uk-immigration-enforcement-uses-live-facial-recognition-vans-in-manchester-city-centre-to-look-for-people-facing-removal
+title: UK immigration enforcement uses live facial recognition vans in Manchester city centre to look for people facing removal, with another deployment set for 10 December
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: LBC
+source_type: News
+issuing_office: 
+url: https://www.lbc.co.uk/article/migrant-deportation-facial-recognition-cameras-police-5Hjdp5h_2/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Contracts & deployments
+country: United Kingdom
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 7 Dec 2026; The Telegraph first reported the deployment; the archive already holds the Home Office policy
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# UK immigration enforcement uses live facial recognition vans in Manchester city centre to look for people facing removal, with another deployment set for 10 December
+
+*LBC, 2026-12-06. Original: <https://www.lbc.co.uk/article/migrant-deportation-facial-recognition-cameras-police-5Hjdp5h_2/>*
+
+LBC reports that Home Office immigration enforcement officers used a roof-mounted live facial recognition camera van in Manchester city centre on 25 and 26 November to look for people facing deportation or wanted for immigration offences, and that a further deployment there is planned for 10 December.
+
+According to LBC, officers draw up watchlists, must put up signs while the cameras run and can override matches, and images of people not on a watchlist are deleted at once. A Home Office spokesperson told LBC the technology "is helping us crack down on illegal immigration". LBC also reports criticism from a migrants' rights group, quoted from The Guardian.
+
+
+===== FILE: news/IS_NEWS_2026-12-06-white-house-release-ambassador-name-attorney-general-name-take-president-name-s-winning-record-to-the-sunday-shows.md · ID: IS-NEWS-2026-12-06-WHITE-HOUSE-RELEASE-AMBASSADOR-NAME-ATTORNEY-GENERAL-NAME-TAKE-PRESIDENT-NAME-S-WINNING-RECORD-TO-THE-SUNDAY-SHOWS =====
+
+```yaml
+id: IS-NEWS-2026-12-06-WHITE-HOUSE-RELEASE-AMBASSADOR-NAME-ATTORNEY-GENERAL-NAME-TAKE-PRESIDENT-NAME-S-WINNING-RECORD-TO-THE-SUNDAY-SHOWS
+slug: 2026-12-06-white-house-release-ambassador-name-attorney-general-name-take-president-name-s-winning-record-to-the-sunday-shows
+title: White House release: Ambassador [name], Attorney General [name] Take President [name]'s Winning Record to the Sunday Shows
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-06
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Releases
+url: https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
+archived_url: 
+industry: Artificial intelligence
+event: Technology theft & export control
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov news listing, 7 Dec 2026 (decision 0052); title is the department's own, quoted, with three personal names replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: Ambassador [name], Attorney General [name] Take President [name]'s Winning Record to the Sunday Shows
+
+*The White House, 2026-12-06. Original: <https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/>*
+
+The White House said the UN ambassador and the Attorney General appeared on Sunday news programmes to set out the administration's record, including reshoring supply chains, the groundbreaking of what it called the largest chip-manufacturing site in US history, and sanctions on Russian oil companies.
+
+The White House said the Attorney General called chip smuggling to China a national security concern, said 17 people have been charged with violating export laws, and said other companies and people are under investigation. Those charged are presumed innocent unless proven guilty.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-chinese-researchers-send-mice-fitted-with-a-wireless-under-the-skin-brain-computer-interface-into-orbit-to-record-brain.md · ID: IS-NEWS-2026-12-07-CHINESE-RESEARCHERS-SEND-MICE-FITTED-WITH-A-WIRELESS-UNDER-THE-SKIN-BRAIN-COMPUTER-INTERFACE-INTO-ORBIT-TO-RECORD-BRAIN =====
+
+```yaml
+id: IS-NEWS-2026-12-07-CHINESE-RESEARCHERS-SEND-MICE-FITTED-WITH-A-WIRELESS-UNDER-THE-SKIN-BRAIN-COMPUTER-INTERFACE-INTO-ORBIT-TO-RECORD-BRAIN
+slug: 2026-12-07-chinese-researchers-send-mice-fitted-with-a-wireless-under-the-skin-brain-computer-interface-into-orbit-to-record-brain
+title: Chinese researchers send mice fitted with a wireless, under-the-skin brain-computer interface into orbit to record brain activity in microgravity
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: UA.NEWS (reporting the South China Morning Post)
+source_type: News
+issuing_office: 
+url: https://ua.news/en/dovkolo-svitu/kitai-vidpraviv-mishei-na-orbitu-dlia-bezdrotovogo-zapisu-mozkovoyi-aktivnosti-south-china-morning-post
+archived_url: 
+industry: Neurotechnology
+event: Research & breakthroughs
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 7 Dec 2026; the South China Morning Post original (https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment) refused automated requests, so another outlet's report of it is used; the launch day is given only as a weekday
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Chinese researchers send mice fitted with a wireless, under-the-skin brain-computer interface into orbit to record brain activity in microgravity
+
+*UA.NEWS (reporting the South China Morning Post), 2026-12-07. Original: <https://ua.news/en/dovkolo-svitu/kitai-vidpraviv-mishei-na-orbitu-dlia-bezdrotovogo-zapisu-mozkovoyi-aktivnosti-south-china-morning-post>*
+
+UA.NEWS, citing the South China Morning Post, reports that four mice were launched from the Jiuquan launch centre, two of them fitted with a minimally invasive wireless brain-computer interface placed under the skin that records 32 channels of brain activity and charges wirelessly.
+
+According to the report, the researchers want to study how microgravity affects sleep rhythms and brain activity linked to emotional stress, and the capsule was developed by a Chinese university with a private company. The report calls it the first experiment to record animal brain activity wirelessly in space.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-south-koreas-2027-police-budget-pays-specialists-to-find-hidden-location-trackers-used-to-follow-people-and-triples-smar.md · ID: IS-NEWS-2026-12-07-SOUTH-KOREAS-2027-POLICE-BUDGET-PAYS-SPECIALISTS-TO-FIND-HIDDEN-LOCATION-TRACKERS-USED-TO-FOLLOW-PEOPLE-AND-TRIPLES-SMAR =====
+
+```yaml
+id: IS-NEWS-2026-12-07-SOUTH-KOREAS-2027-POLICE-BUDGET-PAYS-SPECIALISTS-TO-FIND-HIDDEN-LOCATION-TRACKERS-USED-TO-FOLLOW-PEOPLE-AND-TRIPLES-SMAR
+slug: 2026-12-07-south-koreas-2027-police-budget-pays-specialists-to-find-hidden-location-trackers-used-to-follow-people-and-triples-smar
+title: South Korea's 2027 police budget pays specialists to find hidden location trackers used to follow people and triples smart CCTV for people at high risk from stalking
+title_original: 내년 경찰 예산 15조원… 스토킹 피해자 보호 CCTV 예산 3배로
+title_language: Korean
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Seoul Shinmun
+source_type: News
+issuing_office: 
+url: https://seoul.co.kr/news/society/2026/12/07/20261207500106
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: South Korea
+stage: 
+related: 
+summary_status: draft
+found_via: Korean-language search, 7 Dec 2026; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# South Korea's 2027 police budget pays specialists to find hidden location trackers used to follow people and triples smart CCTV for people at high risk from stalking
+
+*Seoul Shinmun, 2026-12-07. Original, in Korean: <https://seoul.co.kr/news/society/2026/12/07/20261207500106>. Title translated from the Korean.*
+
+Seoul Shinmun reports that South Korea's police budget for 2027 was set at about 15.05 trillion won, 5.5% more than this year. According to the paper, 300 million won is newly set aside for specialist firms to find location-tracking devices that could be misused to follow people who have reported crimes, and the budget for smart CCTV protecting people at high risk from stalking and relationship crimes rises from 1.69 billion to 5.42 billion won.
+
+The paper also reports that funding for an AI-based next-generation 112 emergency system rises about thirtyfold, to 13.59 billion won. (Summary translated from the Korean.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-thirteen-countries-issue-a-joint-statement-at-the-un-warning-of-chinas-growing-transnational-repression-and-hong-kongs-g.md · ID: IS-NEWS-2026-12-07-THIRTEEN-COUNTRIES-ISSUE-A-JOINT-STATEMENT-AT-THE-UN-WARNING-OF-CHINAS-GROWING-TRANSNATIONAL-REPRESSION-AND-HONG-KONGS-G =====
+
+```yaml
+id: IS-NEWS-2026-12-07-THIRTEEN-COUNTRIES-ISSUE-A-JOINT-STATEMENT-AT-THE-UN-WARNING-OF-CHINAS-GROWING-TRANSNATIONAL-REPRESSION-AND-HONG-KONGS-G
+slug: 2026-12-07-thirteen-countries-issue-a-joint-statement-at-the-un-warning-of-chinas-growing-transnational-repression-and-hong-kongs-g
+title: Thirteen countries issue a joint statement at the UN warning of China's growing transnational repression, and Hong Kong's government rejects it
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: The Tribune (ANI)
+source_type: News
+issuing_office: 
+url: https://www.tribuneindia.com/news/usa-news/13-countries-condemn-chinas-human-rights-abuses-warn-of-growing-transnational-repression
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: China
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 7 Dec 2026; the US Mission to the UN posted the statement on 5 Dec but its page refused automated requests, so its content is taken from ANI's report; Hong Kong's response read on info.gov.hk (6 Dec, https://www.info.gov.hk/gia/general/202612/06/P2026120600561.htm); the signatory countries are not listed in the title or summary
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Thirteen countries issue a joint statement at the UN warning of China's growing transnational repression, and Hong Kong's government rejects it
+
+*The Tribune (ANI), 2026-12-07. Original: <https://www.tribuneindia.com/news/usa-news/13-countries-condemn-chinas-human-rights-abuses-warn-of-growing-transnational-repression>*
+
+ANI, published by The Tribune, reports that the US Mission to the United Nations issued a joint statement on behalf of the United States and 12 other countries warning of China's "growing use of transnational repression". According to ANI, the statement criticised arrest warrants and bounties issued by Hong Kong against people overseas, and said the extraterritorial provisions of China's new Ethnic Unity and Progress Promotion Law "risk intimidating diaspora communities".
+
+ANI reports that China's UN mission called the statement "politically motivated disinformation". In a release on 6 December, the Hong Kong government said it "strongly condemns" the statement and called it untrue and biased.
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====

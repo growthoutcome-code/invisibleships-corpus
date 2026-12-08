@@ -42,7 +42,7 @@
     13.25,
     null,
     14.27,
-    null
+    14.89
    ],
    "about": "Adults on GP depression registers in England (financial years, plotted at their first year). It counts people diagnosed and not marked resolved."
   },
@@ -119,8 +119,8 @@
  ],
  "numbers": [
   {
-   "value": "×2.4",
-   "text": "England's depression register, 5.8% to 14.3% of adults, 2012/13 to 2024/25."
+   "value": "×2.6",
+   "text": "England's depression register, 5.8% to 14.9% of adults, 2012/13 to 2025/26."
   },
   {
    "value": "17.5% → 22.3%",
@@ -137,7 +137,7 @@
    "publisher": "OHID Fingertips (NHS England QOF)",
    "title": "Depression: QOF prevalence (18+)",
    "url": "https://fingertips.phe.org.uk/profile/mental-health-and-wellbeing",
-   "released": "2025"
+   "released": "2026-11"
   },
   {
    "publisher": "CDC",
@@ -158,6 +158,32 @@
   "There is no US equivalent of England's psychosis register."
  ],
  "accessed": "2026-11-20",
- "revisions": [],
+ "revisions": [
+  {
+   "date": "2026-12-07",
+   "changes": [
+    {
+     "series": "eng",
+     "year": "2025 (2025/26)",
+     "old": null,
+     "new": 14.89,
+     "basis": "adults 18+ on GP depression registers, % (QOF indicator 848), plotted at the first year of the financial year",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": "new year"
+    },
+    {
+     "series": "numbers",
+     "year": "2025/26",
+     "old": "×2.4; 5.8% to 14.3%, 2012/13 to 2024/25",
+     "new": "×2.6; 5.8% to 14.9%, 2012/13 to 2025/26",
+     "basis": "ratio of latest to first year, as the builder computes it (14.89 ÷ 5.84 = 2.55, one decimal)",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": ""
+    }
+   ]
+  }
+ ],
  "tier": "A"
 }

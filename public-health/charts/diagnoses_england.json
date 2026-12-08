@@ -16,7 +16,8 @@
   "2021/22",
   "2022/23",
   "2023/24",
-  "2024/25"
+  "2024/25",
+  "2025/26"
  ],
  "context": "England's depression register has more than doubled, but new diagnoses each year have barely moved since 2018/19: the register grows because people stay on it.",
  "ask": "How many people on the register are still depressed today, and how many were never taken off?",
@@ -38,7 +39,8 @@
     12.65,
     13.25,
     null,
-    14.27
+    14.27,
+    14.89
    ],
    "about": "Adults on GP depression registers: diagnosed since April 2006 and not marked resolved. It grows whenever more people are added than taken off."
   },
@@ -59,7 +61,8 @@
     1.53,
     1.37,
     1.48,
-    1.39
+    1.39,
+    1.51
    ],
    "about": "Adults newly diagnosed with depression in the year, as a share of adult patients: the measure of how many new cases doctors are recording."
   },
@@ -81,22 +84,23 @@
     0.95,
     1.0,
     0.96,
-    1.02
+    1.02,
+    1.04
    ],
    "about": "Patients of all ages on the register for schizophrenia, bipolar disorder and other psychoses, or treated with lithium."
   }
  ],
  "numbers": [
   {
-   "value": "2.6m → 7.3m",
+   "value": "2.6m → 7.6m",
    "text": "adults on GP depression registers."
   },
   {
-   "value": "1.1% → 1.4%",
+   "value": "1.1% → 1.5%",
    "text": "newly diagnosed each year; peak 1.7% in 2018/19."
   },
   {
-   "value": "0.84% → 1.02%",
+   "value": "0.84% → 1.04%",
    "text": "on the psychosis register (schizophrenia, bipolar, other psychoses)."
   }
  ],
@@ -106,7 +110,7 @@
    "publisher": "OHID Fingertips (NHS England QOF)",
    "title": "Depression prevalence, depression incidence, mental health prevalence",
    "url": "https://fingertips.phe.org.uk/profile/mental-health-and-wellbeing",
-   "released": "2025"
+   "released": "2026-11"
   }
  ],
  "caveats": [
@@ -114,6 +118,52 @@
   "A register counts people diagnosed and not resolved; incidence counts new diagnoses in the year."
  ],
  "accessed": "2026-11-20",
- "revisions": [],
+ "revisions": [
+  {
+   "date": "2026-12-07",
+   "changes": [
+    {
+     "series": "register",
+     "year": "2025/26",
+     "old": null,
+     "new": 14.89,
+     "basis": "adults 18+ on GP depression registers, % of registered adults (QOF indicator 848)",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": "new year; 7,644,635 adults"
+    },
+    {
+     "series": "new",
+     "year": "2025/26",
+     "old": null,
+     "new": 1.51,
+     "basis": "adults 18+ newly diagnosed with depression in the year, % (indicator 90646)",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": "new year"
+    },
+    {
+     "series": "smi",
+     "year": "2025/26",
+     "old": null,
+     "new": 1.04,
+     "basis": "patients of all ages on the mental health (psychosis) register, % (indicator 90581)",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": "new year"
+    },
+    {
+     "series": "numbers",
+     "year": "2025/26",
+     "old": "2.6m → 7.3m; 1.1% → 1.4%; 0.84% → 1.02%",
+     "new": "2.6m → 7.6m; 1.1% → 1.5%; 0.84% → 1.04%",
+     "basis": "headline figures, first year to latest",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": "no earlier year revised at chart rounding"
+    }
+   ]
+  }
+ ],
  "tier": "A"
 }

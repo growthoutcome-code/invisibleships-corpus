@@ -187,7 +187,7 @@
     158.0,
     null,
     174.7,
-    null
+    182.5
    ],
    "raw": [
     4187797,
@@ -199,7 +199,7 @@
     6618681,
     null,
     7317368,
-    null
+    7644635
    ],
    "raw_unit": "adults on register",
    "about": "Adults on GP practice depression registers: anyone diagnosed since April 2006 whose depression has not been marked resolved. A record of diagnosis, not a count of people currently ill."
@@ -215,8 +215,8 @@
    "text": "on antidepressants in 2025/26, up 27%."
   },
   {
-   "value": "+75%",
-   "text": "adults on GP depression registers, 2016/17 to 2024/25 (faint line)."
+   "value": "+83%",
+   "text": "adults on GP depression registers, 2016/17 to 2025/26 (faint line)."
   }
  ],
  "caption": "Each line starts at 100 in 2016/17. ADHD drugs are the bold line; the faint line is adults on GP depression registers, on the same index. No register figure was published for 2023/24.",
@@ -231,7 +231,7 @@
    "publisher": "OHID Fingertips (NHS England, Quality and Outcomes Framework)",
    "title": "Depression: QOF prevalence (18+)",
    "url": "https://fingertips.phe.org.uk/profile/mental-health-and-wellbeing",
-   "released": "2025"
+   "released": "2026-11"
   }
  ],
  "caveats": [
@@ -240,6 +240,32 @@
   "Community prescribing only: hospitals, prisons and private prescribers are not included."
  ],
  "accessed": "2026-11-20",
- "revisions": [],
+ "revisions": [
+  {
+   "date": "2026-12-07",
+   "changes": [
+    {
+     "series": "depression_register",
+     "year": "2025/26",
+     "old": null,
+     "new": 182.5,
+     "basis": "adults on GP depression registers, indexed 2016/17 = 100 (2016/17: 4,187,797)",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": "raw 7,644,635"
+    },
+    {
+     "series": "numbers",
+     "year": "2025/26",
+     "old": "+75%, 2016/17 to 2024/25",
+     "new": "+83%, 2016/17 to 2025/26",
+     "basis": "change in adults on registers since 2016/17",
+     "source_url": "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=848,90646,90581",
+     "released": "2026-11-19 (Fingertips upload; NHS England's release page refused automated requests)",
+     "note": ""
+    }
+   ]
+  }
+ ],
  "tier": "A"
 }

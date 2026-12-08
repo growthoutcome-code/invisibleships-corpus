@@ -4648,7 +4648,7 @@ Prescribing has risen faster than almost every death rate on these pages; only d
 
 ## What people are diagnosed with
 
-Adults on GP depression registers in England rose from 5.8% in 2012/13 to 14.3% in 2024/25, though new depression diagnoses each year have been roughly flat since 2018/19, near 1.4%; the register keeps everyone diagnosed since 2006 unless marked resolved. In the US, adults ever told they have depression rose from 17.5% in 2011 to 22.3% in 2025, and children ever told they have ADHD from 8.8% in 2019 to 12.2% in 2025. England's register of psychosis (schizophrenia, bipolar disorder and other psychoses) moved little, from 0.84% to 1.02%. [See the charts](/research/public-health/diagnoses).
+Adults on GP depression registers in England rose from 5.8% in 2012/13 to 14.9% in 2025/26, though new depression diagnoses each year have been roughly flat since 2018/19, near 1.4%; the register keeps everyone diagnosed since 2006 unless marked resolved. In the US, adults ever told they have depression rose from 17.5% in 2011 to 22.3% in 2025, and children ever told they have ADHD from 8.8% in 2019 to 12.2% in 2025. England's register of psychosis (schizophrenia, bipolar disorder and other psychoses) moved little, from 0.84% to 1.04%. [See the charts](/research/public-health/diagnoses).
 
 ## What people report
 
@@ -4668,7 +4668,7 @@ These records sit next to each other; they do not explain each other. A rise in 
 - US diarrhoeal diseases, age-standardized: 0.57 (2000) to 1.26 (2019) per 100,000; 71% of 2019 deaths at ages 70 and over (WHO Global Health Estimates 2021)
 - US septicemia, underlying cause: 41,710 deaths in 2023, age-adjusted rate 9.9 (NCHS, Deaths: Final Data for 2023)
 - England, people prescribed ADHD drugs: 115,945 (2016/17) to 426,504 (2025/26) (NHSBSA, Medicines Used in Mental Health, July 2026)
-- England, adults on GP depression registers: 5.8% (2012/13) to 14.3% (2024/25) (NHS England QOF via OHID Fingertips)
+- England, adults on GP depression registers: 5.8% (2012/13) to 14.9% (2025/26) (NHS England QOF via OHID Fingertips)
 - US adults ever told they have depression: 17.5% (2011) to 22.3% (2025), median of states (CDC BRFSS)
 - US adults with difficulty remembering or concentrating: 16.4% (2019) to 25.4% (2025) (CDC NHIS)
 

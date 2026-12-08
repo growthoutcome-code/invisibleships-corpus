@@ -41,7 +41,7 @@ You have been given files from the Invisible Ships archive (invisibleships.com),
 | Documents |  | 242 | `bundles/IS_BUNDLE_06_*.md` |
 | Concepts, glossary, terms |  | 64 | `bundles/IS_BUNDLE_07_*.md` |
 | Research |  | 55 | `bundles/IS_BUNDLE_08_*.md` |
-| News |  | 1326 | `bundles/IS_BUNDLE_09_*.md` |
+| News |  | 1339 | `bundles/IS_BUNDLE_09_*.md` |
 
 ## Recaps of each Part and section
 
@@ -1930,11 +1930,11 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 
 ## News catalogue
 
-1324 items: official releases and outside reporting. Each links to the original, which belongs to its publisher. Summaries are in `bundles/IS_BUNDLE_09_news.md`.
+1337 items: official releases and outside reporting. Each links to the original, which belongs to its publisher. Summaries are in `bundles/IS_BUNDLE_09_news.md`.
 
-**By event type:** Regulation & law 390 · Other 171 · Contracts & deployments 148 · Courts & litigation 147 · Espionage & foreign agents 111 · Research & breakthroughs 93 · Technology theft & export control 61 · Transnational repression 53 · Reports & statistics 53 · Murder for hire & violent plots 25 · Public health 24 · Outages & disruptions 21 · Protests 14 · Global conflict 13
+**By event type:** Regulation & law 392 · Other 171 · Contracts & deployments 149 · Courts & litigation 147 · Espionage & foreign agents 115 · Research & breakthroughs 94 · Technology theft & export control 62 · Transnational repression 55 · Reports & statistics 54 · Murder for hire & violent plots 25 · Public health 24 · Outages & disruptions 22 · Protests 14 · Global conflict 13
 
-**By year:** 2011 2 · 2013 1 · 2014 1 · 2016 2 · 2017 2 · 2018 6 · 2019 19 · 2020 46 · 2021 26 · 2022 37 · 2023 47 · 2024 93 · 2025 151 · 2026 889 · ???? 2
+**By year:** 2011 2 · 2013 1 · 2014 1 · 2016 2 · 2017 2 · 2018 6 · 2019 19 · 2020 46 · 2021 26 · 2022 37 · 2023 47 · 2024 93 · 2025 151 · 2026 902 · ???? 2
 
 - Anomalous health incidents · Official · Neurotechnology · Biotechnology & health · Public health · https://www.health.mil/Military-Health-Topics/Warfighter-Brain-Health/Brain-Health-Topics/Anomalous-Health-Incidents
 - Critical Information Infrastructure of Russia (FSTEC/FSB) · Trade press · Government cloud & surveillance technology · Contracts & deployments · https://tadviser.com/index.php/Article:Critical_Information_Infrastructure_of_Russia
@@ -3255,11 +3255,24 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 - 2026-12-04 · White House release: RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON [name] · Official · Regulation & law · https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/
 - 2026-12-05 · Chair of Serbia's parliamentary security-services oversight committee says a political bot centre at a military site exists and that the committee will investigate · News · Government cloud & surveillance technology · Espionage & foreign agents · https://n1info.rs/english/news/serbian-security-services-face-scrutiny-krstic-tells-n1-that-a-political-bot-centre-in-a-military-facility-does-exist/
 - 2026-12-05 · China begins preparing a national brain-computer interface data centre to pool clinical and research brain data and train foundation models · News · Neurotechnology · Contracts & deployments · https://k.sina.cn/article_5953466437_162dab0450670bjdcx.html
+- 2026-12-05 · Delhi court asks India's central government whether it will allow prosecution of an air force officer accused of passing defence information to Pakistani intelligence and putting spyware on subordinates' phones · News · Government cloud & surveillance technology · Espionage & foreign agents · https://www.nationalheraldindia.com/national/delhi-court-seeks-centres-report-on-prosecution-sanction-in-iaf-espionage-case
 - 2026-12-05 · Exile broadcaster reports that prisoners in several Iranian prisons describe headaches and nausea as more signal jammers are run near where they sleep · News · Government cloud & surveillance technology · Public health · https://www.iranintl.com/202612045057
+- 2026-12-05 · FBI warns that cyber actors are using autonomous AI frameworks to automate attacks on government, law enforcement and critical-infrastructure networks · Official · Artificial intelligence · Reports & statistics · https://www.ic3.gov/PSA/2026/PSA261205
+- 2026-12-05 · Head of the UK's foreign intelligence service says AI will scale "personalised manipulation" in Russian cognitive warfare and warns of potentially catastrophic AI risks · News · Artificial intelligence · Espionage & foreign agents · https://www.lbc.co.uk/article/mi6-chief-calls-britain-buckle-up-potentially-catastrophic-ai-threats-5Hjdp4Z_2/
+- 2026-12-05 · Russians living abroad are being put back on the military register in absentia after entering Russia, a rights group says, suggesting border data reaches enlistment offices · News · Government cloud & surveillance technology · Transnational repression · https://meduza.io/news/2026/12/05/postoyanno-prozhivayuschih-za-granitsey-rossiyan-nachali-zaochno-stavit-na-voinskiy-uchet-posle-poezdok-v-rf
 - 2026-12-05 · US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports · News · Artificial intelligence · Government cloud & surveillance technology · Espionage & foreign agents · https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports
 - 2026-12-05 · White House release: President [name] Delivers Historic Investment in American Technological Dominance · Official · Artificial intelligence · Contracts & deployments · https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/
+- 2026-12-06 · A hacking group that US officials link to Iran's intelligence ministry publishes personal documents linked to an Israeli party leader's family and claims to have monitored the leader's private meetings, exile broadcaster reports · News · Government cloud & surveillance technology · Espionage & foreign agents · https://www.iranintl.com/202612069456
+- 2026-12-06 · China's patent office issues guidance on brain-computer interface patents and says inventions that delete, alter or implant human memories or thoughts may be refused on ethical grounds · News · Neurotechnology · Regulation & law · https://www.chinanews.com.cn/gn/2026/12-06/10743856.shtml
+- 2026-12-06 · Greece takes its national tax portal offline for nearly three hours as it responds to a cyberattack on the government's core digital systems · Trade press · Government cloud & surveillance technology · Outages & disruptions · https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html
+- 2026-12-06 · Israel's security service and police say six young Israelis carried out paid photography tasks for Iranian intelligence, and five are indicted · News · Government cloud & surveillance technology · Espionage & foreign agents · https://www.ynet.co.il/news/article/bku8vkzg7g
 - 2026-12-06 · Taiwan court sentences a retired police squad leader to 14 months for abusing his position to collect personal data and falsely accuse a colleague · News · Government cloud & surveillance technology · Courts & litigation · https://www.cna.com.tw/news/asoc/202612060074.aspx
 - 2026-12-06 · Taiwanese prosecutor calls for a separate criminal offence of transnational repression, describing people photographed at rallies and the photos sent back · News · Government cloud & surveillance technology · Transnational repression · https://www.cna.com.tw/news/acn/202612060090.aspx
+- 2026-12-06 · UK immigration enforcement uses live facial recognition vans in Manchester city centre to look for people facing removal, with another deployment set for 10 December · News · Government cloud & surveillance technology · Contracts & deployments · https://www.lbc.co.uk/article/migrant-deportation-facial-recognition-cameras-police-5Hjdp5h_2/
+- 2026-12-06 · White House release: Ambassador [name], Attorney General [name] Take President [name]'s Winning Record to the Sunday Shows · Official · Artificial intelligence · Technology theft & export control · https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/
+- 2026-12-07 · Chinese researchers send mice fitted with a wireless, under-the-skin brain-computer interface into orbit to record brain activity in microgravity · News · Neurotechnology · Research & breakthroughs · https://ua.news/en/dovkolo-svitu/kitai-vidpraviv-mishei-na-orbitu-dlia-bezdrotovogo-zapisu-mozkovoyi-aktivnosti-south-china-morning-post
+- 2026-12-07 · South Korea's 2027 police budget pays specialists to find hidden location trackers used to follow people and triples smart CCTV for people at high risk from stalking · News · Government cloud & surveillance technology · Regulation & law · https://seoul.co.kr/news/society/2026/12/07/20261207500106
+- 2026-12-07 · Thirteen countries issue a joint statement at the UN warning of China's growing transnational repression, and Hong Kong's government rejects it · News · Government cloud & surveillance technology · Transnational repression · https://www.tribuneindia.com/news/usa-news/13-countries-condemn-chinas-human-rights-abuses-warn-of-growing-transnational-repression
 
 ## Headline findings, and what the archive does not establish
 
