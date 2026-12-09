@@ -39,7 +39,7 @@ Assistance has a definition. Ask artificial intelligence, a tool attorneys use, 
 
 **My concern.** The violence has only increased, and I am more deeply concerned than ever for the safety of American citizens and of the Trump administration.
 
-*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. If you are struggling, call or text 988.*
+*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](https://www.invisibleships.com/concepts/personal-protection-plan).*
 
 ---
 

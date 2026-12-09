@@ -85,7 +85,7 @@ Use these formats:
 | **Journal Part 04** | 9 Nov 2025 – 2026 · recordings, then typed entries; administrative notes and entries written for the site | 86 | 270,000 | `summaries/IS_SUM_J04.md` |
 | **Discovery Notes** | Apr – May 2026 · unofficial notes the entries are written from | 23 | 28,000 | `summaries/IS_SUM_JDN.md` |
 | **Documents** | Six reference documents, section by section | 243 | 138,000 | `summaries/IS_SUM_documents.md` |
-| **Concepts** | The archive's arguments and headline findings | 65 | 130,000 | `summaries/IS_SUM_concepts.md` |
+| **Concepts** | The archive's arguments and headline findings | 65 | 129,000 | `summaries/IS_SUM_concepts.md` |
 | **Glossary** | Terms from the source series and terms written for the site | 113 | 49,000 | `summaries/IS_SUM_glossary.md` |
 | **Research** | Crime, public health, government cloud: briefs and row data | 233 | 259,000 | `summaries/IS_SUM_research.md` |
 | **News** | Official releases, outside reporting and thought leaders' analysis, summarised and linked; neurorights and the law | 1367 | 715,000 | `summaries/IS_SUM_news.md` |
@@ -118,7 +118,7 @@ The archive is also provided as 9 large files, one per part, so you never have t
 | 04 | `bundles/IS_BUNDLE_04_journal-part-03.md` | Journal Part 03 (29 Sep – 8 Nov 2025) | 57 | 210,000 | 0.8 MB |
 | 05 | `bundles/IS_BUNDLE_05_journal-part-04-and-discovery-notes.md` | Journal Part 04 (9 Nov 2025 – 2026) and Discovery Notes | 109 | 305,000 | 1.2 MB |
 | 06 | `bundles/IS_BUNDLE_06_documents.md` | Documents | 243 | 160,000 | 0.6 MB |
-| 07 | `bundles/IS_BUNDLE_07_concepts-glossary-terms.md` | Concepts, glossary and terms | 183 | 191,000 | 0.8 MB |
+| 07 | `bundles/IS_BUNDLE_07_concepts-glossary-terms.md` | Concepts, glossary and terms | 183 | 190,000 | 0.8 MB |
 | 08 | `bundles/IS_BUNDLE_08_research.md` | Research: crime, public health, government cloud | 82 | 263,000 | 1.1 MB |
 | 09 | `bundles/IS_BUNDLE_09_news.md` | News | 1358 | 864,000 | 3.5 MB |
 

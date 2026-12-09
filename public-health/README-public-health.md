@@ -87,7 +87,7 @@ upward. `health_data_quality.json` carries this as row `hq015`.
 
 ## Safe reporting
 
-Rates and counts only; no method detail. Crisis resources: US 988 Suicide & Crisis Lifeline (call/text 988); international directory at https://findahelpline.com.
+Rates and counts only; no method detail. Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health. For steps you can take to protect yourself, see Who protects you? (https://www.invisibleships.com/concepts/personal-protection-plan).
 
 ---
 

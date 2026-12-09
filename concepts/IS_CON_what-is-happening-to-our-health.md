@@ -11,7 +11,7 @@ topics: [health-effects]
 verification: unverified
 series: [public-health-numbers]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1389
+word_count: 1375
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -37,7 +37,7 @@ On WHO's estimates, which put every country on one method, the US death rate fel
 
 ## Sepsis
 
-Sepsis is not rising as a recorded cause of death. About 40,000 US deaths a year list septicemia as the underlying cause, close to 10 per 100,000 since 2014, and 41,710 did in 2023. Far more deaths involve it: in 2019, 201,092 death certificates mentioned sepsis somewhere. The death is usually counted under the illness that led to the infection, and an abdominal infection is one of the most common starting points. Colorado records 200 to 350 septicemia deaths a year, too few to call a trend. A swollen, painful abdomen with fever, vomiting or confusion needs emergency care at once.
+Sepsis is not rising as a recorded cause of death. About 40,000 US deaths a year list septicemia as the underlying cause, close to 10 per 100,000 since 2014, and 41,710 did in 2023. Far more deaths involve it: in 2019, 201,092 death certificates mentioned sepsis somewhere. The death is usually counted under the illness that led to the infection, and an abdominal infection is one of the most common starting points. Colorado records 200 to 350 septicemia deaths a year, too few to call a trend.
 
 ## What people are prescribed
 

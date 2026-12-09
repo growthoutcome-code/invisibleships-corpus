@@ -10,7 +10,7 @@ audience: [household, investigators, policy]
 topics: [harassment, proposed-solutions, law-government, technology, euthanization]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 4569
+word_count: 4556
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -51,7 +51,7 @@ These are the rules the author lives by. In his experience, and in the statement
 - **If you live with children or roommates,** tell them never to open the door or go outside because of something they hear.
 - **Never reward the communication.** It doesn't reach you by telephone or email; it may be reaching you through long-range technology, without your consent, and if so, that is criminal. Don't do what it asks, don't bargain with it, and don't accept what it offers. It may tempt you: recorded statements describe a [military "ugly workflow"](/glossary/military-ugly-workflow), offers of money, intimacy, drugs, relief from suffering, a job or a family, made to get you to open the door or go outside.
 - **Never break the law because someone suggests it or pressures you to,** and never harm yourself or anyone else, whatever a communication says.
-- In an emergency, call 911. If you're struggling, call or text 988 in the US, or find a free helpline at findahelpline.com.
+- In an emergency, call 911.
 
 ### If someone approaches you
 
@@ -133,12 +133,12 @@ What you leave out of a recording, a letter or a conversation with an official c
 - **Don't repeat what the communication tells you as if it were your own plan.** If you record its words, label them "From the distance".
 - **Don't give away where you live** in anything you share publicly.
 
-### Talking to a doctor
+### Before you share your experience
 
-- **Be honest with a doctor, and know what to expect.** A doctor may not have an explanation for communication that may be delivered by technology at a distance; health care doesn't currently recognise it, so the explanation you're most likely to be offered is a psychiatric one, such as schizophrenia.
+- **Know what to expect.** Long-range acoustic devices (LRAD) and neurotechnology are little known, and there is no published clinical guidance for people who report communication from them. Hearing communication that no one else hears is commonly assessed as a sign of a condition such as schizophrenia, whatever its source.
 - **In the author's view, be wary of a schizophrenia diagnosis** if what you're experiencing may be harassment through technology such as long-range acoustic devices. A diagnosis can't rule out a cause no one has investigated.
-- **You have the right to ask questions:** what is the diagnosis based on? Were other causes considered, including sounds from outside your home? Can I get a second opinion? Bring your dated record, and take someone you trust.
-- **Don't stop seeing a doctor because of this.** A medical check can also rule out other causes, such as [tinnitus](/glossary/tinnitus), and a record of being heard is worth having.
+- **You decide who you share with, and when.** Your dated record is yours. If you share it with anyone, you have the right to ask what any conclusion about you is based on, and to take someone you trust with you.
+- **Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health.** Nothing on this site tells you what to do about your health; those decisions are yours.
 
 ### Who to share this with
 
@@ -231,7 +231,7 @@ The document is the author's working research: written in 2026, developed partly
 
 *Until the news media acknowledges it, or someone explains the neurotech bullhorn, we are largely on our own. Be careful. The author wishes you the best that life has to offer in this situation.*
 
-*You're not the only one this may be happening to. If you're struggling, call or text 988.*
+*You're not the only one this may be happening to.*
 
 
 ## The author states

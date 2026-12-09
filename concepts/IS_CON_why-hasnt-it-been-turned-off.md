@@ -11,7 +11,7 @@ topics: [speculation, technology, harassment, euthanization, health-effects, pro
 verification: unverified
 series: [telepathic-communication]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2863
+word_count: 2831
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -69,7 +69,7 @@ Based on past statements, and on the author's own experience, the machine has be
 
 Statements on the bullhorn, and the author's experience, suggest that anyone connected to this system may feel a rise in serotonin and dopamine simply from being connected to others who are also connected. If so, what happens when it is switched off abruptly? It has been suggested that it should not be: given the ultrasonic sound attacks and the tinnitus people may be living with, the system should be tapered off rather than cut, because of its effect on the human brain.
 
-*On the record:* no published research documents a remote system that raises serotonin or dopamine. What is documented is that social connection affects mood, and that abrupt changes in stimulation, sleep or stress can make people feel worse before they feel better. Anyone feeling a sudden drop in mood should talk to a doctor; if you are struggling, you can call or text 988 at any time.
+*On the record:* no published research documents a remote system that raises serotonin or dopamine. What is documented is that social connection affects mood, and that abrupt changes in stimulation, sleep or stress can make people feel worse before they feel better. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## The flip side: what if it simply stopped?
 
@@ -171,14 +171,13 @@ Remember, all of this is hypothetical. Every statement heard on the bullhorn, an
 
 - [1. Invisible Ships — The Diving Ecosystem, part 1 of this series](/concepts/diving-ecosystem)
 - [2. Invisible Ships — Diving, part 2 of this series](/concepts/diving)
-- [3. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
-- [4. U.S. Food and Drug Administration — COVID-19 vaccines (ingredients and fact sheets)](https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/covid-19-vaccines)
-- [5. Global News — MAID expansion for mental illness delayed to 2027](https://globalnews.ca/news/10265616/maid-expansion-delayed-2027)
-- [6. Cardus — Bill C-218, permanently pausing MAID for mental disorders (2025)](https://www.cardus.ca/research/memo-considerations-for-bill-c-218-on-permanently-pausing-the-expansion-of-maid-for-mental-disorders/)
-- [7. Colorado Department of Public Health and Environment — Medical aid in dying](https://cdphe.colorado.gov/center-for-health-and-environmental-data/registries-and-vital-statistics/medical-aid-in-dying)
-- [8. Encyclopaedia Britannica — Jack Kevorkian](https://www.britannica.com/biography/Jack-Kevorkian)
+- [3. U.S. Food and Drug Administration — COVID-19 vaccines (ingredients and fact sheets)](https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/covid-19-vaccines)
+- [4. Global News — MAID expansion for mental illness delayed to 2027](https://globalnews.ca/news/10265616/maid-expansion-delayed-2027)
+- [5. Cardus — Bill C-218, permanently pausing MAID for mental disorders (2025)](https://www.cardus.ca/research/memo-considerations-for-bill-c-218-on-permanently-pausing-the-expansion-of-maid-for-mental-disorders/)
+- [6. Colorado Department of Public Health and Environment — Medical aid in dying](https://cdphe.colorado.gov/center-for-health-and-environmental-data/registries-and-vital-statistics/medical-aid-in-dying)
+- [7. Encyclopaedia Britannica — Jack Kevorkian](https://www.britannica.com/biography/Jack-Kevorkian)
 
-*The first two are the earlier parts of this series. The third is a crisis line, listed for readers' safety, not as evidence. The fourth is where the vaccines' published ingredients can be read. The rest document the law on assisted dying in Canada and Colorado, and the Kevorkian case.*
+*The first two are the earlier parts of this series. The third is where the vaccines' published ingredients can be read. The rest document the law on assisted dying in Canada and Colorado, and the Kevorkian case.*
 
 ---
 

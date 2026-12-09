@@ -11,7 +11,7 @@ topics: [harassment, health-effects, technology, law-government]
 verification: unverified
 series: [home-body-mind, harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2160
+word_count: 2151
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -31,7 +31,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Series: Harassment and coercion, part 1 of 9.** 1. Sexual harassment in the machine (this concept) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
-> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to sexual harassment, unwanted sexual sensations, child sexual abuse material and euthanasia. If you need support, call or text 988. RAINN's hotline (800-656-4673) supports survivors of sexual violence.
+> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to sexual harassment, unwanted sexual sensations, child sexual abuse material and euthanasia. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 *A research concept: an assumption, tested against published research, with the rights it touches. It is built from the author's [administrative note of 8 December 2026](/journal/is-jan-20261208).*
 
@@ -99,7 +99,7 @@ The research does not support the remote version of the assumption. It doesn't s
 - **Think about who you share it with.** There is no public explanation for this communication yet, so choose carefully (see [Safe sharing](/concepts/safe-sharing)).
 - **You are not to blame** for an unwanted sensation, or for a thought you didn't choose. As the author puts it, "the last thing you want to do is judge them harshly."
 - **Never act on what the communication suggests.** Never open the door, go outside, or agree to "assistance".
-- **Support is there:** [RAINN](https://rainn.org/) (800-656-4673) and [988](https://988lifeline.org/).
+- For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ### In closing
 
@@ -145,7 +145,6 @@ Consent is the line. Touch a person didn't agree to is harassment or assault in 
 - [Colorado C.R.S. 18-9-111, harassment](https://law.justia.com/codes/colorado/title-18/article-9/part-1/section-18-9-111/)
 - [Colorado HB24-1058, neural data](https://leg.colorado.gov/bills/hb24-1058)
 - [International Covenant on Civil and Political Rights](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)
-- [RAINN, National Sexual Assault Hotline](https://rainn.org/)
 - [Invisible Ships journal, administrative note of 8 December 2026](/journal/is-jan-20261208)
 
 *Sources are cited for what each one reports. Research results show what happened in a laboratory or clinic, with the equipment and consent described; they do not show that any system is being used on any person. The author's account is quoted from the journal and is not verified.*

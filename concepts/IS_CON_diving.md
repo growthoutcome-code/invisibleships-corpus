@@ -11,7 +11,7 @@ topics: [speculation, technology, surveillance, harassment, euthanization, propo
 verification: unverified
 series: [telepathic-communication]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 4964
+word_count: 4962
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -71,7 +71,7 @@ Bring the sound of their voice to your location. Close your eyes, and put your m
 
 Once you have them at your location, back up three to five feet. Do you find the back of a head? What does it look like? Ethnicity, body type, age, haircut and clothing come through. Even behind blackout technology, you can feel your way around them. Lean to the right for a profile, or rotate them to look directly at their face.
 
-*Symptoms like those above have many medical causes and are worth a doctor's assessment.*
+*Symptoms like those above have many possible causes. This concept does not explain any person's experience.*
 
 ### Step 2 — Connect
 
@@ -256,7 +256,7 @@ There were good experiences and horrible ones, and they existed side by side. In
 
 Finally he sat down and started researching, to find an explanation, because he knew that this very human conversation was, in fact, human. When he made that decision, he abandoned any suggestion that spirits or extraterrestrials were the source of the communication. It was probably the greatest thing he has ever done.
 
-*If you are struggling, you can call or text 988, the Suicide and Crisis Lifeline, at any time.*
+*For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 *Commentary by the author. Not evidence, and not a finding of this research.*
 

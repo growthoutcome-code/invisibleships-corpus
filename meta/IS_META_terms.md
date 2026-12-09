@@ -8,7 +8,7 @@ supersedes: [IS_META_copyright.md, IS_META_disclaimer.md]
 source: lib/terms.ts (the same source the website renders)
 generated_by: scripts/export_terms_md.mjs
 section_count: 9
-word_count: 2849
+word_count: 2869
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 ---
@@ -85,7 +85,7 @@ The author reports physical experience during these events — gastrointestinal 
 
 One instrument named in that vocabulary is neither theoretical nor rare. Long-range acoustic devices are commercial products sold to police forces and navies, and in *Edrei v. Maguire* (2018) the US Court of Appeals for the Second Circuit held that using one against people can constitute excessive force. That establishes that a sound weapon exists, is deployed, and has been found injurious by a federal appeals court. **It establishes nothing about this record.** A documented device and an undocumented experience sitting on the same page do not corroborate one another.
 
-*If you are experiencing any of this, it is worth seeing a doctor. These symptoms have ordinary causes too, and those causes are treatable. That is not a hedge — it is the most useful sentence on the page for anyone it applies to.*
+*Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone’s physical or mental health. Nothing on this site tells you what to do about your health; those decisions are yours. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 ## How the research data was gathered
 
@@ -119,7 +119,7 @@ This is independent research from public sources, offered for information only. 
 
 ### Health statistics
 
-The public-health data reports rates and counts only, following recognised safe-reporting practice. Provisional figures are marked as such and are revised later by the agencies that publish them. If this material is difficult for you: in the US, call or text [988](https://988lifeline.org); elsewhere, [findahelpline.com](https://findahelpline.com).
+The public-health data reports rates and counts only, following recognised safe-reporting practice. Provisional figures are marked as such and are revised later by the agencies that publish them. If this material is difficult for you, step away and come back only if you want to. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## A Note from the Author
 

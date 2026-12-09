@@ -11,7 +11,7 @@ topics: [health-effects, technology, proposed-solutions]
 verification: unverified
 series: [home-body-mind]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2794
+word_count: 2735
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -31,7 +31,7 @@ disclaimer: meta/IS_META_terms.md
 
 *A research concept: an assumption, tested against published research, with the rights it touches. It is not a diagnosis, and it does not say what is happening to any person.*
 
-> **If you need help now:** call 911 or go to an emergency room if you have chest pain, trouble breathing, fainting, vomiting you can't stop, or signs of dehydration (dizziness on standing, very little urine, confusion). If you are having thoughts of ending your life, or messages are pushing you toward it, call or text 988.
+> **If you are in danger now,** call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan). Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health. Nothing on this site tells you what to do about your health; those decisions are yours.
 
 ### Working assumption
 
@@ -64,37 +64,37 @@ This matters here because some people experience symptoms alongside unconsented 
 #### Ringing in the ears, and sounds no one else hears
 
 - **Technology that can produce it.** Long-range acoustic devices ([LRAD](/glossary/long-range-acoustic-device)): bystanders and protesters reported pain, [tinnitus](/glossary/tinnitus), nausea and permanent hearing loss in court records from Pittsburgh (2009) and New York (2014). Both cases were settled. Pulsed microwave energy can be heard as clicks or buzzing (the [microwave auditory effect](/glossary/microwave-auditory-effect)); reviews conclude it needs intense pulses and large, obvious equipment. Transcranial magnetic stimulation (TMS) lists tinnitus and hearing effects among its side effects.
-- **Other causes a clinician will check.** Noise exposure, ear infection or wax, the jaw joint (TMJ) and teeth grinding at night, sleep disruption (research links it to worse tinnitus at night and early morning), medications and blood pressure.
+- **Other documented causes.** Noise exposure, ear infection or wax, the jaw joint (TMJ) and teeth grinding at night, sleep disruption (research links it to worse tinnitus at night and early morning), medications and blood pressure.
 
 #### Nausea, vomiting, dry heaving, reflux
 
 - **Technology that can produce it.** Vagus nerve stimulation (VNS) lists nausea among its side effects. Gastric electrical stimulators act directly on the stomach; the FDA documents adverse events for the Enterra device. Stimulation of the balance nerves and TMS can cause nausea. Infrasound and ultrasound exposure are reviewed for dizziness and nausea.
-- **Other causes a clinician will check.** Cyclic vomiting syndrome (2024 American Gastroenterological Association guidance), reflux, stress acting on the gut through the fight-or-flight response, infection and medications.
+- **Other documented causes.** Cyclic vomiting syndrome (2024 American Gastroenterological Association guidance), reflux, stress acting on the gut through the fight-or-flight response, infection and medications.
 
 #### Sinus drainage, gagging, throat and voice changes
 
 - **Technology that can produce it.** VNS. The stimulator sits on the vagus nerve in the neck, next to the nerve that controls the voice box. Hoarseness, cough, throat tightness and shortness of breath are its most common side effects, and they happen when the device fires.
-- **Other causes a clinician will check.** Laryngopharyngeal reflux (stomach acid reaching the throat), allergies, post-nasal drip and anxiety.
+- **Other documented causes.** Laryngopharyngeal reflux (stomach acid reaching the throat), allergies, post-nasal drip and anxiety.
 
 #### Abdominal pain and bowel urgency
 
 - **Technology that can produce it.** Sacral nerve stimulators, implanted near the base of the spine, act on bowel and bladder control. Gastric stimulation affects gut movement.
-- **Other causes a clinician will check.** Irritable bowel syndrome, infection, food intolerance and stress. A "nervous stomach" is a recognised stress response.
+- **Other documented causes.** Irritable bowel syndrome, infection, food intolerance and stress. A "nervous stomach" is a recognised stress response.
 
 #### Abnormal heart rhythm, breathing difficulty
 
 - **Technology that can produce it.** VNS can slow the heart. Devices go on the left side partly because the right vagus nerve has more influence on the heart's natural pacemaker. VNS can also affect breathing during sleep.
-- **Other causes a clinician will check.** Heart rhythm disorders, thyroid problems, dehydration and lost salts (vomiting can cause both), panic attacks and sleep apnoea.
+- **Other documented causes.** Heart rhythm disorders, thyroid problems, dehydration and lost salts (vomiting can cause both), panic attacks and sleep apnoea.
 
 #### Dizziness, pressure in the head
 
 - **Technology that can produce it.** Galvanic vestibular stimulation (electrodes behind the ears), TMS, and infrasound at high levels.
-- **Other causes a clinician will check.** Inner-ear problems, low blood pressure, dehydration and migraine.
+- **Other documented causes.** Inner-ear problems, low blood pressure, dehydration and migraine.
 
 #### Touch, pain or electric charge without a visible cause
 
 - **Technology that can produce it.** Direct nerve or skin stimulation, which needs electrodes or an implant. Research also shows the brain can produce real-feeling touch with no device at all: body-ownership experiments create "phantom touch", and after an amputation most people still feel the missing limb (see [phantom sensations](/glossary/phantom-sensations)).
-- **Other causes a clinician will check.** Nerve compression, neuropathy (including from diabetes or a vitamin deficiency), anxiety and migraine aura.
+- **Other documented causes.** Nerve compression, neuropathy (including from diabetes or a vitamin deficiency), anxiety and migraine aura.
 
 #### Havana syndrome (anomalous health incidents)
 
@@ -116,19 +116,17 @@ This matters here because some people experience symptoms alongside unconsented 
 
 - Documented technology can produce each of these symptoms. Every documented case needs an implant, a device on the body, a nearby scanner or array, or a source loud or strong enough to measure.
 - Reading brain signals, including decoding text, no longer requires an implant. It does require sensors at the head and the person's own training data.
-- Common medical causes produce the same symptoms, so both possibilities deserve to be checked.
+- Common medical causes produce the same symptoms, so both possibilities stay open.
 
 ### In closing
 
-These symptoms are real, whatever their cause. The research has moved quickly: brain signals can now be decoded into text without surgery. So the useful question is less "is it technology?" than "what would each explanation leave behind?" Implants show on an X-ray. Head-worn sensors and scanners are physical equipment. Sound leaves a recording, radio energy leaves a meter reading, and medical causes leave test results. Collecting that evidence protects you either way.
+These symptoms are real, whatever their cause. The research has moved quickly: brain signals can now be decoded into text without surgery. So the useful question is less "is it technology?" than "what would each explanation leave behind?" Implants show on an X-ray. Head-worn sensors and scanners are physical equipment. Sound leaves a recording, and radio energy leaves a meter reading. A record you collect yourself is yours, whatever the cause.
 
 **What you can do**
 
 - Keep a symptom log: the time, the place, what came before, and what eases it.
-- Ask for tests that are also records: an audiogram, an ECG, bloodwork for dehydration and electrolytes, and an X-ray or CT if you are concerned about an implant.
 - Record your surroundings: an audio recorder that captures high frequencies (96 kHz), and a peak-hold RF meter.
 - Note whether symptoms change in another location.
-- Bring this page to your doctor, and describe everything you are experiencing.
 
 ### Rights this touches
 

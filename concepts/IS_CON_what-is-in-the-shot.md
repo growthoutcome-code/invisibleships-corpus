@@ -10,7 +10,7 @@ audience: [household, clinicians, press]
 topics: [nanotechnology, technology]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 782
+word_count: 778
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -43,7 +43,7 @@ Why the question appears in this archive: statements recorded in the [journal](/
 
 ## What this does not answer
 
-- This concept addresses what is in the published ingredients. It does not address the safety record of the vaccines, which is a separate medical question for a doctor or a regulator's published data.
+- This concept addresses what is in the published ingredients. It does not address the safety record of the vaccines, which is a separate question for a regulator's published data.
 - It does not explain the experiences recorded in the journal; it only removes one proposed mechanism from the record.
 
 ## References

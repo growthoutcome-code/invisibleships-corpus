@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 ---
 > **Administrative note, written for the site.** The author dictated this note live to Claude on his phone on 8 December 2026, from 11:30am to 1:26pm, in West Denver. He does most of the talking, so it is an administrative note; the few statements he repeats aloud from the unconsented communication are marked "From the distance". His own words are labelled as process, comment or question. Everything is kept, in the order it was said. It is not in the journal's Google Doc. Statements quoted here are external communications, not the author's views or accusations, and the author has no insight into who is communicating: see the [Critical Disclaimer](https://www.invisibleships.com/disclaimer). The research concept built from this note is [Sexual harassment in the machine](https://www.invisibleships.com/concepts/sexual-harassment-in-the-machine), and the section on locating people is in [The Diving Ecosystem](https://www.invisibleships.com/concepts/diving-ecosystem).
 
-> **Content warning:** this note contains sensitive and potentially disturbing material, including references to sexual harassment and sexual assault, child sexual abuse material, violence, death and euthanasia. If you need support, call or text 988. RAINN's hotline (800-656-4673) supports survivors of sexual violence.
+> **Content warning:** this note contains sensitive and potentially disturbing material, including references to sexual harassment and sexual assault, child sexual abuse material, violence, death and euthanasia. For steps you can take to protect yourself, see [Who protects you?](https://www.invisibleships.com/concepts/personal-protection-plan).
 
 #### 12/08/2026, 11:30am to 1:26pm, West Denver, Colorado
 

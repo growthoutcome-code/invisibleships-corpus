@@ -4,7 +4,7 @@ title: "Research: crime, public health, government cloud"
 collection: bundles
 doc_type: bundle
 files: 82
-approx_tokens: 261,009
+approx_tokens: 261,051
 contains: [crime, public-health, government-cloud, research]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -3345,7 +3345,7 @@ upward. `health_data_quality.json` carries this as row `hq015`.
 
 ## Safe reporting
 
-Rates and counts only; no method detail. Crisis resources: US 988 Suicide & Crisis Lifeline (call/text 988); international directory at https://findahelpline.com.
+Rates and counts only; no method detail. Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health. For steps you can take to protect yourself, see Who protects you? (https://www.invisibleships.com/concepts/personal-protection-plan).
 
 
 ===== FILE: public-health/IS_HEALTH_01_finding.md · ID: IS-HEALTH-01-FINDING =====

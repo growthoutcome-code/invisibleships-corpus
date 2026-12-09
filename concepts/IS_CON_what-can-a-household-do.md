@@ -10,7 +10,7 @@ audience: [household]
 topics: [harassment, proposed-solutions, euthanization]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1285
+word_count: 1278
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -26,7 +26,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to harassment, coercion, drug use, self-harm and euthanasia. If you need support, call or text 988.
+> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to harassment, coercion, drug use, self-harm and euthanasia. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 *This concept is the author's observation, drawn from his own experience and the statements recorded in the journal. The families in it are illustrations, not real people. It is not medical, legal or psychological advice, and nobody here can tell you what is happening to you or anyone you live with.*
 
@@ -78,7 +78,7 @@ The first thing a household can do costs nothing: sit down together, at dinner i
 
 ## House rules
 
-- **Nobody speaks for another member's experience outside the home.** Describing what someone else is going through can get them labelled with a diagnosis they never had a say in, and in the author's view it can put them in danger. Each of you can still call 911 or 988, and you decide together who you trust: a lawyer, a doctor you trust.
+- **Nobody speaks for another member's experience outside the home.** Describing what someone else is going through can get them labelled with a diagnosis they never had a say in, and in the author's view it can put them in danger. Each of you can still call 911, and you decide together who you trust, such as a lawyer.
 - **Nobody opens the door or lets anyone in** because of something they hear or are promised, whether money, drugs, intimacy or relief from suffering. Never, for any reason. Recorded statements describe offers like these as a [military "ugly workflow"](/glossary/military-ugly-workflow).
 - **Nobody goes outside to meet someone** because they were asked to.
 - **Tell each other immediately** when something happens, the way the son called his father.
@@ -105,7 +105,7 @@ That's why the conversation has to happen early, and keep happening.
 - **Check in often,** even when nothing has happened.
 - **Never blame the person being singled out.** Being singled out is not something they did.
 - **Remember that hope matters.** You may not be the only household this is happening to.
-- **Look after each other,** and if anyone is struggling, call or text 988.
+- **Look after each other.**
 
 ---
 

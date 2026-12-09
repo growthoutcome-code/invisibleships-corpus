@@ -5,7 +5,7 @@ collection: meta
 doc_type: safety
 source: the site's entry sequence, exported from lib/
 generated_by: scripts/export_site_content_md.mjs
-word_count: 180
+word_count: 186
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -23,9 +23,9 @@ This archive documents communications received without consent, including materi
 
 If this material feels distressing, please step away and return only when you feel ready. You may also wish to speak with someone you trust.
 
-If you are in the United States and are thinking about harming yourself, call or text 988 to reach the Suicide & Crisis Lifeline. If you are elsewhere, contact local emergency or crisis-support services.
+Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health. Nothing on this site tells you what to do about your health; those decisions are yours.
 
-For practical guidance about protecting your personal space and well-being, see the Personal Protection Plan in the Documents section.
+For steps you can take to protect yourself, see Who protects you? in Concepts (invisibleships.com/concepts/personal-protection-plan).
 
 ---
 

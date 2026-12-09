@@ -11,7 +11,7 @@ topics: [speculation, technology, harassment, euthanization, proposed-solutions]
 verification: unverified
 series: [the-authors-account]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1880
+word_count: 1868
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -73,7 +73,7 @@ After what may now be five years of unconsented, unexplained communication, the 
 
 **Rewarding it will feel normal at first.** It may even be one of the greatest spiritual experiences of your life. Now imagine what that means for a devout Christian, a devout Catholic, or a devout Muslim, who is then asked to do things.
 
-*If a voice asks you to do something, especially to harm yourself or anyone else, tell someone you trust. In an emergency, call 911; if you are struggling, call or text 988.*
+*If a voice asks you to do something, especially to harm yourself or anyone else, tell someone you trust. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 See also the author's caution in [The Diving Ecosystem](/concepts/diving-ecosystem): do not reward their presence.
 
@@ -111,7 +111,7 @@ Imagine that this is an organization speaking not only to American citizens, but
 
 South Korea's suicide rate more than doubled in a decade, peaking around 2010 and 2011. The United States' rate has risen by about 35% since 1999, and the pace doubled from 2006. Is South Korea experiencing something similar to America?
 
-*On the record:* South Korea's age-standardized suicide rate rose from 15.1 per 100,000 in 2000 to 34.9 in 2010 (WHO), then declined. The US age-adjusted rate rose from 10.5 in 1999 to 14.2 in 2018 and again in 2022 (CDC). Researchers attribute these trends to many causes, and none of them is established as related to this system. Rising at the same time is not the same as rising for the same reason (see [The world's suicide rate fell. The United States' rose.](/concepts/us-rose-against-the-trend) and [Next to each other is not because of each other](/concepts/co-occurrence-is-not-cause)). If you are struggling, call or text 988, at any time.
+*On the record:* South Korea's age-standardized suicide rate rose from 15.1 per 100,000 in 2000 to 34.9 in 2010 (WHO), then declined. The US age-adjusted rate rose from 10.5 in 1999 to 14.2 in 2018 and again in 2022 (CDC). Researchers attribute these trends to many causes, and none of them is established as related to this system. Rising at the same time is not the same as rising for the same reason (see [The world's suicide rate fell. The United States' rose.](/concepts/us-rose-against-the-trend) and [Next to each other is not because of each other](/concepts/co-occurrence-is-not-cause)). For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## Do not choose yourself: how you carry yourself
 
@@ -136,9 +136,8 @@ In the author's opinion, the whole industry is bottlenecked. There is so much ta
 - [3. Invisible Ships — Why Hasn't It Been Turned Off? (Telepathic communication, part 3)](/concepts/why-hasnt-it-been-turned-off)
 - [4. Invisible Ships — What is the neurotech bullhorn?](/concepts/the-neurotech-bullhorn)
 - [5. Invisible Ships — The world's suicide rate fell. The United States' rose.](/concepts/us-rose-against-the-trend)
-- [6. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
 
-*The first three are the parts of the Telepathic communication series that this concept follows on from. The next two are related concepts on this site; the suicide figures come from the site's Public Health data. The last is a crisis line, listed for readers' safety, not as evidence.*
+*The first three are the parts of the Telepathic communication series that this concept follows on from. The next two are related concepts on this site; the suicide figures come from the site's Public Health data.*
 
 ---
 

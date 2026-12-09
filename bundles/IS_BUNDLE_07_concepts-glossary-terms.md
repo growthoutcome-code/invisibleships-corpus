@@ -4,7 +4,7 @@ title: "Concepts, glossary and terms"
 collection: bundles
 doc_type: bundle
 files: 183
-approx_tokens: 186,169
+approx_tokens: 185,936
 contains: [concepts, glossary, glossary-site, meta]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -533,7 +533,7 @@ topics: [health-effects, technology, proposed-solutions]
 verification: unverified
 series: [home-body-mind]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2794
+word_count: 2735
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -553,7 +553,7 @@ disclaimer: meta/IS_META_terms.md
 
 *A research concept: an assumption, tested against published research, with the rights it touches. It is not a diagnosis, and it does not say what is happening to any person.*
 
-> **If you need help now:** call 911 or go to an emergency room if you have chest pain, trouble breathing, fainting, vomiting you can't stop, or signs of dehydration (dizziness on standing, very little urine, confusion). If you are having thoughts of ending your life, or messages are pushing you toward it, call or text 988.
+> **If you are in danger now,** call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan). Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health. Nothing on this site tells you what to do about your health; those decisions are yours.
 
 ### Working assumption
 
@@ -586,37 +586,37 @@ This matters here because some people experience symptoms alongside unconsented 
 #### Ringing in the ears, and sounds no one else hears
 
 - **Technology that can produce it.** Long-range acoustic devices ([LRAD](/glossary/long-range-acoustic-device)): bystanders and protesters reported pain, [tinnitus](/glossary/tinnitus), nausea and permanent hearing loss in court records from Pittsburgh (2009) and New York (2014). Both cases were settled. Pulsed microwave energy can be heard as clicks or buzzing (the [microwave auditory effect](/glossary/microwave-auditory-effect)); reviews conclude it needs intense pulses and large, obvious equipment. Transcranial magnetic stimulation (TMS) lists tinnitus and hearing effects among its side effects.
-- **Other causes a clinician will check.** Noise exposure, ear infection or wax, the jaw joint (TMJ) and teeth grinding at night, sleep disruption (research links it to worse tinnitus at night and early morning), medications and blood pressure.
+- **Other documented causes.** Noise exposure, ear infection or wax, the jaw joint (TMJ) and teeth grinding at night, sleep disruption (research links it to worse tinnitus at night and early morning), medications and blood pressure.
 
 #### Nausea, vomiting, dry heaving, reflux
 
 - **Technology that can produce it.** Vagus nerve stimulation (VNS) lists nausea among its side effects. Gastric electrical stimulators act directly on the stomach; the FDA documents adverse events for the Enterra device. Stimulation of the balance nerves and TMS can cause nausea. Infrasound and ultrasound exposure are reviewed for dizziness and nausea.
-- **Other causes a clinician will check.** Cyclic vomiting syndrome (2024 American Gastroenterological Association guidance), reflux, stress acting on the gut through the fight-or-flight response, infection and medications.
+- **Other documented causes.** Cyclic vomiting syndrome (2024 American Gastroenterological Association guidance), reflux, stress acting on the gut through the fight-or-flight response, infection and medications.
 
 #### Sinus drainage, gagging, throat and voice changes
 
 - **Technology that can produce it.** VNS. The stimulator sits on the vagus nerve in the neck, next to the nerve that controls the voice box. Hoarseness, cough, throat tightness and shortness of breath are its most common side effects, and they happen when the device fires.
-- **Other causes a clinician will check.** Laryngopharyngeal reflux (stomach acid reaching the throat), allergies, post-nasal drip and anxiety.
+- **Other documented causes.** Laryngopharyngeal reflux (stomach acid reaching the throat), allergies, post-nasal drip and anxiety.
 
 #### Abdominal pain and bowel urgency
 
 - **Technology that can produce it.** Sacral nerve stimulators, implanted near the base of the spine, act on bowel and bladder control. Gastric stimulation affects gut movement.
-- **Other causes a clinician will check.** Irritable bowel syndrome, infection, food intolerance and stress. A "nervous stomach" is a recognised stress response.
+- **Other documented causes.** Irritable bowel syndrome, infection, food intolerance and stress. A "nervous stomach" is a recognised stress response.
 
 #### Abnormal heart rhythm, breathing difficulty
 
 - **Technology that can produce it.** VNS can slow the heart. Devices go on the left side partly because the right vagus nerve has more influence on the heart's natural pacemaker. VNS can also affect breathing during sleep.
-- **Other causes a clinician will check.** Heart rhythm disorders, thyroid problems, dehydration and lost salts (vomiting can cause both), panic attacks and sleep apnoea.
+- **Other documented causes.** Heart rhythm disorders, thyroid problems, dehydration and lost salts (vomiting can cause both), panic attacks and sleep apnoea.
 
 #### Dizziness, pressure in the head
 
 - **Technology that can produce it.** Galvanic vestibular stimulation (electrodes behind the ears), TMS, and infrasound at high levels.
-- **Other causes a clinician will check.** Inner-ear problems, low blood pressure, dehydration and migraine.
+- **Other documented causes.** Inner-ear problems, low blood pressure, dehydration and migraine.
 
 #### Touch, pain or electric charge without a visible cause
 
 - **Technology that can produce it.** Direct nerve or skin stimulation, which needs electrodes or an implant. Research also shows the brain can produce real-feeling touch with no device at all: body-ownership experiments create "phantom touch", and after an amputation most people still feel the missing limb (see [phantom sensations](/glossary/phantom-sensations)).
-- **Other causes a clinician will check.** Nerve compression, neuropathy (including from diabetes or a vitamin deficiency), anxiety and migraine aura.
+- **Other documented causes.** Nerve compression, neuropathy (including from diabetes or a vitamin deficiency), anxiety and migraine aura.
 
 #### Havana syndrome (anomalous health incidents)
 
@@ -638,19 +638,17 @@ This matters here because some people experience symptoms alongside unconsented 
 
 - Documented technology can produce each of these symptoms. Every documented case needs an implant, a device on the body, a nearby scanner or array, or a source loud or strong enough to measure.
 - Reading brain signals, including decoding text, no longer requires an implant. It does require sensors at the head and the person's own training data.
-- Common medical causes produce the same symptoms, so both possibilities deserve to be checked.
+- Common medical causes produce the same symptoms, so both possibilities stay open.
 
 ### In closing
 
-These symptoms are real, whatever their cause. The research has moved quickly: brain signals can now be decoded into text without surgery. So the useful question is less "is it technology?" than "what would each explanation leave behind?" Implants show on an X-ray. Head-worn sensors and scanners are physical equipment. Sound leaves a recording, radio energy leaves a meter reading, and medical causes leave test results. Collecting that evidence protects you either way.
+These symptoms are real, whatever their cause. The research has moved quickly: brain signals can now be decoded into text without surgery. So the useful question is less "is it technology?" than "what would each explanation leave behind?" Implants show on an X-ray. Head-worn sensors and scanners are physical equipment. Sound leaves a recording, and radio energy leaves a meter reading. A record you collect yourself is yours, whatever the cause.
 
 **What you can do**
 
 - Keep a symptom log: the time, the place, what came before, and what eases it.
-- Ask for tests that are also records: an audiogram, an ECG, bloodwork for dehydration and electrolytes, and an X-ray or CT if you are concerned about an implant.
 - Record your surroundings: an audio recorder that captures high frequencies (96 kHz), and a peak-hold RF meter.
 - Note whether symptoms change in another location.
-- Bring this page to your doctor, and describe everything you are experiencing.
 
 ### Rights this touches
 
@@ -1498,7 +1496,7 @@ topics: [speculation, technology, surveillance, harassment, euthanization, propo
 verification: unverified
 series: [telepathic-communication]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 4964
+word_count: 4962
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -1558,7 +1556,7 @@ Bring the sound of their voice to your location. Close your eyes, and put your m
 
 Once you have them at your location, back up three to five feet. Do you find the back of a head? What does it look like? Ethnicity, body type, age, haircut and clothing come through. Even behind blackout technology, you can feel your way around them. Lean to the right for a profile, or rotate them to look directly at their face.
 
-*Symptoms like those above have many medical causes and are worth a doctor's assessment.*
+*Symptoms like those above have many possible causes. This concept does not explain any person's experience.*
 
 ### Step 2 — Connect
 
@@ -1743,7 +1741,7 @@ There were good experiences and horrible ones, and they existed side by side. In
 
 Finally he sat down and started researching, to find an explanation, because he knew that this very human conversation was, in fact, human. When he made that decision, he abandoned any suggestion that spirits or extraterrestrials were the source of the communication. It was probably the greatest thing he has ever done.
 
-*If you are struggling, you can call or text 988, the Suicide and Crisis Lifeline, at any time.*
+*For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 *Commentary by the author. Not evidence, and not a finding of this research.*
 
@@ -1773,7 +1771,7 @@ topics: [speculation, technology, harassment, euthanization, proposed-solutions]
 verification: unverified
 series: [the-authors-account]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1880
+word_count: 1868
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -1835,7 +1833,7 @@ After what may now be five years of unconsented, unexplained communication, the 
 
 **Rewarding it will feel normal at first.** It may even be one of the greatest spiritual experiences of your life. Now imagine what that means for a devout Christian, a devout Catholic, or a devout Muslim, who is then asked to do things.
 
-*If a voice asks you to do something, especially to harm yourself or anyone else, tell someone you trust. In an emergency, call 911; if you are struggling, call or text 988.*
+*If a voice asks you to do something, especially to harm yourself or anyone else, tell someone you trust. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 See also the author's caution in [The Diving Ecosystem](/concepts/diving-ecosystem): do not reward their presence.
 
@@ -1873,7 +1871,7 @@ Imagine that this is an organization speaking not only to American citizens, but
 
 South Korea's suicide rate more than doubled in a decade, peaking around 2010 and 2011. The United States' rate has risen by about 35% since 1999, and the pace doubled from 2006. Is South Korea experiencing something similar to America?
 
-*On the record:* South Korea's age-standardized suicide rate rose from 15.1 per 100,000 in 2000 to 34.9 in 2010 (WHO), then declined. The US age-adjusted rate rose from 10.5 in 1999 to 14.2 in 2018 and again in 2022 (CDC). Researchers attribute these trends to many causes, and none of them is established as related to this system. Rising at the same time is not the same as rising for the same reason (see [The world's suicide rate fell. The United States' rose.](/concepts/us-rose-against-the-trend) and [Next to each other is not because of each other](/concepts/co-occurrence-is-not-cause)). If you are struggling, call or text 988, at any time.
+*On the record:* South Korea's age-standardized suicide rate rose from 15.1 per 100,000 in 2000 to 34.9 in 2010 (WHO), then declined. The US age-adjusted rate rose from 10.5 in 1999 to 14.2 in 2018 and again in 2022 (CDC). Researchers attribute these trends to many causes, and none of them is established as related to this system. Rising at the same time is not the same as rising for the same reason (see [The world's suicide rate fell. The United States' rose.](/concepts/us-rose-against-the-trend) and [Next to each other is not because of each other](/concepts/co-occurrence-is-not-cause)). For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## Do not choose yourself: how you carry yourself
 
@@ -1898,9 +1896,8 @@ In the author's opinion, the whole industry is bottlenecked. There is so much ta
 - [3. Invisible Ships — Why Hasn't It Been Turned Off? (Telepathic communication, part 3)](/concepts/why-hasnt-it-been-turned-off)
 - [4. Invisible Ships — What is the neurotech bullhorn?](/concepts/the-neurotech-bullhorn)
 - [5. Invisible Ships — The world's suicide rate fell. The United States' rose.](/concepts/us-rose-against-the-trend)
-- [6. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
 
-*The first three are the parts of the Telepathic communication series that this concept follows on from. The next two are related concepts on this site; the suicide figures come from the site's Public Health data. The last is a crisis line, listed for readers' safety, not as evidence.*
+*The first three are the parts of the Telepathic communication series that this concept follows on from. The next two are related concepts on this site; the suicide figures come from the site's Public Health data.*
 
 
 ===== FILE: concepts/IS_CON_emergency-systems-withdrawn.md · ID: IS-CON-EMERGENCY-SYSTEMS-WITHDRAWN =====
@@ -2022,7 +2019,7 @@ topics: [proposed-solutions, speculation, obedience-coercion, law-government]
 verification: unverified
 series: [hearing-something-no-one-else-hears, harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 716
+word_count: 714
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -2044,7 +2041,7 @@ disclaimer: meta/IS_META_terms.md
 
 *Sound described here may have a technological explanation; see [the disclaimer](/disclaimer#technology).*
 
-An unexplained experience arrives without a label. Whatever attaches to it next does real work: it decides what the person does, who they trust, and whether they seek help. Claiming supernatural or superhuman authority in order to secure compliance is among the oldest documented methods of control. Spiritualist mediums worked bereaved families with cold reading and staged effects, and the Fox sisters, who began the movement, confessed the fraud in 1888. Faith healers have been prosecuted for it. Research on coercive groups records claimed transcendent authority as a standard instrument for overriding a member's own judgment, because an authority that cannot be checked cannot be argued with. The public-safety consequence is separate from whether any given experience has an external cause. A person who attributes what is happening to them to spirits, to extraterrestrials, or to any agency beyond reach will not pursue the remedies that exist for causes within reach: a physician, a lawyer, a police report, a decibel meter, a technical measurement. The explanation forecloses the response, and it does so whether it was handed to the person or arrived at alone. The same logic applies to any framing that places a cause beyond investigation, including the framings on this site. A concept that names this risk and exempts itself from it has not understood it.
+An unexplained experience arrives without a label. Whatever attaches to it next does real work: it decides what the person does, who they trust, and whether they seek help. Claiming supernatural or superhuman authority in order to secure compliance is among the oldest documented methods of control. Spiritualist mediums worked bereaved families with cold reading and staged effects, and the Fox sisters, who began the movement, confessed the fraud in 1888. Faith healers have been prosecuted for it. Research on coercive groups records claimed transcendent authority as a standard instrument for overriding a member's own judgment, because an authority that cannot be checked cannot be argued with. The public-safety consequence is separate from whether any given experience has an external cause. A person who attributes what is happening to them to spirits, to extraterrestrials, or to any agency beyond reach will not pursue the remedies that exist for causes within reach: a lawyer, a police report, a decibel meter, a technical measurement. The explanation forecloses the response, and it does so whether it was handed to the person or arrived at alone. The same logic applies to any framing that places a cause beyond investigation, including the framings on this site. A concept that names this risk and exempts itself from it has not understood it.
 
 ## Evidence
 
@@ -2170,7 +2167,7 @@ audience: [policy, investigators, household, press]
 topics: [proposed-solutions, speculation, technology, surveillance, law-government]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 3250
+word_count: 3228
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -2199,7 +2196,7 @@ None of it has been consented to.
 
 Statements suggest that most of it is weapons development, carried out by certain organizations within a union of approximately 200 organizations that has been sold access to the population of the United States, and of other countries. That rests on statements alone and is unverified.
 
-*On the record:* the [microwave auditory effect](/glossary/microwave-auditory-effect) is documented in laboratory research: pulsed microwaves can be heard as clicks or buzzes that seem to come from inside the head. No published research shows it delivering speech to a person at a distance. The feeling of something crawling on the skin, and brief glimpses of things that are not there, have many known medical causes and are worth a doctor's assessment (see [The Diving Ecosystem](/concepts/diving-ecosystem), Capability 9).
+*On the record:* the [microwave auditory effect](/glossary/microwave-auditory-effect) is documented in laboratory research: pulsed microwaves can be heard as clicks or buzzes that seem to come from inside the head. No published research shows it delivering speech to a person at a distance. The feeling of something crawling on the skin, and brief glimpses of things that are not there, have many known causes (see [The Diving Ecosystem](/concepts/diving-ecosystem), Capability 9).
 
 ## What the technology is suggested to be able to do
 
@@ -2330,7 +2327,7 @@ But it only works if the law enforcement community makes the government cloud sy
 
 In the author's view, it would be far better to face the blowback from sharing that information, and to give people options, to consent or not to consent, than to face the blowback from protests and rioting driven by harassment on the [neurotech bullhorn](/concepts/the-neurotech-bullhorn), where statements suggesting beheadings have gone on for over a year.
 
-*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. If you are struggling, call or text 988.*
+*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 ## What this does not answer
 
@@ -2379,9 +2376,8 @@ In the author's view, it would be far better to face the blowback from sharing t
 - [7. MIT Media Lab — AlterEgo, a wearable silent-speech interface (2018)](https://www.media.mit.edu/projects/alterego/overview/)
 - [8. Temple University — the Philadelphia Foot Patrol Experiment (2010)](https://now.temple.edu/news/2010-04-16/study-recommends-fighting-crime-old-fashioned-way)
 - [9. Sheppard Mullin — Montana amends its law to cover neural data (2025)](https://www.sheppard.com/insights/blogs/montana-amends-law-to-cover-collection-and-use-of-neural-data)
-- [10. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
 
-*The first five are related concepts on this site. The next four document the research and law this concept points to: contactless measurement of breathing and heart rate, a silent-speech interface, a foot patrol experiment, and a state neural data law. The last is a crisis line, listed for readers' safety, not as evidence. None of them shows that the system this concept describes exists.*
+*The first five are related concepts on this site. The next four document the research and law this concept points to: contactless measurement of breathing and heart rate, a silent-speech interface, a foot patrol experiment, and a state neural data law. None of them shows that the system this concept describes exists.*
 
 
 ===== FILE: concepts/IS_CON_has-an-attack-happened.md · ID: IS-CON-HAS-AN-ATTACK-HAPPENED =====
@@ -3182,7 +3178,7 @@ audience: [household, investigators, policy]
 topics: [harassment, proposed-solutions, law-government, technology, euthanization]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 4569
+word_count: 4556
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -3223,7 +3219,7 @@ These are the rules the author lives by. In his experience, and in the statement
 - **If you live with children or roommates,** tell them never to open the door or go outside because of something they hear.
 - **Never reward the communication.** It doesn't reach you by telephone or email; it may be reaching you through long-range technology, without your consent, and if so, that is criminal. Don't do what it asks, don't bargain with it, and don't accept what it offers. It may tempt you: recorded statements describe a [military "ugly workflow"](/glossary/military-ugly-workflow), offers of money, intimacy, drugs, relief from suffering, a job or a family, made to get you to open the door or go outside.
 - **Never break the law because someone suggests it or pressures you to,** and never harm yourself or anyone else, whatever a communication says.
-- In an emergency, call 911. If you're struggling, call or text 988 in the US, or find a free helpline at findahelpline.com.
+- In an emergency, call 911.
 
 ### If someone approaches you
 
@@ -3305,12 +3301,12 @@ What you leave out of a recording, a letter or a conversation with an official c
 - **Don't repeat what the communication tells you as if it were your own plan.** If you record its words, label them "From the distance".
 - **Don't give away where you live** in anything you share publicly.
 
-### Talking to a doctor
+### Before you share your experience
 
-- **Be honest with a doctor, and know what to expect.** A doctor may not have an explanation for communication that may be delivered by technology at a distance; health care doesn't currently recognise it, so the explanation you're most likely to be offered is a psychiatric one, such as schizophrenia.
+- **Know what to expect.** Long-range acoustic devices (LRAD) and neurotechnology are little known, and there is no published clinical guidance for people who report communication from them. Hearing communication that no one else hears is commonly assessed as a sign of a condition such as schizophrenia, whatever its source.
 - **In the author's view, be wary of a schizophrenia diagnosis** if what you're experiencing may be harassment through technology such as long-range acoustic devices. A diagnosis can't rule out a cause no one has investigated.
-- **You have the right to ask questions:** what is the diagnosis based on? Were other causes considered, including sounds from outside your home? Can I get a second opinion? Bring your dated record, and take someone you trust.
-- **Don't stop seeing a doctor because of this.** A medical check can also rule out other causes, such as [tinnitus](/glossary/tinnitus), and a record of being heard is worth having.
+- **You decide who you share with, and when.** Your dated record is yours. If you share it with anyone, you have the right to ask what any conclusion about you is based on, and to take someone you trust with you.
+- **Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health.** Nothing on this site tells you what to do about your health; those decisions are yours.
 
 ### Who to share this with
 
@@ -3403,7 +3399,7 @@ The document is the author's working research: written in 2026, developed partly
 
 *Until the news media acknowledges it, or someone explains the neurotech bullhorn, we are largely on our own. Be careful. The author wishes you the best that life has to offer in this situation.*
 
-*You're not the only one this may be happening to. If you're struggling, call or text 988.*
+*You're not the only one this may be happening to.*
 
 
 ## The author states
@@ -3649,7 +3645,7 @@ audience: [household, investigators, press]
 topics: [harassment, proposed-solutions, law-government, euthanization]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 3268
+word_count: 3269
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -3758,7 +3754,7 @@ In the author's experience, and in the statements recorded in the journal, the p
 From [Who protects you?](/concepts/personal-protection-plan):
 
 - **If someone approaches you and suggests they know what you're going through and want to help, let them speak first, and don't say anything.** This is where a no-contact card matters most.
-- **Don't tell a stranger that you're hearing voices.** Health care has no recognised explanation for communication like this, so the explanation people are usually offered is a psychiatric one, such as [schizophrenia](/glossary/schizophrenia). In Colorado, a peace officer or certain health professionals can place someone on an emergency mental health hold of up to 72 hours if they believe that, because of a mental health disorder, the person is an imminent danger to themselves or others (C.R.S. 27-65-106). In the author's view, a misdiagnosis made in that moment could do terrible harm to your life, or cost you your life. Say as little as you can, hand over your no-contact card, and talk about what you're experiencing with a lawyer, or a doctor you trust (see "Talking to a doctor" in *Who protects you?*).
+- **Don't tell a stranger that you're hearing voices.** Health care has no recognised explanation for communication like this, so the explanation people are usually offered is a psychiatric one, such as [schizophrenia](/glossary/schizophrenia). In Colorado, a peace officer or certain health professionals can place someone on an emergency mental health hold of up to 72 hours if they believe that, because of a mental health disorder, the person is an imminent danger to themselves or others (C.R.S. 27-65-106). In the author's view, a misdiagnosis made in that moment could do terrible harm to your life, or cost you your life. Say as little as you can, hand over your no-contact card, and talk about what you're experiencing with a lawyer or someone you trust (see "Before you share your experience" in *Who protects you?*).
 - **With a stranger, keep it to about three seconds:** "No, thank you," without breaking stride, and walk towards other people.
 - **Consider carrying a no-contact card,** so you don't have to explain yourself under pressure. *Who protects you?* has one you can print.
 - **Don't sit down, get into a vehicle or go anywhere with them.**
@@ -3846,7 +3842,7 @@ The “assistance” pattern comes from recorded statements, which are unverifie
 - [C.R.S. 27-65-106, Emergency mental health hold](https://colorado.public.law/statutes/crs_27-65-106)
 - [C.R.S. 18-3-303, False imprisonment](https://colorado.public.law/statutes/crs_18-3-303)
 - [Colorado End-of-Life Options: eligibility — Denver Health](https://www.denverhealth.org/patients-visitors/amenities-experience/end-of-life-options)
-- [Invisible Ships — Who protects you? (no-contact card, the three-second rule, talking to a doctor)](/concepts/personal-protection-plan)
+- [Invisible Ships — Who protects you? (no-contact card, the three-second rule, before you share your experience)](/concepts/personal-protection-plan)
 - [Invisible Ships — What can a household do to protect itself?](/concepts/what-can-a-household-do)
 
 *Legal sources are cited for what the law says; they don't establish that any law applies to a particular situation. The patterns described come from recorded statements, which are external communications and unverified.*
@@ -3977,7 +3973,7 @@ topics: [harassment, health-effects, technology, law-government]
 verification: unverified
 series: [home-body-mind, harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2160
+word_count: 2151
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -3997,7 +3993,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Series: Harassment and coercion, part 1 of 9.** 1. Sexual harassment in the machine (this concept) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
-> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to sexual harassment, unwanted sexual sensations, child sexual abuse material and euthanasia. If you need support, call or text 988. RAINN's hotline (800-656-4673) supports survivors of sexual violence.
+> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to sexual harassment, unwanted sexual sensations, child sexual abuse material and euthanasia. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 *A research concept: an assumption, tested against published research, with the rights it touches. It is built from the author's [administrative note of 8 December 2026](/journal/is-jan-20261208).*
 
@@ -4065,7 +4061,7 @@ The research does not support the remote version of the assumption. It doesn't s
 - **Think about who you share it with.** There is no public explanation for this communication yet, so choose carefully (see [Safe sharing](/concepts/safe-sharing)).
 - **You are not to blame** for an unwanted sensation, or for a thought you didn't choose. As the author puts it, "the last thing you want to do is judge them harshly."
 - **Never act on what the communication suggests.** Never open the door, go outside, or agree to "assistance".
-- **Support is there:** [RAINN](https://rainn.org/) (800-656-4673) and [988](https://988lifeline.org/).
+- For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ### In closing
 
@@ -4111,7 +4107,6 @@ Consent is the line. Touch a person didn't agree to is harassment or assault in 
 - [Colorado C.R.S. 18-9-111, harassment](https://law.justia.com/codes/colorado/title-18/article-9/part-1/section-18-9-111/)
 - [Colorado HB24-1058, neural data](https://leg.colorado.gov/bills/hb24-1058)
 - [International Covenant on Civil and Political Rights](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)
-- [RAINN, National Sexual Assault Hotline](https://rainn.org/)
 - [Invisible Ships journal, administrative note of 8 December 2026](/journal/is-jan-20261208)
 
 *Sources are cited for what each one reports. Research results show what happened in a laboratory or clinic, with the equipment and consent described; they do not show that any system is being used on any person. The author's account is quoted from the journal and is not verified.*
@@ -4477,7 +4472,7 @@ audience: [household]
 topics: [harassment, proposed-solutions, euthanization]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1285
+word_count: 1278
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -4493,7 +4488,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to harassment, coercion, drug use, self-harm and euthanasia. If you need support, call or text 988.
+> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to harassment, coercion, drug use, self-harm and euthanasia. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 *This concept is the author's observation, drawn from his own experience and the statements recorded in the journal. The families in it are illustrations, not real people. It is not medical, legal or psychological advice, and nobody here can tell you what is happening to you or anyone you live with.*
 
@@ -4545,7 +4540,7 @@ The first thing a household can do costs nothing: sit down together, at dinner i
 
 ## House rules
 
-- **Nobody speaks for another member's experience outside the home.** Describing what someone else is going through can get them labelled with a diagnosis they never had a say in, and in the author's view it can put them in danger. Each of you can still call 911 or 988, and you decide together who you trust: a lawyer, a doctor you trust.
+- **Nobody speaks for another member's experience outside the home.** Describing what someone else is going through can get them labelled with a diagnosis they never had a say in, and in the author's view it can put them in danger. Each of you can still call 911, and you decide together who you trust, such as a lawyer.
 - **Nobody opens the door or lets anyone in** because of something they hear or are promised, whether money, drugs, intimacy or relief from suffering. Never, for any reason. Recorded statements describe offers like these as a [military "ugly workflow"](/glossary/military-ugly-workflow).
 - **Nobody goes outside to meet someone** because they were asked to.
 - **Tell each other immediately** when something happens, the way the son called his father.
@@ -4572,7 +4567,7 @@ That's why the conversation has to happen early, and keep happening.
 - **Check in often,** even when nothing has happened.
 - **Never blame the person being singled out.** Being singled out is not something they did.
 - **Remember that hope matters.** You may not be the only household this is happening to.
-- **Look after each other,** and if anyone is struggling, call or text 988.
+- **Look after each other.**
 
 ---
 
@@ -4806,7 +4801,7 @@ topics: [health-effects]
 verification: unverified
 series: [public-health-numbers]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1389
+word_count: 1375
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -4832,7 +4827,7 @@ On WHO's estimates, which put every country on one method, the US death rate fel
 
 ## Sepsis
 
-Sepsis is not rising as a recorded cause of death. About 40,000 US deaths a year list septicemia as the underlying cause, close to 10 per 100,000 since 2014, and 41,710 did in 2023. Far more deaths involve it: in 2019, 201,092 death certificates mentioned sepsis somewhere. The death is usually counted under the illness that led to the infection, and an abdominal infection is one of the most common starting points. Colorado records 200 to 350 septicemia deaths a year, too few to call a trend. A swollen, painful abdomen with fever, vomiting or confusion needs emergency care at once.
+Sepsis is not rising as a recorded cause of death. About 40,000 US deaths a year list septicemia as the underlying cause, close to 10 per 100,000 since 2014, and 41,710 did in 2023. Far more deaths involve it: in 2019, 201,092 death certificates mentioned sepsis somewhere. The death is usually counted under the illness that led to the infection, and an abdominal infection is one of the most common starting points. Colorado records 200 to 350 septicemia deaths a year, too few to call a trend.
 
 ## What people are prescribed
 
@@ -4899,7 +4894,7 @@ audience: [household, clinicians, press]
 topics: [nanotechnology, technology]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 782
+word_count: 778
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -4932,7 +4927,7 @@ Why the question appears in this archive: statements recorded in the [journal](/
 
 ## What this does not answer
 
-- This concept addresses what is in the published ingredients. It does not address the safety record of the vaccines, which is a separate medical question for a doctor or a regulator's published data.
+- This concept addresses what is in the published ingredients. It does not address the safety record of the vaccines, which is a separate question for a regulator's published data.
 - It does not explain the experiences recorded in the journal; it only removes one proposed mechanism from the record.
 
 ## References
@@ -5027,7 +5022,7 @@ topics: [harassment, speculation, technology, euthanization, obedience-coercion,
 verification: unverified
 series: [hearing-something-no-one-else-hears]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2805
+word_count: 2778
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -5106,8 +5101,7 @@ No public report has been found of these programmes demonstrating a link between
 - Do not go outside to look for anyone, and do not open the door.
 - You don't have to act on a suggestion to drink, to touch your face, or to open a door. Notice it, write it down, and carry on with what you were doing.
 - Write down the time and what you experienced, and record audio in the room.
-- If someone tries to get in, call 911. If you are having thoughts of ending your life, or messages are pushing you toward it, call or text 988.
-- A medical evaluation protects you either way. Sleep paralysis, sleep disorders and other common causes can be ruled in or out.
+- If someone tries to get in, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## Evidence
 
@@ -5293,7 +5287,7 @@ topics: [speculation, harassment, euthanization, law-government, proposed-soluti
 verification: unverified
 series: [who-answers-for-harm]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2059
+word_count: 2044
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -5383,7 +5377,7 @@ So the opportunity is there. What is taking so long?
 
 In the author's view, using the modern telephone and the neurotech bullhorn as a weapon is the least valuable use of this technology that could ever be imagined.
 
-*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. If you are struggling, call or text 988.*
+*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 ## What this does not answer
 
@@ -5427,9 +5421,8 @@ In the author's view, using the modern telephone and the neurotech bullhorn as a
 - [7. CNBC — Neuralink implants its brain technology in a human patient for the first time (29 January 2024)](https://www.cnbc.com/2024/01/29/elon-musks-neuralink-implants-brain-tech-in-human-patient-for-the-first-time.html)
 - [8. Neuralink — Speech Restoration (VOICE) clinical trial](https://neuralink.com/trials/speech-restoration/)
 - [9. Spectrum News — FDA gives Neuralink's Blindsight a Breakthrough Device designation (18 September 2024)](https://spectrumlocalnews.com/us/snplus/health/2024/09/18/fda-breakthrough-devices-neuralink-blindsight-elon-musk)
-- [10. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
 
-*The first three are related concepts on this site. The rest document the legal definition of crimes against humanity, who can send emergency alerts to phones, the federal presence in Denver, and where consented brain-computer interfaces stand today. The last is a crisis line, listed for readers' safety, not as evidence. None of them shows that the system this concept describes exists.*
+*The first three are related concepts on this site. The rest document the legal definition of crimes against humanity, who can send emergency alerts to phones, the federal presence in Denver, and where consented brain-computer interfaces stand today. None of them shows that the system this concept describes exists.*
 
 
 ===== FILE: concepts/IS_CON_whose-eyesight-is-it.md · ID: IS-CON-WHOSE-EYESIGHT-IS-IT =====
@@ -5507,7 +5500,7 @@ topics: [speculation, technology, harassment, euthanization, health-effects, pro
 verification: unverified
 series: [telepathic-communication]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2863
+word_count: 2831
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -5565,7 +5558,7 @@ Based on past statements, and on the author's own experience, the machine has be
 
 Statements on the bullhorn, and the author's experience, suggest that anyone connected to this system may feel a rise in serotonin and dopamine simply from being connected to others who are also connected. If so, what happens when it is switched off abruptly? It has been suggested that it should not be: given the ultrasonic sound attacks and the tinnitus people may be living with, the system should be tapered off rather than cut, because of its effect on the human brain.
 
-*On the record:* no published research documents a remote system that raises serotonin or dopamine. What is documented is that social connection affects mood, and that abrupt changes in stimulation, sleep or stress can make people feel worse before they feel better. Anyone feeling a sudden drop in mood should talk to a doctor; if you are struggling, you can call or text 988 at any time.
+*On the record:* no published research documents a remote system that raises serotonin or dopamine. What is documented is that social connection affects mood, and that abrupt changes in stimulation, sleep or stress can make people feel worse before they feel better. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## The flip side: what if it simply stopped?
 
@@ -5667,14 +5660,13 @@ Remember, all of this is hypothetical. Every statement heard on the bullhorn, an
 
 - [1. Invisible Ships — The Diving Ecosystem, part 1 of this series](/concepts/diving-ecosystem)
 - [2. Invisible Ships — Diving, part 2 of this series](/concepts/diving)
-- [3. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
-- [4. U.S. Food and Drug Administration — COVID-19 vaccines (ingredients and fact sheets)](https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/covid-19-vaccines)
-- [5. Global News — MAID expansion for mental illness delayed to 2027](https://globalnews.ca/news/10265616/maid-expansion-delayed-2027)
-- [6. Cardus — Bill C-218, permanently pausing MAID for mental disorders (2025)](https://www.cardus.ca/research/memo-considerations-for-bill-c-218-on-permanently-pausing-the-expansion-of-maid-for-mental-disorders/)
-- [7. Colorado Department of Public Health and Environment — Medical aid in dying](https://cdphe.colorado.gov/center-for-health-and-environmental-data/registries-and-vital-statistics/medical-aid-in-dying)
-- [8. Encyclopaedia Britannica — Jack Kevorkian](https://www.britannica.com/biography/Jack-Kevorkian)
+- [3. U.S. Food and Drug Administration — COVID-19 vaccines (ingredients and fact sheets)](https://www.fda.gov/emergency-preparedness-and-response/coronavirus-disease-2019-covid-19/covid-19-vaccines)
+- [4. Global News — MAID expansion for mental illness delayed to 2027](https://globalnews.ca/news/10265616/maid-expansion-delayed-2027)
+- [5. Cardus — Bill C-218, permanently pausing MAID for mental disorders (2025)](https://www.cardus.ca/research/memo-considerations-for-bill-c-218-on-permanently-pausing-the-expansion-of-maid-for-mental-disorders/)
+- [6. Colorado Department of Public Health and Environment — Medical aid in dying](https://cdphe.colorado.gov/center-for-health-and-environmental-data/registries-and-vital-statistics/medical-aid-in-dying)
+- [7. Encyclopaedia Britannica — Jack Kevorkian](https://www.britannica.com/biography/Jack-Kevorkian)
 
-*The first two are the earlier parts of this series. The third is a crisis line, listed for readers' safety, not as evidence. The fourth is where the vaccines' published ingredients can be read. The rest document the law on assisted dying in Canada and Colorado, and the Kevorkian case.*
+*The first two are the earlier parts of this series. The third is where the vaccines' published ingredients can be read. The rest document the law on assisted dying in Canada and Colorado, and the Kevorkian case.*
 
 
 ===== FILE: concepts/IS_CON_why-isnt-this-in-the-news.md · ID: IS-CON-WHY-ISNT-THIS-IN-THE-NEWS =====
@@ -8846,7 +8838,7 @@ doc_type: term
 provenance: site-authored
 slug: self-elected-suicide
 categories: [glossary, reference, glossary-health-symptoms, glossary-ethics-human-rights]
-word_count: 400
+word_count: 396
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -8864,7 +8856,7 @@ Canada: medical assistance in dying (MAID, since 2016) requires a serious and in
 
 Elsewhere: some form of assisted dying is legal in fewer than 20 countries, plus most Australian states and 13 US states, covering about 300 million people. In most of the world it is illegal.
 
-If you or someone you know needs support: in the US, call or text 988; elsewhere, findahelpline.com.
+For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 Related terms: [euthanasia](/glossary/euthanisia), [Nuremberg Code](/glossary/nuremberg-code), [crimes against humanity](/glossary/crimes-against-humanity)
 
@@ -9450,7 +9442,7 @@ collection: meta
 doc_type: safety
 source: the site's entry sequence, exported from lib/
 generated_by: scripts/export_site_content_md.mjs
-word_count: 180
+word_count: 186
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -9468,9 +9460,9 @@ This archive documents communications received without consent, including materi
 
 If this material feels distressing, please step away and return only when you feel ready. You may also wish to speak with someone you trust.
 
-If you are in the United States and are thinking about harming yourself, call or text 988 to reach the Suicide & Crisis Lifeline. If you are elsewhere, contact local emergency or crisis-support services.
+Invisible Ships does not give medical, legal or financial advice, and does not encourage any practice that could harm anyone's physical or mental health. Nothing on this site tells you what to do about your health; those decisions are yours.
 
-For practical guidance about protecting your personal space and well-being, see the Personal Protection Plan in the Documents section.
+For steps you can take to protect yourself, see Who protects you? in Concepts (invisibleships.com/concepts/personal-protection-plan).
 
 ---
 
@@ -9489,7 +9481,7 @@ supersedes: [IS_META_copyright.md, IS_META_disclaimer.md]
 source: lib/terms.ts (the same source the website renders)
 generated_by: scripts/export_terms_md.mjs
 section_count: 9
-word_count: 2849
+word_count: 2869
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 ```

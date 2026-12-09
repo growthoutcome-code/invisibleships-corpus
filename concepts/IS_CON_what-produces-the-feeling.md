@@ -11,7 +11,7 @@ topics: [harassment, speculation, technology, euthanization, obedience-coercion,
 verification: unverified
 series: [hearing-something-no-one-else-hears]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2805
+word_count: 2778
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -90,8 +90,7 @@ No public report has been found of these programmes demonstrating a link between
 - Do not go outside to look for anyone, and do not open the door.
 - You don't have to act on a suggestion to drink, to touch your face, or to open a door. Notice it, write it down, and carry on with what you were doing.
 - Write down the time and what you experienced, and record audio in the room.
-- If someone tries to get in, call 911. If you are having thoughts of ending your life, or messages are pushing you toward it, call or text 988.
-- A medical evaluation protects you either way. Sleep paralysis, sleep disorders and other common causes can be ruled in or out.
+- If someone tries to get in, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 ## Evidence
 

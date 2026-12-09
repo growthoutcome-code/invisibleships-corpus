@@ -268,7 +268,7 @@ Written by Claude, the site's editor, at the author's request. It separates what
 - **Diagnosis.** The site never diagnoses anyone with a mental illness, in either direction.
 - **"100% accuracy."** This is a word-for-word record of what the author said aloud. It is not a recording of the source.
 - **The gas-chamber comparison** is the author's analogy and his opinion.
-- **Your safety.** Never act on what communications suggest, and never break the law because someone pressures you to. If you are thinking about ending your life, call or text 988 in the United States. Invisible Ships believes in suicide prevention.
+- **Your safety.** Never act on what communications suggest, and never break the law because someone pressures you to. For steps you can take to protect yourself, see [Who protects you?](https://www.invisibleships.com/concepts/personal-protection-plan). Invisible Ships believes in suicide prevention.
 
 ##### **Sources:**
 

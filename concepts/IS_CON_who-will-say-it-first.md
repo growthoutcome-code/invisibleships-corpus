@@ -11,7 +11,7 @@ topics: [speculation, harassment, euthanization, law-government, proposed-soluti
 verification: unverified
 series: [who-answers-for-harm]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2059
+word_count: 2044
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -101,7 +101,7 @@ So the opportunity is there. What is taking so long?
 
 In the author's view, using the modern telephone and the neurotech bullhorn as a weapon is the least valuable use of this technology that could ever be imagined.
 
-*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. If you are struggling, call or text 988.*
+*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 ## What this does not answer
 
@@ -145,9 +145,8 @@ In the author's view, using the modern telephone and the neurotech bullhorn as a
 - [7. CNBC — Neuralink implants its brain technology in a human patient for the first time (29 January 2024)](https://www.cnbc.com/2024/01/29/elon-musks-neuralink-implants-brain-tech-in-human-patient-for-the-first-time.html)
 - [8. Neuralink — Speech Restoration (VOICE) clinical trial](https://neuralink.com/trials/speech-restoration/)
 - [9. Spectrum News — FDA gives Neuralink's Blindsight a Breakthrough Device designation (18 September 2024)](https://spectrumlocalnews.com/us/snplus/health/2024/09/18/fda-breakthrough-devices-neuralink-blindsight-elon-musk)
-- [10. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
 
-*The first three are related concepts on this site. The rest document the legal definition of crimes against humanity, who can send emergency alerts to phones, the federal presence in Denver, and where consented brain-computer interfaces stand today. The last is a crisis line, listed for readers' safety, not as evidence. None of them shows that the system this concept describes exists.*
+*The first three are related concepts on this site. The rest document the legal definition of crimes against humanity, who can send emergency alerts to phones, the federal presence in Denver, and where consented brain-computer interfaces stand today. None of them shows that the system this concept describes exists.*
 
 ---
 

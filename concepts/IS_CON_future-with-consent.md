@@ -10,7 +10,7 @@ audience: [policy, investigators, household, press]
 topics: [proposed-solutions, speculation, technology, surveillance, law-government]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 3250
+word_count: 3228
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -39,7 +39,7 @@ None of it has been consented to.
 
 Statements suggest that most of it is weapons development, carried out by certain organizations within a union of approximately 200 organizations that has been sold access to the population of the United States, and of other countries. That rests on statements alone and is unverified.
 
-*On the record:* the [microwave auditory effect](/glossary/microwave-auditory-effect) is documented in laboratory research: pulsed microwaves can be heard as clicks or buzzes that seem to come from inside the head. No published research shows it delivering speech to a person at a distance. The feeling of something crawling on the skin, and brief glimpses of things that are not there, have many known medical causes and are worth a doctor's assessment (see [The Diving Ecosystem](/concepts/diving-ecosystem), Capability 9).
+*On the record:* the [microwave auditory effect](/glossary/microwave-auditory-effect) is documented in laboratory research: pulsed microwaves can be heard as clicks or buzzes that seem to come from inside the head. No published research shows it delivering speech to a person at a distance. The feeling of something crawling on the skin, and brief glimpses of things that are not there, have many known causes (see [The Diving Ecosystem](/concepts/diving-ecosystem), Capability 9).
 
 ## What the technology is suggested to be able to do
 
@@ -170,7 +170,7 @@ But it only works if the law enforcement community makes the government cloud sy
 
 In the author's view, it would be far better to face the blowback from sharing that information, and to give people options, to consent or not to consent, than to face the blowback from protests and rioting driven by harassment on the [neurotech bullhorn](/concepts/the-neurotech-bullhorn), where statements suggesting beheadings have gone on for over a year.
 
-*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. If you are struggling, call or text 988.*
+*If anyone tries to get you to open your door or come outside, do not go. In an emergency, call 911. For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).*
 
 ## What this does not answer
 
@@ -219,9 +219,8 @@ In the author's view, it would be far better to face the blowback from sharing t
 - [7. MIT Media Lab — AlterEgo, a wearable silent-speech interface (2018)](https://www.media.mit.edu/projects/alterego/overview/)
 - [8. Temple University — the Philadelphia Foot Patrol Experiment (2010)](https://now.temple.edu/news/2010-04-16/study-recommends-fighting-crime-old-fashioned-way)
 - [9. Sheppard Mullin — Montana amends its law to cover neural data (2025)](https://www.sheppard.com/insights/blogs/montana-amends-law-to-cover-collection-and-use-of-neural-data)
-- [10. 988 Suicide & Crisis Lifeline](https://988lifeline.org)
 
-*The first five are related concepts on this site. The next four document the research and law this concept points to: contactless measurement of breathing and heart rate, a silent-speech interface, a foot patrol experiment, and a state neural data law. The last is a crisis line, listed for readers' safety, not as evidence. None of them shows that the system this concept describes exists.*
+*The first five are related concepts on this site. The next four document the research and law this concept points to: contactless measurement of breathing and heart rate, a silent-speech interface, a foot patrol experiment, and a state neural data law. None of them shows that the system this concept describes exists.*
 
 ---
 

@@ -6,7 +6,7 @@ doc_type: term
 provenance: site-authored
 slug: self-elected-suicide
 categories: [glossary, reference, glossary-health-symptoms, glossary-ethics-human-rights]
-word_count: 400
+word_count: 396
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -24,7 +24,7 @@ Canada: medical assistance in dying (MAID, since 2016) requires a serious and in
 
 Elsewhere: some form of assisted dying is legal in fewer than 20 countries, plus most Australian states and 13 US states, covering about 300 million people. In most of the world it is illegal.
 
-If you or someone you know needs support: in the US, call or text 988; elsewhere, findahelpline.com.
+For steps you can take to protect yourself, see [Who protects you?](/concepts/personal-protection-plan).
 
 Related terms: [euthanasia](/glossary/euthanisia), [Nuremberg Code](/glossary/nuremberg-code), [crimes against humanity](/glossary/crimes-against-humanity)
 

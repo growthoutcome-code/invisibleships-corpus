@@ -10,7 +10,7 @@ audience: [household, investigators, press]
 topics: [harassment, proposed-solutions, law-government, euthanization]
 verification: unverified
 generated_by: scripts/export_concepts_md.mjs
-word_count: 3268
+word_count: 3269
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -119,7 +119,7 @@ In the author's experience, and in the statements recorded in the journal, the p
 From [Who protects you?](/concepts/personal-protection-plan):
 
 - **If someone approaches you and suggests they know what you're going through and want to help, let them speak first, and don't say anything.** This is where a no-contact card matters most.
-- **Don't tell a stranger that you're hearing voices.** Health care has no recognised explanation for communication like this, so the explanation people are usually offered is a psychiatric one, such as [schizophrenia](/glossary/schizophrenia). In Colorado, a peace officer or certain health professionals can place someone on an emergency mental health hold of up to 72 hours if they believe that, because of a mental health disorder, the person is an imminent danger to themselves or others (C.R.S. 27-65-106). In the author's view, a misdiagnosis made in that moment could do terrible harm to your life, or cost you your life. Say as little as you can, hand over your no-contact card, and talk about what you're experiencing with a lawyer, or a doctor you trust (see "Talking to a doctor" in *Who protects you?*).
+- **Don't tell a stranger that you're hearing voices.** Health care has no recognised explanation for communication like this, so the explanation people are usually offered is a psychiatric one, such as [schizophrenia](/glossary/schizophrenia). In Colorado, a peace officer or certain health professionals can place someone on an emergency mental health hold of up to 72 hours if they believe that, because of a mental health disorder, the person is an imminent danger to themselves or others (C.R.S. 27-65-106). In the author's view, a misdiagnosis made in that moment could do terrible harm to your life, or cost you your life. Say as little as you can, hand over your no-contact card, and talk about what you're experiencing with a lawyer or someone you trust (see "Before you share your experience" in *Who protects you?*).
 - **With a stranger, keep it to about three seconds:** "No, thank you," without breaking stride, and walk towards other people.
 - **Consider carrying a no-contact card,** so you don't have to explain yourself under pressure. *Who protects you?* has one you can print.
 - **Don't sit down, get into a vehicle or go anywhere with them.**
@@ -207,7 +207,7 @@ The “assistance” pattern comes from recorded statements, which are unverifie
 - [C.R.S. 27-65-106, Emergency mental health hold](https://colorado.public.law/statutes/crs_27-65-106)
 - [C.R.S. 18-3-303, False imprisonment](https://colorado.public.law/statutes/crs_18-3-303)
 - [Colorado End-of-Life Options: eligibility — Denver Health](https://www.denverhealth.org/patients-visitors/amenities-experience/end-of-life-options)
-- [Invisible Ships — Who protects you? (no-contact card, the three-second rule, talking to a doctor)](/concepts/personal-protection-plan)
+- [Invisible Ships — Who protects you? (no-contact card, the three-second rule, before you share your experience)](/concepts/personal-protection-plan)
 - [Invisible Ships — What can a household do to protect itself?](/concepts/what-can-a-household-do)
 
 *Legal sources are cited for what the law says; they don't establish that any law applies to a particular situation. The patterns described come from recorded statements, which are external communications and unverified.*
