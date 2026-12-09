@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1338
-approx_tokens: 774,661
+files: 1358
+approx_tokens: 786,929
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1338 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1358 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1319,6 +1319,8 @@ This file joins 1338 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-04-dhs-release-dhs-doj-and-homeland-security-task-force-partners-indict-florida-man-for-providing-material-support-to-a-foreign-te.md` — DHS release: DHS, DOJ, and Homeland Security Task Force Partners Indict Florida Man for Providing Material Support to a Foreign Terrorist Organization
 - `news/IS_NEWS_2026-12-04-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sexual-predators-and-violent-assailants.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sexual Predators, and Violent Assailants
 - `news/IS_NEWS_2026-12-04-draft-council-of-europe-assembly-resolution-would-call-russias-three-intelligence-services-terrorist-organisations-citing-trans.md` — Draft Council of Europe assembly resolution would call Russia's three intelligence services terrorist organisations, citing transnational repression and poisonings
+- `news/IS_NEWS_2026-12-04-fbi-release-former-u-s-national-security-advisor-name-sentenced-for-violating-the-espionage-act.md` — FBI release: Former U.S. National Security Advisor [name] Sentenced for Violating the Espionage Act
+- `news/IS_NEWS_2026-12-04-fbi-release-op-ed-the-fbis-counter-drone-training-pipeline-is-open-heres-how-agencies-can-use-it.md` — FBI release: Op-Ed: The FBI’s Counter-Drone Training Pipeline Is Open. Here’s How Agencies Can Use It.
 - `news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md` — Former police officer in Australia pleads guilty to stalking 27 people, after tracking tags were found fixed to women's cars
 - `news/IS_NEWS_2026-12-04-hungarys-prime-minister-says-a-government-review-found-the-domestic-intelligence-agency-was-used-to-monitor-opposition-politici.md` — Hungary's prime minister says a government review found the domestic intelligence agency was used to monitor opposition politicians, activists and critics under the previous government
 - `news/IS_NEWS_2026-12-04-illinois-state-police-arrest-a-local-police-officer-on-stalking-and-official-misconduct-charges-over-alleged-misuse-of-a.md` — Illinois state police arrest a local police officer on stalking and official misconduct charges over alleged misuse of a county licence-plate camera system
@@ -1342,6 +1344,7 @@ This file joins 1338 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-05-delhi-court-asks-indias-central-government-whether-it-will-allow-prosecution-of-an-air-force-officer-accused-of-passing.md` — Delhi court asks India's central government whether it will allow prosecution of an air force officer accused of passing defence information to Pakistani intelligence and putting spyware on subordinates' phones
 - `news/IS_NEWS_2026-12-05-exile-broadcaster-reports-that-prisoners-in-several-iranian-prisons-describe-headaches-and-nausea-as-more-signal-jammers.md` — Exile broadcaster reports that prisoners in several Iranian prisons describe headaches and nausea as more signal jammers are run near where they sleep
 - `news/IS_NEWS_2026-12-05-fbi-warns-that-cyber-actors-are-using-autonomous-ai-frameworks-to-automate-attacks-on-government-law-enforcement-and-cri.md` — FBI warns that cyber actors are using autonomous AI frameworks to automate attacks on government, law enforcement and critical-infrastructure networks
+- `news/IS_NEWS_2026-12-05-finnish-public-broadcaster-finds-from-customs-data-that-russian-companies-bought-more-than-100-million-euros-of-nvid.md` — Finnish public broadcaster finds from customs data that Russian companies bought more than 100 million euros of Nvidia products through over 300 intermediaries
 - `news/IS_NEWS_2026-12-05-head-of-the-uks-foreign-intelligence-service-says-ai-will-scale-personalised-manipulation-in-russian-cognitive-warfare-a.md` — Head of the UK's foreign intelligence service says AI will scale "personalised manipulation" in Russian cognitive warfare and warns of potentially catastrophic AI risks
 - `news/IS_NEWS_2026-12-05-russians-living-abroad-are-being-put-back-on-the-military-register-in-absentia-after-entering-russia-a-rights-group-says.md` — Russians living abroad are being put back on the military register in absentia after entering Russia, a rights group says, suggesting border data reaches enlistment offices
 - `news/IS_NEWS_2026-12-05-us-officials-suspect-china-linked-hackers-used-an-ai-powered-tool-to-break-into-several-us-government-agencies-reuters-reports.md` — US officials suspect China-linked hackers used an AI-powered tool to break into several US government agencies, Reuters reports
@@ -1352,11 +1355,28 @@ This file joins 1338 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-06-israels-security-service-and-police-say-six-young-israelis-carried-out-paid-photography-tasks-for-iranian-intelligence-a.md` — Israel's security service and police say six young Israelis carried out paid photography tasks for Iranian intelligence, and five are indicted
 - `news/IS_NEWS_2026-12-06-taiwan-court-sentences-a-retired-police-squad-leader-to-14-months-for-abusing-his-position-to-collect-personal-data-and.md` — Taiwan court sentences a retired police squad leader to 14 months for abusing his position to collect personal data and falsely accuse a colleague
 - `news/IS_NEWS_2026-12-06-taiwanese-prosecutor-calls-for-a-separate-criminal-offence-of-transnational-repression-describing-people-photographed-at.md` — Taiwanese prosecutor calls for a separate criminal offence of transnational repression, describing people photographed at rallies and the photos sent back
+- `news/IS_NEWS_2026-12-06-taiwans-economy-ministry-says-it-is-working-with-the-us-to-stop-advanced-ai-servers-reaching-china-through-third-cou.md` — Taiwan's economy ministry says it is working with the US to stop advanced AI servers reaching China through third countries
 - `news/IS_NEWS_2026-12-06-uk-immigration-enforcement-uses-live-facial-recognition-vans-in-manchester-city-centre-to-look-for-people-facing-removal.md` — UK immigration enforcement uses live facial recognition vans in Manchester city centre to look for people facing removal, with another deployment set for 10 December
 - `news/IS_NEWS_2026-12-06-white-house-release-ambassador-name-attorney-general-name-take-president-name-s-winning-record-to-the-sunday-shows.md` — White House release: Ambassador [name], Attorney General [name] Take President [name]'s Winning Record to the Sunday Shows
+- `news/IS_NEWS_2026-12-07-a-st-petersburg-police-duty-officer-receives-a-suspended-sentence-for-taking-a-persons-data-from-a-police-database-w.md` — A St Petersburg police duty officer receives a suspended sentence for taking a person's data from a police database with a colleague's login and sending it abroad
+- `news/IS_NEWS_2026-12-07-argentine-court-sets-a-february-hearing-in-the-case-accusing-a-former-provincial-security-minister-and-five-official.md` — Argentine court sets a February hearing in the case accusing a former provincial security minister and five officials of illegally gathering data on politicians, union leaders, judges and journalists
+- `news/IS_NEWS_2026-12-07-brazilian-state-begins-installing-470-ai-cameras-with-facial-recognition-and-plate-reading-under-a-no-cost-pilot-wit.md` — Brazilian state begins installing 470 AI cameras with facial recognition and plate reading under a no-cost pilot with a private supplier
+- `news/IS_NEWS_2026-12-07-chinese-asylum-seekers-held-on-nauru-under-australias-offshore-arrangement-say-they-fear-being-sent-back-and-describ.md` — Chinese asylum seekers held on Nauru under Australia's offshore arrangement say they fear being sent back and describe embassy staff photographing them, as the island's top court overturns tribunal decisions
 - `news/IS_NEWS_2026-12-07-chinese-researchers-send-mice-fitted-with-a-wireless-under-the-skin-brain-computer-interface-into-orbit-to-record-brain.md` — Chinese researchers send mice fitted with a wireless, under-the-skin brain-computer interface into orbit to record brain activity in microgravity
+- `news/IS_NEWS_2026-12-07-dhs-release-deported-ice-removes-illegal-alien-from-jamaica-convicted-of-murder-in-new-york.md` — DHS release: DEPORTED: ICE Removes Illegal Alien from Jamaica Convicted of Murder in New York
+- `news/IS_NEWS_2026-12-07-dhs-release-dominican-alien-admitted-under-name-kills-decorated-nypd-detective-while-driving-a-semi-truck-under-the.md` — DHS release: Dominican Alien Admitted Under [name] Kills Decorated NYPD Detective While Driving a Semi-Truck Under the Influence
+- `news/IS_NEWS_2026-12-07-dhs-release-feature-article-the-shifting-threat-how-s-t-is-countering-adaptive-criminal-networks.md` — DHS release: Feature Article: The Shifting Threat - How S&T is Countering Adaptive Criminal Networks
+- `news/IS_NEWS_2026-12-07-dhs-release-ice-lodges-detainer-for-illegal-alien-charged-in-killing-of-police-chief-in-minnesota.md` — DHS release: ICE Lodges Detainer for Illegal Alien Charged in Killing of Police Chief in Minnesota
+- `news/IS_NEWS_2026-12-07-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over-the-weekend.md` — DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sex Traffickers, and Violent Assailants Over the Weekend
+- `news/IS_NEWS_2026-12-07-french-judge-extends-the-detention-of-a-young-man-accused-of-planting-a-remote-access-device-on-a-passenger-ferry-fo.md` — French judge extends the detention of a young man accused of planting a remote-access device on a passenger ferry for a foreign power, while his lawyer says the aim was extortion
+- `news/IS_NEWS_2026-12-07-israels-security-service-plans-a-third-division-to-monitor-arab-citizens-in-central-israel-and-law-enforcement-sourc.md` — Israel's security service plans a third division to monitor Arab citizens in central Israel, and law-enforcement sources question the need
+- `news/IS_NEWS_2026-12-07-philippine-rights-groups-ask-the-national-human-rights-commission-to-investigate-police-conduct-at-november-protests.md` — Philippine rights groups ask the national human rights commission to investigate police conduct at November protests, including long-range acoustic devices deployed near protest sites
+- `news/IS_NEWS_2026-12-07-russia-allows-temporary-state-control-of-private-data-centres-that-do-not-reserve-a-tenth-of-their-capacity-for-the.md` — Russia allows temporary state control of private data centres that do not reserve a tenth of their capacity for the government, capacity meant for sites kept online during internet restrictions
 - `news/IS_NEWS_2026-12-07-south-koreas-2027-police-budget-pays-specialists-to-find-hidden-location-trackers-used-to-follow-people-and-triples-smar.md` — South Korea's 2027 police budget pays specialists to find hidden location trackers used to follow people and triples smart CCTV for people at high risk from stalking
 - `news/IS_NEWS_2026-12-07-thirteen-countries-issue-a-joint-statement-at-the-un-warning-of-chinas-growing-transnational-repression-and-hong-kongs-g.md` — Thirteen countries issue a joint statement at the UN warning of China's growing transnational repression, and Hong Kong's government rejects it
+- `news/IS_NEWS_2026-12-07-turkeys-data-protection-authority-tells-universities-to-stop-using-fingerprint-and-face-recognition-for-attendance-a.md` — Turkey's data-protection authority tells universities to stop using fingerprint and face recognition for attendance and to destroy the data
+- `news/IS_NEWS_2026-12-07-white-house-release-president-name-names-decorated-green-beret-and-un-ambassador-name-as-white-house-press-secretary.md` — White House release: President [name] Names Decorated Green Beret and UN Ambassador [name] as White House Press Secretary
+- `news/IS_NEWS_2026-12-08-australian-police-charge-a-sydney-man-with-foreign-interference-alleging-he-hired-a-private-investigator-to-obtain-a.md` — Australian police charge a Sydney man with foreign interference, alleging he hired a private investigator to obtain a Hong Kong democracy activist's personal details for China's state security ministry
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1375,27 +1395,27 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1337 items, 2011-09-21 to 2026-12-07: 475 official, 343 analysis, 304 news, 186 trade press, 29 research.
-- 1337 of 1337 carry a summary so far; the rest say so.
+- 1357 items, 2011-09-21 to 2026-12-08: 484 official, 343 analysis, 315 news, 186 trade press, 29 research.
+- 1357 of 1357 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 392 |
-|  | 171 |
-| Contracts & deployments | 149 |
-| Courts & litigation | 147 |
-| Espionage & foreign agents | 115 |
-| Research & breakthroughs | 94 |
-| Technology theft & export control | 62 |
-| Transnational repression | 55 |
+| Regulation & law | 395 |
+|  | 176 |
+| Contracts & deployments | 151 |
+| Courts & litigation | 149 |
+| Espionage & foreign agents | 117 |
+| Research & breakthroughs | 95 |
+| Technology theft & export control | 64 |
+| Transnational repression | 57 |
 | Reports & statistics | 54 |
 | Murder for hire & violent plots | 25 |
 | Public health | 24 |
 | Outages & disruptions | 22 |
-| Protests | 14 |
+| Protests | 15 |
 | Global conflict | 13 |
 
 ## Fields
@@ -48163,6 +48183,78 @@ Novaya Gazeta Europe reports that a member of the Parliamentary Assembly of the 
 According to the report, the assembly's legal affairs and human rights committee has begun discussing the draft, which is expected at the January 2027 part-session. It is a draft and has not been adopted. (Summary translated from the Russian.)
 
 
+===== FILE: news/IS_NEWS_2026-12-04-fbi-release-former-u-s-national-security-advisor-name-sentenced-for-violating-the-espionage-act.md · ID: IS-NEWS-2026-12-04-FBI-RELEASE-FORMER-U-S-NATIONAL-SECURITY-ADVISOR-NAME-SENTENCED-FOR-VIOLATING-THE-ESPIONAGE-ACT =====
+
+```yaml
+id: IS-NEWS-2026-12-04-FBI-RELEASE-FORMER-U-S-NATIONAL-SECURITY-ADVISOR-NAME-SENTENCED-FOR-VIOLATING-THE-ESPIONAGE-ACT
+slug: 2026-12-04-fbi-release-former-u-s-national-security-advisor-name-sentenced-for-violating-the-espionage-act
+title: FBI release: Former U.S. National Security Advisor [name] Sentenced for Violating the Espionage Act
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: Federal Bureau of Investigation
+source_type: Official
+issuing_office: National Press Releases
+url: https://www.fbi.gov/news/press-releases/former-us-national-security-advisor-john-r-bolton-ii-sentenced-for-violating-the-espionage-act
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: United States
+stage: sentenced
+related: 
+summary_status: draft
+found_via: Sean's inbox, FBI email of 7 Dec 2026 (decision 0052); fbi.gov refused automated requests, so the summary is from the email's text and the Justice Department's release on the same sentencing (already an item, 4 Dec); title is the FBI's own, quoted, with the defendant's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# FBI release: Former U.S. National Security Advisor [name] Sentenced for Violating the Espionage Act
+
+*Federal Bureau of Investigation, 2026-12-04. Original: <https://www.fbi.gov/news/press-releases/former-us-national-security-advisor-john-r-bolton-ii-sentenced-for-violating-the-espionage-act>*
+
+The FBI said a former US national security adviser was sentenced on 4 December 2026 to six months in prison and a fine of $2.25 million for transmitting and keeping national defence information.
+
+The Justice Department's release on the same sentencing says he recorded classified material in diary entries, sent them to two family members through personal accounts, and kept copies at home, and that one of the accounts was later hacked by a cyber actor believed to be associated with Iran.
+
+
+===== FILE: news/IS_NEWS_2026-12-04-fbi-release-op-ed-the-fbis-counter-drone-training-pipeline-is-open-heres-how-agencies-can-use-it.md · ID: IS-NEWS-2026-12-04-FBI-RELEASE-OP-ED-THE-FBIS-COUNTER-DRONE-TRAINING-PIPELINE-IS-OPEN-HERES-HOW-AGENCIES-CAN-USE-IT =====
+
+```yaml
+id: IS-NEWS-2026-12-04-FBI-RELEASE-OP-ED-THE-FBIS-COUNTER-DRONE-TRAINING-PIPELINE-IS-OPEN-HERES-HOW-AGENCIES-CAN-USE-IT
+slug: 2026-12-04-fbi-release-op-ed-the-fbis-counter-drone-training-pipeline-is-open-heres-how-agencies-can-use-it
+title: FBI release: Op-Ed: The FBI’s Counter-Drone Training Pipeline Is Open. Here’s How Agencies Can Use It.
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-04
+date_precision: day
+publisher: Federal Bureau of Investigation
+source_type: Official
+issuing_office: National Press Releases
+url: https://www.fbi.gov/news/press-releases/the-fbis-counter-drone-training-pipeline-is-open-heres-how-agencies-can-use-it
+archived_url: 
+industry: 
+event: Contracts & deployments
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, FBI email of 7 Dec 2026 (decision 0052); fbi.gov refused automated requests, so the summary is from the email's text only; title is the FBI's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# FBI release: Op-Ed: The FBI’s Counter-Drone Training Pipeline Is Open. Here’s How Agencies Can Use It.
+
+*Federal Bureau of Investigation, 2026-12-04. Original: <https://www.fbi.gov/news/press-releases/the-fbis-counter-drone-training-pipeline-is-open-heres-how-agencies-can-use-it>*
+
+In an opinion piece released as a press release, the FBI said the threat from unsafe or malicious drones at stadiums, college football games and other large public events is real, and that federal, state, local, tribal and territorial agencies are making quiet progress in countering it.
+
+The piece announces that the FBI's counter-drone training pipeline is open and sets out how agencies can use it. This summary is drawn from the FBI's email, as the full page could not be opened from here.
+
+
 ===== FILE: news/IS_NEWS_2026-12-04-former-police-officer-in-australia-pleads-guilty-to-stalking-27-people-after-tracking-tags-were-found-fixed-to-womens-ca.md · ID: IS-NEWS-2026-12-04-FORMER-POLICE-OFFICER-IN-AUSTRALIA-PLEADS-GUILTY-TO-STALKING-27-PEOPLE-AFTER-TRACKING-TAGS-WERE-FOUND-FIXED-TO-WOMENS-CA =====
 
 ```yaml
@@ -48983,6 +49075,43 @@ In a public service announcement, the FBI said threat actors "have weaponized SI
 The FBI said attackers also hide instructions in emails, invoices and tickets so that an organisation's own AI tools take unauthorised actions. It recommends reducing internet-facing systems, using short-lived credentials, automating containment, and requiring a person's sign-off before AI tools that read untrusted input can make payments or change records.
 
 
+===== FILE: news/IS_NEWS_2026-12-05-finnish-public-broadcaster-finds-from-customs-data-that-russian-companies-bought-more-than-100-million-euros-of-nvid.md · ID: IS-NEWS-2026-12-05-FINNISH-PUBLIC-BROADCASTER-FINDS-FROM-CUSTOMS-DATA-THAT-RUSSIAN-COMPANIES-BOUGHT-MORE-THAN-100-MILLION-EUROS-OF-NVID =====
+
+```yaml
+id: IS-NEWS-2026-12-05-FINNISH-PUBLIC-BROADCASTER-FINDS-FROM-CUSTOMS-DATA-THAT-RUSSIAN-COMPANIES-BOUGHT-MORE-THAN-100-MILLION-EUROS-OF-NVID
+slug: 2026-12-05-finnish-public-broadcaster-finds-from-customs-data-that-russian-companies-bought-more-than-100-million-euros-of-nvid
+title: Finnish public broadcaster finds from customs data that Russian companies bought more than 100 million euros of Nvidia products through over 300 intermediaries
+title_original: Расследование MOT: компоненты Nvidia попадают в Россию несмотря на санкции – в том числе из Финляндии
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-05
+date_precision: day
+publisher: Yle Novosti
+source_type: News
+issuing_office: 
+url: https://yle.fi/a/74-20260769
+archived_url: 
+industry: Artificial intelligence
+event: Technology theft & export control
+country: Russia
+stage: 
+related: 
+summary_status: draft
+found_via: Leftover from the 7 Dec run, verified 8 Dec 2026; Yle's Russian-language service, read from the original; also reported by Ukrinform; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Finnish public broadcaster finds from customs data that Russian companies bought more than 100 million euros of Nvidia products through over 300 intermediaries
+
+*Yle Novosti, 2026-12-05. Original, in Russian: <https://yle.fi/a/74-20260769>. Title translated from the Russian.*
+
+Yle's investigative programme MOT reports, from customs data, that Russian companies bought more than 100 million euros of Nvidia products after February 2022, most of them on EU or US sanctions lists when exported.
+
+According to Yle, more than 300 companies made the deliveries, from countries including the United Arab Emirates, Thailand, Serbia and especially China, and two Finnish firms appear among them; one owner told MOT the goods were lawfully cleared. The article carries no statement from Nvidia. (Summary translated from the Russian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-05-head-of-the-uks-foreign-intelligence-service-says-ai-will-scale-personalised-manipulation-in-russian-cognitive-warfare-a.md · ID: IS-NEWS-2026-12-05-HEAD-OF-THE-UKS-FOREIGN-INTELLIGENCE-SERVICE-SAYS-AI-WILL-SCALE-PERSONALISED-MANIPULATION-IN-RUSSIAN-COGNITIVE-WARFARE-A =====
 
 ```yaml
@@ -49346,6 +49475,41 @@ CNA reports that a Taiwanese prosecutor told a national-security forum that assa
 According to CNA, he said ordinary people may be threatened or watched for attending rallies or speaking out, including being photographed and having the photos sent back, and that those who help include gangs and private investigators. He did not cite a specific case. (Summary translated from the Chinese.)
 
 
+===== FILE: news/IS_NEWS_2026-12-06-taiwans-economy-ministry-says-it-is-working-with-the-us-to-stop-advanced-ai-servers-reaching-china-through-third-cou.md · ID: IS-NEWS-2026-12-06-TAIWANS-ECONOMY-MINISTRY-SAYS-IT-IS-WORKING-WITH-THE-US-TO-STOP-ADVANCED-AI-SERVERS-REACHING-CHINA-THROUGH-THIRD-COU =====
+
+```yaml
+id: IS-NEWS-2026-12-06-TAIWANS-ECONOMY-MINISTRY-SAYS-IT-IS-WORKING-WITH-THE-US-TO-STOP-ADVANCED-AI-SERVERS-REACHING-CHINA-THROUGH-THIRD-COU
+slug: 2026-12-06-taiwans-economy-ministry-says-it-is-working-with-the-us-to-stop-advanced-ai-servers-reaching-china-through-third-cou
+title: Taiwan's economy ministry says it is working with the US to stop advanced AI servers reaching China through third countries
+collection: news
+doc_type: news-item
+date: 2026-12-06
+date_precision: day
+publisher: Taipei Times (Bloomberg)
+source_type: News
+issuing_office: 
+url: https://taipeitimes.com/News/front/archives/2026/12/06/2003868960
+archived_url: 
+industry: Artificial intelligence
+event: Technology theft & export control
+country: Taiwan
+stage: 
+related: 
+summary_status: draft
+found_via: Leftover from the 7 Dec run, verified 8 Dec 2026; Bloomberg report published by the Taipei Times, read from the original; the Reuters version could not be found
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Taiwan's economy ministry says it is working with the US to stop advanced AI servers reaching China through third countries
+
+*Taipei Times (Bloomberg), 2026-12-06. Original: <https://taipeitimes.com/News/front/archives/2026/12/06/2003868960>*
+
+The Taipei Times, publishing Bloomberg, reports that Taiwan's Ministry of Economic Affairs said it is working with the United States to stop suspected prohibited shipments of advanced AI servers to China through third countries, and is helping local investigations.
+
+According to the report, the ministry is considering wider export controls on advanced chips, and Nvidia said in a regulatory filing that it is "re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules".
+
+
 ===== FILE: news/IS_NEWS_2026-12-06-uk-immigration-enforcement-uses-live-facial-recognition-vans-in-manchester-city-centre-to-look-for-people-facing-removal.md · ID: IS-NEWS-2026-12-06-UK-IMMIGRATION-ENFORCEMENT-USES-LIVE-FACIAL-RECOGNITION-VANS-IN-MANCHESTER-CITY-CENTRE-TO-LOOK-FOR-PEOPLE-FACING-REMOVAL =====
 
 ```yaml
@@ -49417,6 +49581,156 @@ The White House said the UN ambassador and the Attorney General appeared on Sund
 The White House said the Attorney General called chip smuggling to China a national security concern, said 17 people have been charged with violating export laws, and said other companies and people are under investigation. Those charged are presumed innocent unless proven guilty.
 
 
+===== FILE: news/IS_NEWS_2026-12-07-a-st-petersburg-police-duty-officer-receives-a-suspended-sentence-for-taking-a-persons-data-from-a-police-database-w.md · ID: IS-NEWS-2026-12-07-A-ST-PETERSBURG-POLICE-DUTY-OFFICER-RECEIVES-A-SUSPENDED-SENTENCE-FOR-TAKING-A-PERSONS-DATA-FROM-A-POLICE-DATABASE-W =====
+
+```yaml
+id: IS-NEWS-2026-12-07-A-ST-PETERSBURG-POLICE-DUTY-OFFICER-RECEIVES-A-SUSPENDED-SENTENCE-FOR-TAKING-A-PERSONS-DATA-FROM-A-POLICE-DATABASE-W
+slug: 2026-12-07-a-st-petersburg-police-duty-officer-receives-a-suspended-sentence-for-taking-a-persons-data-from-a-police-database-w
+title: A St Petersburg police duty officer receives a suspended sentence for taking a person's data from a police database with a colleague's login and sending it abroad
+title_original: Полицейскому из Петербурга дали условный срок по обвинению в передаче персональных данных по просьбе гражданина Украины
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Novaya Gazeta Europe
+source_type: News
+issuing_office: 
+url: https://novayagazeta.eu/articles/2026/12/07/politseiskomu-iz-peterburga-dali-uslovnyi-srok-po-obvineniiu-v-peredache-personalnykh-dannykh-po-prosbe-grazhdanina-ukrainy-news
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Russia
+stage: sentenced
+related: 
+summary_status: draft
+found_via: Russian-language search, 8 Dec 2026; Novaya Gazeta Europe (independent outlet in exile) citing a court-news channel; read from the original; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# A St Petersburg police duty officer receives a suspended sentence for taking a person's data from a police database with a colleague's login and sending it abroad
+
+*Novaya Gazeta Europe, 2026-12-07. Original, in Russian: <https://novayagazeta.eu/articles/2026/12/07/politseiskomu-iz-peterburga-dali-uslovnyi-srok-po-obvineniiu-v-peredache-personalnykh-dannykh-po-prosbe-grazhdanina-ukrainy-news>. Title translated from the Russian.*
+
+Novaya Gazeta Europe reports, citing a court-news channel, that a district court in St Petersburg convicted a former police duty officer of abuse of office and violation of privacy, and sentenced him to three years suspended with a 4.5-year ban on police work.
+
+According to investigators, in March 2023 he used a colleague's login without the colleague knowing to pull a person's details from the department's electronic records, photographed the screen and sent it by messenger to a Ukrainian national on Russia's financial-monitoring list. The paper reports that he admitted guilt. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-argentine-court-sets-a-february-hearing-in-the-case-accusing-a-former-provincial-security-minister-and-five-official.md · ID: IS-NEWS-2026-12-07-ARGENTINE-COURT-SETS-A-FEBRUARY-HEARING-IN-THE-CASE-ACCUSING-A-FORMER-PROVINCIAL-SECURITY-MINISTER-AND-FIVE-OFFICIAL =====
+
+```yaml
+id: IS-NEWS-2026-12-07-ARGENTINE-COURT-SETS-A-FEBRUARY-HEARING-IN-THE-CASE-ACCUSING-A-FORMER-PROVINCIAL-SECURITY-MINISTER-AND-FIVE-OFFICIAL
+slug: 2026-12-07-argentine-court-sets-a-february-hearing-in-the-case-accusing-a-former-provincial-security-minister-and-five-official
+title: Argentine court sets a February hearing in the case accusing a former provincial security minister and five officials of illegally gathering data on politicians, union leaders, judges and journalists
+title_original: Causa espionaje ilegal: fijaron fecha para la audiencia preliminar contra el exministro [name] en Santa Fe
+title_language: Spanish
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Mirador Provincial
+source_type: News
+issuing_office: 
+url: https://www.miradorprovincial.com/2026/12/07/causa-espionaje-ilegal-fijaron-fecha-para-la-audiencia-preliminar-contra-el-exministro-marcelo-sain-en-santa-fe/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Courts & litigation
+country: Argentina
+stage: charged
+related: 
+summary_status: draft
+found_via: Spanish-language search, 8 Dec 2026; read from the original; title translated; the former minister is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Argentine court sets a February hearing in the case accusing a former provincial security minister and five officials of illegally gathering data on politicians, union leaders, judges and journalists
+
+*Mirador Provincial, 2026-12-07. Original, in Spanish: <https://www.miradorprovincial.com/2026/12/07/causa-espionaje-ilegal-fijaron-fecha-para-la-audiencia-preliminar-contra-el-exministro-marcelo-sain-en-santa-fe/>. Title translated from the Spanish.*
+
+Mirador Provincial reports that the judicial office in Santa Fe, Argentina, has set the preliminary hearing for 17, 18, 24 and 25 February 2027, to decide which charges and evidence go to an oral trial for a former provincial security minister and five former officials.
+
+According to the report, prosecutors allege that from December 2019 to November 2021 two state bodies used restricted databases to compile personal, financial, family, migration and political information on politicians, union leaders, judicial officials, police, lawyers, business people and journalists, "sin justificación legal". The charges include illicit association, abuse of authority and violation of the national intelligence law.
+
+The defendants are presumed innocent unless proven guilty. (Summary translated from the Spanish.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-brazilian-state-begins-installing-470-ai-cameras-with-facial-recognition-and-plate-reading-under-a-no-cost-pilot-wit.md · ID: IS-NEWS-2026-12-07-BRAZILIAN-STATE-BEGINS-INSTALLING-470-AI-CAMERAS-WITH-FACIAL-RECOGNITION-AND-PLATE-READING-UNDER-A-NO-COST-PILOT-WIT =====
+
+```yaml
+id: IS-NEWS-2026-12-07-BRAZILIAN-STATE-BEGINS-INSTALLING-470-AI-CAMERAS-WITH-FACIAL-RECOGNITION-AND-PLATE-READING-UNDER-A-NO-COST-PILOT-WIT
+slug: 2026-12-07-brazilian-state-begins-installing-470-ai-cameras-with-facial-recognition-and-plate-reading-under-a-no-cost-pilot-wit
+title: Brazilian state begins installing 470 AI cameras with facial recognition and plate reading under a no-cost pilot with a private supplier
+title_original: IA reforça combate ao crime em MS com instalação de 470 câmeras
+title_language: Portuguese
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Dourados News
+source_type: News
+issuing_office: 
+url: https://www.douradosnews.com.br/noticias/politica/2026/12/07/ia-reforca-combate-ao-crime-em-ms-com-instalacao-de-470-cameras.html
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Contracts & deployments
+country: Brazil
+stage: 
+related: 
+summary_status: draft
+found_via: Portuguese-language search, 8 Dec 2026; read from the original; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Brazilian state begins installing 470 AI cameras with facial recognition and plate reading under a no-cost pilot with a private supplier
+
+*Dourados News, 2026-12-07. Original, in Portuguese: <https://www.douradosnews.com.br/noticias/politica/2026/12/07/ia-reforca-combate-ao-crime-em-ms-com-instalacao-de-470-cameras.html>. Title translated from the Portuguese.*
+
+Dourados News reports that the security secretariat of Mato Grosso do Sul, Brazil, began installing 470 cameras on 7 December in Campo Grande, Dourados and along the border with Paraguay and Bolivia, with facial recognition to find people with open warrants and plate checks against police databases.
+
+According to the report, the supplier provides the equipment and platform free during a pilot under an agreement signed in August; no contract value or data-retention period is given. The state says queries are logged and auditable and that the supplier will not collect or reuse data, and an official called the system a support tool that does not replace police judgement. (Summary translated from the Portuguese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-chinese-asylum-seekers-held-on-nauru-under-australias-offshore-arrangement-say-they-fear-being-sent-back-and-describ.md · ID: IS-NEWS-2026-12-07-CHINESE-ASYLUM-SEEKERS-HELD-ON-NAURU-UNDER-AUSTRALIAS-OFFSHORE-ARRANGEMENT-SAY-THEY-FEAR-BEING-SENT-BACK-AND-DESCRIB =====
+
+```yaml
+id: IS-NEWS-2026-12-07-CHINESE-ASYLUM-SEEKERS-HELD-ON-NAURU-UNDER-AUSTRALIAS-OFFSHORE-ARRANGEMENT-SAY-THEY-FEAR-BEING-SENT-BACK-AND-DESCRIB
+slug: 2026-12-07-chinese-asylum-seekers-held-on-nauru-under-australias-offshore-arrangement-say-they-fear-being-sent-back-and-describ
+title: Chinese asylum seekers held on Nauru under Australia's offshore arrangement say they fear being sent back and describe embassy staff photographing them, as the island's top court overturns tribunal decisions
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Hong Kong Free Press (AFP)
+source_type: News
+issuing_office: 
+url: https://hongkongfp.com/2026/12/07/chinese-asylum-seekers-fear-forced-return-by-beijings-pacific-island-friend/
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Nauru
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 8 Dec 2026; AFP report published by Hong Kong Free Press, read from the original
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Chinese asylum seekers held on Nauru under Australia's offshore arrangement say they fear being sent back and describe embassy staff photographing them, as the island's top court overturns tribunal decisions
+
+*Hong Kong Free Press (AFP), 2026-12-07. Original: <https://hongkongfp.com/2026/12/07/chinese-asylum-seekers-fear-forced-return-by-beijings-pacific-island-friend/>*
+
+AFP reports that at least four Chinese asylum seekers on Nauru appealed rejected claims in court between May and November, and that Nauru's Supreme Court sent two cases back, finding officials wrong to say one applicant's posts against the government would not reach Chinese authorities.
+
+According to AFP, applicants said Chinese embassy staff photographed asylum seekers on the island, and one said Chinese police messaged him asking when he would return. AFP also reports that a law passed last month lets officials take biometric data "using reasonable force" from people due to be returned.
+
+Australia's Home Affairs department told AFP it does not remove people to places where they face serious harm; Nauru's government and China's embassy did not respond.
+
+
 ===== FILE: news/IS_NEWS_2026-12-07-chinese-researchers-send-mice-fitted-with-a-wireless-under-the-skin-brain-computer-interface-into-orbit-to-record-brain.md · ID: IS-NEWS-2026-12-07-CHINESE-RESEARCHERS-SEND-MICE-FITTED-WITH-A-WIRELESS-UNDER-THE-SKIN-BRAIN-COMPUTER-INTERFACE-INTO-ORBIT-TO-RECORD-BRAIN =====
 
 ```yaml
@@ -49450,6 +49764,332 @@ disclaimer: meta/IS_META_terms.md
 UA.NEWS, citing the South China Morning Post, reports that four mice were launched from the Jiuquan launch centre, two of them fitted with a minimally invasive wireless brain-computer interface placed under the skin that records 32 channels of brain activity and charges wirelessly.
 
 According to the report, the researchers want to study how microgravity affects sleep rhythms and brain activity linked to emotional stress, and the capsule was developed by a Chinese university with a private company. The report calls it the first experiment to record animal brain activity wirelessly in space.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-dhs-release-deported-ice-removes-illegal-alien-from-jamaica-convicted-of-murder-in-new-york.md · ID: IS-NEWS-2026-12-07-DHS-RELEASE-DEPORTED-ICE-REMOVES-ILLEGAL-ALIEN-FROM-JAMAICA-CONVICTED-OF-MURDER-IN-NEW-YORK =====
+
+```yaml
+id: IS-NEWS-2026-12-07-DHS-RELEASE-DEPORTED-ICE-REMOVES-ILLEGAL-ALIEN-FROM-JAMAICA-CONVICTED-OF-MURDER-IN-NEW-YORK
+slug: 2026-12-07-dhs-release-deported-ice-removes-illegal-alien-from-jamaica-convicted-of-murder-in-new-york
+title: DHS release: DEPORTED: ICE Removes Illegal Alien from Jamaica Convicted of Murder in New York
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-07
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/07/deported-ice-removes-illegal-alien-jamaica-convicted-murder-new-york
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 7 Dec 2026 (decision 0052); summary from the email text; the dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: DEPORTED: ICE Removes Illegal Alien from Jamaica Convicted of Murder in New York
+
+*U.S. Department of Homeland Security, 2026-12-07. Original: <https://www.dhs.gov/news/2026/12/07/deported-ice-removes-illegal-alien-jamaica-convicted-murder-new-york>*
+
+DHS said ICE deported a man to Jamaica on 19 November after arresting him on 27 October on his release from a New York prison, where he had served a sentence of 25 years to life for murder and related offences from 1994.
+
+DHS said he had been removed from the United States twice before, in 1989 and 1991, and received a final order of removal in 2002. The description is the department's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-dhs-release-dominican-alien-admitted-under-name-kills-decorated-nypd-detective-while-driving-a-semi-truck-under-the.md · ID: IS-NEWS-2026-12-07-DHS-RELEASE-DOMINICAN-ALIEN-ADMITTED-UNDER-NAME-KILLS-DECORATED-NYPD-DETECTIVE-WHILE-DRIVING-A-SEMI-TRUCK-UNDER-THE =====
+
+```yaml
+id: IS-NEWS-2026-12-07-DHS-RELEASE-DOMINICAN-ALIEN-ADMITTED-UNDER-NAME-KILLS-DECORATED-NYPD-DETECTIVE-WHILE-DRIVING-A-SEMI-TRUCK-UNDER-THE
+slug: 2026-12-07-dhs-release-dominican-alien-admitted-under-name-kills-decorated-nypd-detective-while-driving-a-semi-truck-under-the
+title: DHS release: Dominican Alien Admitted Under [name] Kills Decorated NYPD Detective While Driving a Semi-Truck Under the Influence
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-07
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/07/dominican-alien-admitted-under-obama-kills-decorated-nypd-detective-while-driving
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: charged
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 7 Dec 2026 (decision 0052); summary from the email text; the dhs.gov press-release listing gives the web version; title is the department's own, quoted, with a former President's name replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: Dominican Alien Admitted Under [name] Kills Decorated NYPD Detective While Driving a Semi-Truck Under the Influence
+
+*U.S. Department of Homeland Security, 2026-12-07. Original: <https://www.dhs.gov/news/2026/12/07/dominican-alien-admitted-under-obama-kills-decorated-nypd-detective-while-driving>*
+
+DHS said an off-duty New York Police Department detective was killed on 2 December when his car struck the side of a semi-truck that was backing into a parking lot on Long Island. DHS said Suffolk County police arrested the truck's driver, a lawful permanent resident from the Dominican Republic, and charged him with driving while impaired by drugs.
+
+DHS said ICE is monitoring the case and will seek his deportation on conviction or release. The characterisations in the release are the department's own; the driver is charged, not convicted, and is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-dhs-release-feature-article-the-shifting-threat-how-s-t-is-countering-adaptive-criminal-networks.md · ID: IS-NEWS-2026-12-07-DHS-RELEASE-FEATURE-ARTICLE-THE-SHIFTING-THREAT-HOW-S-T-IS-COUNTERING-ADAPTIVE-CRIMINAL-NETWORKS =====
+
+```yaml
+id: IS-NEWS-2026-12-07-DHS-RELEASE-FEATURE-ARTICLE-THE-SHIFTING-THREAT-HOW-S-T-IS-COUNTERING-ADAPTIVE-CRIMINAL-NETWORKS
+slug: 2026-12-07-dhs-release-feature-article-the-shifting-threat-how-s-t-is-countering-adaptive-criminal-networks
+title: DHS release: Feature Article: The Shifting Threat - How S&T is Countering Adaptive Criminal Networks
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-07
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Science and Technology Directorate
+url: https://www.dhs.gov/science-and-technology/news/2026/12/07/feature-article-shifting-threat-how-st-countering-adaptive-criminal-networks
+archived_url: 
+industry: 
+event: Research & breakthroughs
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS Science and Technology email of 7 Dec 2026 (decision 0052); summary from the email's text, which links the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: Feature Article: The Shifting Threat - How S&T is Countering Adaptive Criminal Networks
+
+*U.S. Department of Homeland Security, 2026-12-07. Original: <https://www.dhs.gov/science-and-technology/news/2026/12/07/feature-article-shifting-threat-how-st-countering-adaptive-criminal-networks>*
+
+DHS's Science and Technology Directorate said research it sponsored with a university Center of Excellence on counterterrorism studies the motives and methods of groups the US designates as Foreign Terrorist Organizations, particularly drug cartels. It describes them as adaptive, entrepreneurial networks built into supply chains rather than rigid hierarchies.
+
+According to the directorate, the researchers asked what is known about these organizations, how they differ from terrorist groups, and which countermeasures work, and concluded that efforts should focus on the systems that let them flourish. The release says fieldwork took place in border regions of Texas and Arizona.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-dhs-release-ice-lodges-detainer-for-illegal-alien-charged-in-killing-of-police-chief-in-minnesota.md · ID: IS-NEWS-2026-12-07-DHS-RELEASE-ICE-LODGES-DETAINER-FOR-ILLEGAL-ALIEN-CHARGED-IN-KILLING-OF-POLICE-CHIEF-IN-MINNESOTA =====
+
+```yaml
+id: IS-NEWS-2026-12-07-DHS-RELEASE-ICE-LODGES-DETAINER-FOR-ILLEGAL-ALIEN-CHARGED-IN-KILLING-OF-POLICE-CHIEF-IN-MINNESOTA
+slug: 2026-12-07-dhs-release-ice-lodges-detainer-for-illegal-alien-charged-in-killing-of-police-chief-in-minnesota
+title: DHS release: ICE Lodges Detainer for Illegal Alien Charged in Killing of Police Chief in Minnesota
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-07
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/07/ice-lodges-detainer-illegal-alien-charged-killing-police-chief-minnesota
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: charged
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 7 Dec 2026 (decision 0052); summary from the email text; the dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: ICE Lodges Detainer for Illegal Alien Charged in Killing of Police Chief in Minnesota
+
+*U.S. Department of Homeland Security, 2026-12-07. Original: <https://www.dhs.gov/news/2026/12/07/ice-lodges-detainer-illegal-alien-charged-killing-police-chief-minnesota>*
+
+DHS said ICE lodged an immigration detainer on 7 December with the Hennepin County Jail for a man from Mexico charged with shooting and killing an off-duty police chief in South Minneapolis on 4 December. Citing local reporting, DHS said the chief had confronted someone trying to break into a vehicle, and that Minneapolis police arrested the suspect later that day.
+
+DHS said it is asking county officials to hand the man over for removal. The description of him is DHS's own; he is charged, not convicted, and is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over-the-weekend.md · ID: IS-NEWS-2026-12-07-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-PEDOPHILES-SEX-TRAFFICKERS-AND-VIOLENT-ASSAILANTS-OVER-THE-WEEKEND =====
+
+```yaml
+id: IS-NEWS-2026-12-07-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-PEDOPHILES-SEX-TRAFFICKERS-AND-VIOLENT-ASSAILANTS-OVER-THE-WEEKEND
+slug: 2026-12-07-dhs-release-worst-of-the-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over-the-weekend
+title: DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sex Traffickers, and Violent Assailants Over the Weekend
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-07
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news/2026/12/07/worst-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: Sean's inbox, DHS email of 7 Dec 2026 (decision 0052); summary from the email text; the dhs.gov press-release listing gives the web version; title is the department's own, quoted
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# DHS release: WORST OF THE WORST: ICE Arrests Pedophiles, Sex Traffickers, and Violent Assailants Over the Weekend
+
+*U.S. Department of Homeland Security, 2026-12-07. Original: <https://www.dhs.gov/news/2026/12/07/worst-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over>*
+
+DHS listed 15 people ICE arrested over the weekend of 5 and 6 December 2026, from Honduras, Mexico, Guatemala, El Salvador, Venezuela, Colombia, Haiti, Vietnam and the Federated States of Micronesia. DHS said their prior convictions include child sexual offences, sex trafficking, assault, carjacking and drug trafficking, in states from Virginia to California.
+
+The descriptions are DHS's own; anyone facing a new charge is presumed innocent unless proven guilty in court.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-french-judge-extends-the-detention-of-a-young-man-accused-of-planting-a-remote-access-device-on-a-passenger-ferry-fo.md · ID: IS-NEWS-2026-12-07-FRENCH-JUDGE-EXTENDS-THE-DETENTION-OF-A-YOUNG-MAN-ACCUSED-OF-PLANTING-A-REMOTE-ACCESS-DEVICE-ON-A-PASSENGER-FERRY-FO =====
+
+```yaml
+id: IS-NEWS-2026-12-07-FRENCH-JUDGE-EXTENDS-THE-DETENTION-OF-A-YOUNG-MAN-ACCUSED-OF-PLANTING-A-REMOTE-ACCESS-DEVICE-ON-A-PASSENGER-FERRY-FO
+slug: 2026-12-07-french-judge-extends-the-detention-of-a-young-man-accused-of-planting-a-remote-access-device-on-a-passenger-ferry-fo
+title: French judge extends the detention of a young man accused of planting a remote-access device on a passenger ferry for a foreign power, while his lawyer says the aim was extortion
+title_original: Détention prolongée d'un Letton pour le boîtier espion sur un ferry
+title_language: French
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Boursorama (AFP)
+source_type: News
+issuing_office: 
+url: https://www.boursorama.com/actualite-economique/actualites/detention-prolongee-d-un-letton-pour-le-boitier-espion-sur-un-ferry-b6011d630595924f358704b5668f7e93
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: France
+stage: charged
+related: 
+summary_status: draft
+found_via: French-language search, 8 Dec 2026; AFP report published by Boursorama, read from the original; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# French judge extends the detention of a young man accused of planting a remote-access device on a passenger ferry for a foreign power, while his lawyer says the aim was extortion
+
+*Boursorama (AFP), 2026-12-07. Original, in French: <https://www.boursorama.com/actualite-economique/actualites/detention-prolongee-d-un-letton-pour-le-boitier-espion-sur-un-ferry-b6011d630595924f358704b5668f7e93>. Title translated from the French.*
+
+AFP reports that a judge at the Paris court extended the provisional detention of a 22-year-old Latvian national under formal investigation for an organised attack on a computer system "dans le but de servir les intérêts d'une puissance étrangère", over a device found about a year ago on an Italian ferry bound for Sète.
+
+According to AFP, the device could carry remote-access software able to take control of systems at a distance, and France's domestic intelligence service leads the investigation. AFP reports that he admits installing the device at another man's request but denies any foreign interference, and his lawyer says the aim was to extort the shipping company. He is presumed innocent. (Summary translated from the French.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-israels-security-service-plans-a-third-division-to-monitor-arab-citizens-in-central-israel-and-law-enforcement-sourc.md · ID: IS-NEWS-2026-12-07-ISRAELS-SECURITY-SERVICE-PLANS-A-THIRD-DIVISION-TO-MONITOR-ARAB-CITIZENS-IN-CENTRAL-ISRAEL-AND-LAW-ENFORCEMENT-SOURC =====
+
+```yaml
+id: IS-NEWS-2026-12-07-ISRAELS-SECURITY-SERVICE-PLANS-A-THIRD-DIVISION-TO-MONITOR-ARAB-CITIZENS-IN-CENTRAL-ISRAEL-AND-LAW-ENFORCEMENT-SOURC
+slug: 2026-12-07-israels-security-service-plans-a-third-division-to-monitor-arab-citizens-in-central-israel-and-law-enforcement-sourc
+title: Israel's security service plans a third division to monitor Arab citizens in central Israel, and law-enforcement sources question the need
+title_original: [name] מקדם הקמת חטיבה שלישית בשב"כ למעקב אחר ערביי ישראל
+title_language: Hebrew
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Haaretz
+source_type: News
+issuing_office: 
+url: https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.premium/000001a2-4c68-dee8-a5be-ecec0cef0000
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Israel
+stage: 
+related: 
+summary_status: draft
+found_via: Hebrew-language search, 8 Dec 2026; read from the original, which is paywalled, so only the free opening was summarised; title translated; the service head is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Israel's security service plans a third division to monitor Arab citizens in central Israel, and law-enforcement sources question the need
+
+*Haaretz, 2026-12-07. Original, in Hebrew: <https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.premium/000001a2-4c68-dee8-a5be-ecec0cef0000>. Title translated from the Hebrew.*
+
+Haaretz reports that the head and deputy head of Israel's Shin Bet security service decided to set up a third division focused on Arab citizens in central Israel, alongside the existing southern and northern divisions of the unit that handles terrorism inside Israel.
+
+According to the paper, sources say the intelligence picture does not justify the expansion, and a senior law-enforcement official is quoted as saying the head sees Arab citizens as "a threat". The Shin Bet told Haaretz that all its divisions work in line with their purpose under the law. Only the free part of the article was read. (Summary translated from the Hebrew.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-philippine-rights-groups-ask-the-national-human-rights-commission-to-investigate-police-conduct-at-november-protests.md · ID: IS-NEWS-2026-12-07-PHILIPPINE-RIGHTS-GROUPS-ASK-THE-NATIONAL-HUMAN-RIGHTS-COMMISSION-TO-INVESTIGATE-POLICE-CONDUCT-AT-NOVEMBER-PROTESTS =====
+
+```yaml
+id: IS-NEWS-2026-12-07-PHILIPPINE-RIGHTS-GROUPS-ASK-THE-NATIONAL-HUMAN-RIGHTS-COMMISSION-TO-INVESTIGATE-POLICE-CONDUCT-AT-NOVEMBER-PROTESTS
+slug: 2026-12-07-philippine-rights-groups-ask-the-national-human-rights-commission-to-investigate-police-conduct-at-november-protests
+title: Philippine rights groups ask the national human rights commission to investigate police conduct at November protests, including long-range acoustic devices deployed near protest sites
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Karapatan
+source_type: News
+issuing_office: 
+url: https://karapatan.org/5691
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Protests
+country: Philippines
+stage: 
+related: 
+summary_status: draft
+found_via: English-language search, 8 Dec 2026 (acknowledgement watch); the rights alliance's own release, read from the original; no independent news report of the letter was found, so every claim is credited to the groups
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Philippine rights groups ask the national human rights commission to investigate police conduct at November protests, including long-range acoustic devices deployed near protest sites
+
+*Karapatan, 2026-12-07. Original: <https://karapatan.org/5691>*
+
+Karapatan, a Philippine rights alliance, says it wrote to the Commission on Human Rights on 7 December with other groups and people who say police harmed them, asking for an independent investigation of police conduct at November protests ahead of the 48th ASEAN Summit.
+
+The groups cite "the deployment of Long-Range Acoustic Devices (LRADs) near protest sites and a peasant camp", which they say "raised concerns over potentially harmful crowd-control measures", and ask the commission to examine its legal basis and health effects. The letter gives no dates, units or documented effects for the devices, and no police response is included.
+
+The groups also say 237 delegates were arrested in Muntinlupa on 15 November and held for more than 70 hours before a prosecutor ordered their release. These are the groups' accounts and have not been tested by the commission.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-russia-allows-temporary-state-control-of-private-data-centres-that-do-not-reserve-a-tenth-of-their-capacity-for-the.md · ID: IS-NEWS-2026-12-07-RUSSIA-ALLOWS-TEMPORARY-STATE-CONTROL-OF-PRIVATE-DATA-CENTRES-THAT-DO-NOT-RESERVE-A-TENTH-OF-THEIR-CAPACITY-FOR-THE =====
+
+```yaml
+id: IS-NEWS-2026-12-07-RUSSIA-ALLOWS-TEMPORARY-STATE-CONTROL-OF-PRIVATE-DATA-CENTRES-THAT-DO-NOT-RESERVE-A-TENTH-OF-THEIR-CAPACITY-FOR-THE
+slug: 2026-12-07-russia-allows-temporary-state-control-of-private-data-centres-that-do-not-reserve-a-tenth-of-their-capacity-for-the
+title: Russia allows temporary state control of private data centres that do not reserve a tenth of their capacity for the government, capacity meant for sites kept online during internet restrictions
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: Meduza
+source_type: News
+issuing_office: 
+url: https://meduza.io/en/news/2026/12/07/putin-clears-the-way-for-state-takeovers-of-noncompliant-data-centers
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Russia
+stage: 
+related: 
+summary_status: draft
+found_via: Russian-language search, 8 Dec 2026; Meduza (independent outlet in exile), English edition, read from the original; also reported by Mediazona
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Russia allows temporary state control of private data centres that do not reserve a tenth of their capacity for the government, capacity meant for sites kept online during internet restrictions
+
+*Meduza, 2026-12-07. Original: <https://meduza.io/en/news/2026/12/07/putin-clears-the-way-for-state-takeovers-of-noncompliant-data-centers>*
+
+Meduza reports that a presidential decree published on 7 December on Russia's official legal portal allows temporary state management of data centres that do not set aside 10% of their capacity for government use, a requirement set by a decree of 2 November.
+
+Citing the business daily Vedomosti, Meduza reports that the digital development minister told operators the reserve is meant to support "whitelists", the sites kept reachable when mobile internet access is restricted. Meduza notes that temporary state management has often come before nationalisation in Russia.
 
 
 ===== FILE: news/IS_NEWS_2026-12-07-south-koreas-2027-police-budget-pays-specialists-to-find-hidden-location-trackers-used-to-follow-people-and-triples-smar.md · ID: IS-NEWS-2026-12-07-SOUTH-KOREAS-2027-POLICE-BUDGET-PAYS-SPECIALISTS-TO-FIND-HIDDEN-LOCATION-TRACKERS-USED-TO-FOLLOW-PEOPLE-AND-TRIPLES-SMAR =====
@@ -49522,6 +50162,116 @@ disclaimer: meta/IS_META_terms.md
 ANI, published by The Tribune, reports that the US Mission to the United Nations issued a joint statement on behalf of the United States and 12 other countries warning of China's "growing use of transnational repression". According to ANI, the statement criticised arrest warrants and bounties issued by Hong Kong against people overseas, and said the extraterritorial provisions of China's new Ethnic Unity and Progress Promotion Law "risk intimidating diaspora communities".
 
 ANI reports that China's UN mission called the statement "politically motivated disinformation". In a release on 6 December, the Hong Kong government said it "strongly condemns" the statement and called it untrue and biased.
+
+
+===== FILE: news/IS_NEWS_2026-12-07-turkeys-data-protection-authority-tells-universities-to-stop-using-fingerprint-and-face-recognition-for-attendance-a.md · ID: IS-NEWS-2026-12-07-TURKEYS-DATA-PROTECTION-AUTHORITY-TELLS-UNIVERSITIES-TO-STOP-USING-FINGERPRINT-AND-FACE-RECOGNITION-FOR-ATTENDANCE-A =====
+
+```yaml
+id: IS-NEWS-2026-12-07-TURKEYS-DATA-PROTECTION-AUTHORITY-TELLS-UNIVERSITIES-TO-STOP-USING-FINGERPRINT-AND-FACE-RECOGNITION-FOR-ATTENDANCE-A
+slug: 2026-12-07-turkeys-data-protection-authority-tells-universities-to-stop-using-fingerprint-and-face-recognition-for-attendance-a
+title: Turkey's data-protection authority tells universities to stop using fingerprint and face recognition for attendance and to destroy the data
+title_original: KVKK'den üniversitelere biyometrik veri uyarısı: Parmak izi ve yüz tanıma uygulamaları sonlandırılmalı
+title_language: Turkish
+collection: news
+doc_type: news-item
+date: 2026-12-07
+date_precision: day
+publisher: BirGün
+source_type: News
+issuing_office: 
+url: https://www.birgun.net/haber/kvkk-den-universitelere-biyometrik-veri-uyarisi-parmak-izi-ve-yuz-tanima-uygulamalari-sonlandirilmali-750527
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Turkey
+stage: 
+related: 
+summary_status: draft
+found_via: Turkish-language search, 8 Dec 2026; BirGün reporting Anadolu Agency (state media); read from the original; the authority's own statement was not opened; title translated
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Turkey's data-protection authority tells universities to stop using fingerprint and face recognition for attendance and to destroy the data
+
+*BirGün, 2026-12-07. Original, in Turkish: <https://www.birgun.net/haber/kvkk-den-universitelere-biyometrik-veri-uyarisi-parmak-izi-ve-yuz-tanima-uygulamalari-sonlandirilmali-750527>. Title translated from the Turkish.*
+
+BirGün, reporting the state news agency Anadolu, says Turkey's Personal Data Protection Authority found after complaints that some universities use fingerprint and face recognition for attendance and for entry to classes and exams.
+
+According to the report, the authority said university senates have no legal basis for this, and that consent does not make it lawful because students refused entry without it would be giving consent under pressure. It said universities should use ID cards or signatures, destroy the biometric data already collected and tell any third parties to do the same. (Summary translated from the Turkish.)
+
+
+===== FILE: news/IS_NEWS_2026-12-07-white-house-release-president-name-names-decorated-green-beret-and-un-ambassador-name-as-white-house-press-secretary.md · ID: IS-NEWS-2026-12-07-WHITE-HOUSE-RELEASE-PRESIDENT-NAME-NAMES-DECORATED-GREEN-BERET-AND-UN-AMBASSADOR-NAME-AS-WHITE-HOUSE-PRESS-SECRETARY =====
+
+```yaml
+id: IS-NEWS-2026-12-07-WHITE-HOUSE-RELEASE-PRESIDENT-NAME-NAMES-DECORATED-GREEN-BERET-AND-UN-AMBASSADOR-NAME-AS-WHITE-HOUSE-PRESS-SECRETARY
+slug: 2026-12-07-white-house-release-president-name-names-decorated-green-beret-and-un-ambassador-name-as-white-house-press-secretary
+title: White House release: President [name] Names Decorated Green Beret and UN Ambassador [name] as White House Press Secretary
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-07
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office: Releases
+url: https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/
+archived_url: 
+industry: 
+event: 
+country: United States
+stage: 
+related: 
+summary_status: draft
+found_via: whitehouse.gov releases listing, 8 Dec 2026 (decision 0052); title is the department's own, quoted, with personal names replaced by [name]
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# White House release: President [name] Names Decorated Green Beret and UN Ambassador [name] as White House Press Secretary
+
+*The White House, 2026-12-07. Original: <https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/>*
+
+The White House said the President has named the current US ambassador to the United Nations, a former Army Green Beret and member of Congress, as the next White House press secretary, starting on 1 January 2027.
+
+The release gathers praise from administration officials and members of Congress for his military service and his work at the UN. The characterisations are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-08-australian-police-charge-a-sydney-man-with-foreign-interference-alleging-he-hired-a-private-investigator-to-obtain-a.md · ID: IS-NEWS-2026-12-08-AUSTRALIAN-POLICE-CHARGE-A-SYDNEY-MAN-WITH-FOREIGN-INTERFERENCE-ALLEGING-HE-HIRED-A-PRIVATE-INVESTIGATOR-TO-OBTAIN-A =====
+
+```yaml
+id: IS-NEWS-2026-12-08-AUSTRALIAN-POLICE-CHARGE-A-SYDNEY-MAN-WITH-FOREIGN-INTERFERENCE-ALLEGING-HE-HIRED-A-PRIVATE-INVESTIGATOR-TO-OBTAIN-A
+slug: 2026-12-08-australian-police-charge-a-sydney-man-with-foreign-interference-alleging-he-hired-a-private-investigator-to-obtain-a
+title: Australian police charge a Sydney man with foreign interference, alleging he hired a private investigator to obtain a Hong Kong democracy activist's personal details for China's state security ministry
+collection: news
+doc_type: news-item
+date: 2026-12-08
+date_precision: day
+publisher: Australian Federal Police
+source_type: Official
+issuing_office: Media release
+url: https://www.afp.gov.au/news-centre/media-release/man-accused-collecting-information-china-charged-foreign-interference
+archived_url: 
+industry: Government cloud & surveillance technology
+event: Transnational repression
+country: Australia
+stage: charged
+related: 
+summary_status: draft
+found_via: English-language searches, 8 Dec 2026; the Australian Federal Police release, read from the original; also reported by AFP via Hong Kong Free Press and Al Jazeera; the accused is not named
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+# Australian police charge a Sydney man with foreign interference, alleging he hired a private investigator to obtain a Hong Kong democracy activist's personal details for China's state security ministry
+
+*Australian Federal Police, 2026-12-08. Original: <https://www.afp.gov.au/news-centre/media-release/man-accused-collecting-information-china-charged-foreign-interference>*
+
+The Australian Federal Police says a 40-year-old Australian citizen was arrested in Sydney on 8 December and charged with intentional foreign interference and knowingly supporting a foreign intelligence agency, offences carrying up to 20 and 15 years.
+
+Police allege he arranged contact with a member of China's Ministry of State Security in March 2025, compiled reports on pro-democracy Hong Kong activists, religious leaders and officials, and hired a private investigator to obtain one activist's address, job, bank details, assets and associates. Police say the investigator is not accused of wrongdoing and that there is no information any threat or contact with those people took place.
+
+He was refused bail and is due in court on 9 December. He is presumed innocent unless proven guilty.
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====
