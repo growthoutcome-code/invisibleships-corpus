@@ -11,7 +11,7 @@ topics: [speculation, technology, surveillance, harassment, law-government, euth
 verification: unverified
 series: [telepathic-communication]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 4581
+word_count: 5205
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -55,9 +55,38 @@ The mobile device's location matters for a further reason. In the author's accou
 
 But the phone is not needed to locate a person. In the world of neurotechnology, a person's brain activity could itself serve as a fingerprint.
 
-*On the record:* research has shown that brain activity can identify an individual. Functional MRI "connectome fingerprinting" (Finn et al., 2015) and EEG "brainprint" studies have done it, but both need a scanner or electrodes on the head, and neither identifies anyone at a distance. Phones must meet radio-frequency exposure limits set by the FCC, and no published research documents a phone causing digestive symptoms. Dumping syndrome is a recognized medical condition, most often after stomach surgery, and tinnitus has many causes; persistent symptoms of either are worth a doctor's assessment (References 16–18).
+*On the record:* research has shown that brain activity can identify an individual. Functional MRI "connectome fingerprinting" (Finn et al., 2015) and EEG "brainprint" studies have done it, but both need a scanner or electrodes on the head, and neither identifies anyone at a distance. Phones must meet radio-frequency exposure limits set by the FCC, and no published research documents a phone causing digestive symptoms. Dumping syndrome is a recognized medical condition, most often after stomach surgery, and tinnitus has many causes (References 16–18).
 
 *Related: [Electromagnetic field](/glossary/electromagnetic-field) · [Directed-energy](/glossary/directed-energy) · [Tinnitus](/glossary/tinnitus) · [The Mosquito](/glossary/mosquito-device) · [Electroencephalogram](/glossary/electroencephalogram) · [Brain-computer interface](/glossary/braincomputer-interface-bci)*
+
+#### Locating someone: navigating without looking. How far does the system reach?
+
+> **Content warning:** this section refers to death and to the remains of people who have died.
+
+*This section is the author's hypothesis, from his [administrative note of 8 December 2026](/journal/is-jan-20261208). Each step is really a question: is this how it works?*
+
+**What is suggested.** According to statements, and to the author's experience, the system shares more than what someone sees now. It may share their point-of-view memories, and it may let a person find where someone is. The author has been asked, over the last two months, to try to locate people who have died, from memories shared with him. He has been told that, on at least one occasion, remains were found.
+
+**Attention follows emotion.** In the author's view, an observer's attention is drawn to heightened emotion. In a group of five, if one person is angry, the other four may experience that person's eyesight. In an act of violence, an observer may experience both people involved. He notes he has no evidence of this beyond his own experience.
+
+**Position yourself, don't look.** The method he describes:
+
+- **Align.** In the memory, put yourself in the person's position. If they are holding a handrail, you may feel the handrail. A little emotional information can tell you that you've aligned.
+- **Don't search for anything.** If you picture what you want to find, like a red coffee cup in a cupboard, you add it. In his experience, accurate information comes only from navigating, not looking.
+- **Wait for something to surface.** Stay silent and open. Waiting, in his view, is a muscle that strengthens with practice.
+- **Feel, don't see.** If you land somewhere dark, move left and right and feel for changes in density, temperature and moisture. Move up: do you pass through rock, then water, then air? Density can tell you whether you are in a box on a shelf or in a riverbank.
+
+He links this to the suggestion in Capability 5 below, that [non-ionizing radiation](/glossary/non-ionizing-radiation) builds three-dimensional models of people and places. And he suggests that anyone who experiences the communication, and especially anyone who can perform [Diving](/concepts/diving), may be able to do the same.
+
+**Why the author shares it.** In the author's view, this process could be valuable to law enforcement. If a memory can lead to a place, it could help find people who are missing, and help investigators check what statements claim. He shares it for that reason, and so it can be tested by people with the authority to verify it.
+
+**A pattern, not only a method.** One of the larger patterns in the record is that most of the people facilitating the pacification program through the system do not understand how it works, or how far it reaches. If a memory can lead to a place, the people using the system are as exposed as anyone it is used on.
+
+*On the record:* from the 1970s to 1995, US government programmes, the last called Star Gate, studied "remote viewing", the claim that a person could describe distant places by mental effort alone. An independent review for the CIA in 1995 found no case in which it had provided information that led to intelligence operations, and the programme was ended (Reference 23). No published research shows a person locating someone through a memory.
+
+**If you believe you know where someone who has died might be,** contact law enforcement. Don't go looking yourself, and don't go anywhere because the communication asks you to.
+
+*Related: [Diving](/concepts/diving) · [Sexual harassment in the machine](/concepts/sexual-harassment-in-the-machine) · [8 December 2026 administrative note](/journal/is-jan-20261208)*
 
 ### Capability 2 — Point of view and the unintended connection
 
@@ -146,12 +175,13 @@ It has been suggested that augmented reality can be experienced alongside [phant
 
 For example, you might see a snake slithering across your kitchen floor. Was it actually there? Or was it a telepathic suggestion? You might feel something crawling on your skin, look down, and for a split second see something: an insect, perhaps under the sleeve of your coat. Was it there? Or is this weapons development, neurotechnological weapons development?
 
-*On the record:* the feeling of insects crawling on or under the skin has a medical name, formication. It is a recognized symptom with many known causes, among them some medications, alcohol withdrawal, menopause, vitamin B12 deficiency, diabetes, and some neurological and mental health conditions (Reference 21). Brief glimpses of something that is not there are also common, especially at the edge of vision or when a person is tired or startled. Researchers have made people see simple shapes by electrically stimulating the visual cortex through electrodes implanted on the brain (Reference 22). That takes surgery; no published research shows an image, of an animal or anything else, placed in someone's vision at a distance. Anyone having these experiences should have them assessed by a doctor, because several of the causes are treatable.
+*On the record:* the feeling of insects crawling on or under the skin has a medical name, formication. It is a recognized symptom with many known causes, among them some medications, alcohol withdrawal, menopause, vitamin B12 deficiency, diabetes, and some neurological and mental health conditions (Reference 21). Brief glimpses of something that is not there are also common, especially at the edge of vision or when a person is tired or startled. Researchers have made people see simple shapes by electrically stimulating the visual cortex through electrodes implanted on the brain (Reference 22). That takes surgery; no published research shows an image, of an animal or anything else, placed in someone's vision at a distance.
 
 *Related: [Phantom sensations](/glossary/phantom-sensations) · [Diving](/concepts/diving)*
 
 ## What this does not answer
 
+- Locating someone: can a memory lead to a place, or does navigating add what it seems to find?
 - Does the translation in Capability 4 also translate physical speech, or only telepathic communication?
 - If Faraday cages and RF-shielded buildings block radio by design, how could a three-dimensional footprint still be captured inside them?
 - Could brain activity serve as a fingerprint? If a person's neural activity can identify them, is a phone needed to locate anyone at all?
@@ -217,6 +247,7 @@ For example, you might see a snake slithering across your kitchen floor. Was it 
 - [20. United Nations Office on Genocide Prevention — Crimes against humanity (Rome Statute, Article 7)](https://www.un.org/en/genocideprevention/crimes-against-humanity.shtml)
 - [21. Medical News Today (medically reviewed) — Formication: definition, causes, and treatment](https://www.medicalnewstoday.com/articles/321896)
 - [22. Baylor College of Medicine — Tracing outlines on the brain triggers shape perception (Beauchamp et al., Cell, 2020)](https://blogs.bcm.edu/2020/05/26/from-the-labs-tracing-outlines-on-the-brain-triggers-shape-perception/)
+- [23. American Institutes for Research, An Evaluation of Remote Viewing: Research and Applications (CIA, 1995)](https://www.cia.gov/readingroom/print/304505)
 
 *Documented context only. Nothing here shows that the system this concept describes exists; each reference records something real that the concept is read against. Glossary terms and related concepts are linked inside each capability.*
 

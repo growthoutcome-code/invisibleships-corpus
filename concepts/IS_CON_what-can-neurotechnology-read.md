@@ -11,7 +11,7 @@ topics: [technology, surveillance, law-government]
 verification: unverified
 series: [home-body-mind]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1407
+word_count: 1415
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -27,7 +27,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Home, body, mind: research concepts, part 2 of 3.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. What can neurotechnology read today: your sight, your imagery, your words? (this concept) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md)
+**Series: Home, body, mind: research concepts, part 2 of 4.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. What can neurotechnology read today: your sight, your imagery, your words? (this concept) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md) · 4. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md)
 
 *A research concept: an assumption, tested against published research, with the rights it touches.*
 

@@ -11,7 +11,7 @@ topics: [harassment, technology, surveillance, law-government]
 verification: unverified
 series: [harassment-and-coercion, surveillance-in-everyday-life]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 790
+word_count: 798
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -27,7 +27,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Harassment and coercion, part 5 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. What happens to everyone around a target? (this concept) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 6 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. What happens to everyone around a target? (this concept) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 **Series: Surveillance in everyday life, part 6 of 7.** 1. [Why does the camera on your door not answer to you?](IS_CON_whose-eyesight-is-it.md) · 2. [Who could refuse a system that saved their child?](IS_CON_prevention-as-the-product.md) · 3. [Does being watched change what people let themselves think?](IS_CON_no-private-thinking-space.md) · 4. [How protected is your medical information?](IS_CON_how-protected-is-your-medical-record.md) · 5. [What are children subject to?](IS_CON_what-children-are-subject-to.md) · 6. What happens to everyone around a target? (this concept) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md)
 

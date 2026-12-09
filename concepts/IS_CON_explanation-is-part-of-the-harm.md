@@ -11,7 +11,7 @@ topics: [proposed-solutions, speculation, obedience-coercion, law-government]
 verification: unverified
 series: [hearing-something-no-one-else-hears, harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 708
+word_count: 716
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -29,7 +29,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Series: Hearing something no one else hears, part 5 of 5.** 1. [“Only I can hear it” is not, by itself, unusual](IS_CON_only-you-can-hear-it.md) · 2. [Can you record it?](IS_CON_can-you-record-it.md) · 3. [Your house is not haunted](IS_CON_what-produces-the-feeling.md) · 4. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md) · 5. Does the explanation itself do harm? (this concept)
 
-**Series: Harassment and coercion, part 7 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. Does the explanation itself do harm? (this concept) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 8 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. Does the explanation itself do harm? (this concept) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 *Sound described here may have a technological explanation; see [the disclaimer](/disclaimer#technology).*
 

@@ -3,8 +3,8 @@ id: IS-BUNDLE-07-CONCEPTS-GLOSSARY-TERMS
 title: "Concepts, glossary and terms"
 collection: bundles
 doc_type: bundle
-files: 182
-approx_tokens: 181,009
+files: 183
+approx_tokens: 186,169
 contains: [concepts, glossary, glossary-site, meta]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 The archive's arguments and findings, both glossaries, and the terms, disclaimer and content warning.
 
-This file joins 182 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 183 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -64,6 +64,7 @@ This file joins 182 files from the Invisible Ships archive so it can be uploaded
 - `concepts/IS_CON_safe-sharing.md` — Concept — What does safe sharing look like?
 - `concepts/IS_CON_seeing-through-the-interface.md` — Concept — What did the see-through brain interface actually do?
 - `concepts/IS_CON_sequence-cannot-be-proven.md` — Concept — We cannot prove which came first, the law or the system
+- `concepts/IS_CON_sexual-harassment-in-the-machine.md` — Concept — Sexual harassment in the machine
 - `concepts/IS_CON_the-fentanyl-reversal.md` — Concept — The fentanyl reversal
 - `concepts/IS_CON_the-neurotech-bullhorn.md` — Concept — What is the neurotech bullhorn?
 - `concepts/IS_CON_unintended-transparency.md` — Concept — Unintended transparency: can anyone see inside your home, or your body?
@@ -337,9 +338,9 @@ id: IS-CON-00-START-HERE
 title: Concepts — start here
 collection: concepts
 doc_type: section-overview
-concept_count: 58
+concept_count: 59
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1402
+word_count: 1414
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -348,14 +349,14 @@ disclaimer: meta/IS_META_terms.md
 
 *Independent research compiled from public records for informational purposes only. Not legal, medical, or investment advice. Every concept states its BASIS, its ORIGIN, its THEME and the readers it was written for. The basis tiers are ranked, and never blended inside a single concept: a reader who accepts only `documented` entries can still rely on every one of those and discard the rest without unpicking anything. `testimony` is a dated first-person report, verified by nobody, and says so on its own face wherever it appears. Causes are reported as attributed, never asserted. See `meta/IS_META_terms.md`.*
 
-**58 concepts.** Each is a self-contained file, safe to hand to
+**59 concepts.** Each is a self-contained file, safe to hand to
 an assistant on its own.
 
 ## How to read the basis label
 
 | Basis | What it means | How much weight it carries | In this archive |
 |---|---|---|---|
-| `documented` | A source, ruling or official record supports this directly. | Strongest | 36 |
+| `documented` | A source, ruling or official record supports this directly. | Strongest | 37 |
 | `structural` | This follows from what the dataset does or does not contain. | Strong, but about the data, not the world | 11 |
 | `pattern` | An observation drawn from experience, offered as an observation. | Offered as an observation, not as proof | 9 |
 | `testimony` | A dated first-person report of what the author experienced or was told. Verified by nobody. | Verified by nobody | 2 |
@@ -374,7 +375,7 @@ the archive uses it.
 | Procurement and accountability | Who buys what, and what happens when a finding lands against them. | 6 |
 | Surveillance and the person | What is collected about people who never agreed to any of it. | 9 |
 | Neurotechnology | What can actually be read from a brain, and under what conditions. | 17 |
-| Coercion and control | Documented methods for controlling a person without touching them. | 7 |
+| Coercion and control | Documented methods for controlling a person without touching them. | 8 |
 | Health outcomes | Population outcomes measured against the rest of the world. | 4 |
 | Reported experience | First-person report, and what is known about experience without an external source. | 5 |
 
@@ -385,11 +386,11 @@ one. These are routes in, not walls — nothing is hidden from anybody.
 
 | Audience | Who that means | Concepts |
 |---|---|---|
-| Households and individuals | For a person who thinks something is happening to them, or to someone they live with. | 33 |
-| Law enforcement and investigators | For anyone whose job is to establish what happened and to whom. | 23 |
-| Legislators and regulators | For anyone writing or enforcing a rule about any of this. | 27 |
-| Clinicians | For anyone a frightened person is likely to reach first. | 13 |
-| Press and researchers | For anyone who has to decide whether a claim can be published. | 29 |
+| Households and individuals | For a person who thinks something is happening to them, or to someone they live with. | 34 |
+| Law enforcement and investigators | For anyone whose job is to establish what happened and to whom. | 24 |
+| Legislators and regulators | For anyone writing or enforcing a rule about any of this. | 28 |
+| Clinicians | For anyone a frightened person is likely to reach first. | 14 |
+| Press and researchers | For anyone who has to decide whether a claim can be published. | 30 |
 
 ## What this section does not establish
 
@@ -404,7 +405,7 @@ in `IS_CON_00_findings.md`, and every dated source behind them is in
 
 ## The concepts
 
-### documented (36)
+### documented (37)
 
 - **Can you record it?** `IS_CON_can-you-record-it.md` · origin: ai
 - **“Only I can hear it” is not, by itself, unusual** `IS_CON_only-you-can-hear-it.md` · origin: ai
@@ -442,6 +443,7 @@ in `IS_CON_00_findings.md`, and every dated source behind them is in
 - **Are you experiencing any of these symptoms?** `IS_CON_are-you-experiencing-these-symptoms.md` · origin: ai — *Not independently verified*
 - **What can neurotechnology read today: your sight, your imagery, your words?** `IS_CON_what-can-neurotechnology-read.md` · origin: ai — *Not independently verified*
 - **Unintended transparency: can anyone see inside your home, or your body?** `IS_CON_unintended-transparency.md` · origin: ai — *Not independently verified*
+- **Sexual harassment in the machine** `IS_CON_sexual-harassment-in-the-machine.md` · origin: ai — *Not independently verified*
 
 ### structural (11)
 
@@ -531,7 +533,7 @@ topics: [health-effects, technology, proposed-solutions]
 verification: unverified
 series: [home-body-mind]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2786
+word_count: 2794
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -547,7 +549,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Home, body, mind: research concepts, part 1 of 3.** 1. Are you experiencing any of these symptoms? (this concept) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md)
+**Series: Home, body, mind: research concepts, part 1 of 4.** 1. Are you experiencing any of these symptoms? (this concept) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md) · 4. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md)
 
 *A research concept: an assumption, tested against published research, with the rights it touches. It is not a diagnosis, and it does not say what is happening to any person.*
 
@@ -745,7 +747,7 @@ topics: [speculation, obedience-coercion, violence, terrorism, rescue-announceme
 verification: unverified
 series: [harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 650
+word_count: 658
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -761,7 +763,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Harassment and coercion, part 4 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. An attack to force acknowledgment (this concept) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 5 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. An attack to force acknowledgment (this concept) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 Violence is sometimes not aimed at a target's capacity. It is aimed at a target's response. Schelling separated two uses of force: deterrence stops an adversary from doing something, while compellence makes them do something, and works by inflicting harm that ends only when a demand is met. The harm is not the objective — it is the bargaining position. Terrorism research names a related form directly. Kydd and Walter catalogue provocation among five strategies: attack in order to goad the target into a reaction that serves the attacker, usually an overreaction that costs them legitimacy. A third variant belongs to gray-zone conflict, where an act is conducted deniably while its authorship is signalled privately. The victim is left without a good exit — acknowledge the attack publicly and concede a vulnerability, or absorb it in silence and let it continue. Attribution itself becomes the thing being fought over. What unites all three is that the demanded response IS the operation, not a side effect of it. An adversary who wants to be named is running a different operation from one who wants to stay hidden, and the difference shows in what they ask for.
 
@@ -1174,7 +1176,7 @@ topics: [proposed-solutions, technology, violence, law-government, health-effect
 verification: unverified
 series: [hearing-something-no-one-else-hears, harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 855
+word_count: 863
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -1192,7 +1194,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Series: Hearing something no one else hears, part 4 of 5.** 1. [“Only I can hear it” is not, by itself, unusual](IS_CON_only-you-can-hear-it.md) · 2. [Can you record it?](IS_CON_can-you-record-it.md) · 3. [Your house is not haunted](IS_CON_what-produces-the-feeling.md) · 4. Are Denver citizens subject to acoustic weapons? (this concept) · 5. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md)
 
-**Series: Harassment and coercion, part 8 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. Are Denver citizens subject to acoustic weapons? (this concept)
+**Series: Harassment and coercion, part 9 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. Are Denver citizens subject to acoustic weapons? (this concept)
 
 *Sound described here may have a technological explanation; see [the disclaimer](/disclaimer#technology).*
 
@@ -1240,7 +1242,7 @@ topics: [speculation, technology, surveillance, harassment, law-government, euth
 verification: unverified
 series: [telepathic-communication]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 4581
+word_count: 5205
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -1284,9 +1286,38 @@ The mobile device's location matters for a further reason. In the author's accou
 
 But the phone is not needed to locate a person. In the world of neurotechnology, a person's brain activity could itself serve as a fingerprint.
 
-*On the record:* research has shown that brain activity can identify an individual. Functional MRI "connectome fingerprinting" (Finn et al., 2015) and EEG "brainprint" studies have done it, but both need a scanner or electrodes on the head, and neither identifies anyone at a distance. Phones must meet radio-frequency exposure limits set by the FCC, and no published research documents a phone causing digestive symptoms. Dumping syndrome is a recognized medical condition, most often after stomach surgery, and tinnitus has many causes; persistent symptoms of either are worth a doctor's assessment (References 16–18).
+*On the record:* research has shown that brain activity can identify an individual. Functional MRI "connectome fingerprinting" (Finn et al., 2015) and EEG "brainprint" studies have done it, but both need a scanner or electrodes on the head, and neither identifies anyone at a distance. Phones must meet radio-frequency exposure limits set by the FCC, and no published research documents a phone causing digestive symptoms. Dumping syndrome is a recognized medical condition, most often after stomach surgery, and tinnitus has many causes (References 16–18).
 
 *Related: [Electromagnetic field](/glossary/electromagnetic-field) · [Directed-energy](/glossary/directed-energy) · [Tinnitus](/glossary/tinnitus) · [The Mosquito](/glossary/mosquito-device) · [Electroencephalogram](/glossary/electroencephalogram) · [Brain-computer interface](/glossary/braincomputer-interface-bci)*
+
+#### Locating someone: navigating without looking. How far does the system reach?
+
+> **Content warning:** this section refers to death and to the remains of people who have died.
+
+*This section is the author's hypothesis, from his [administrative note of 8 December 2026](/journal/is-jan-20261208). Each step is really a question: is this how it works?*
+
+**What is suggested.** According to statements, and to the author's experience, the system shares more than what someone sees now. It may share their point-of-view memories, and it may let a person find where someone is. The author has been asked, over the last two months, to try to locate people who have died, from memories shared with him. He has been told that, on at least one occasion, remains were found.
+
+**Attention follows emotion.** In the author's view, an observer's attention is drawn to heightened emotion. In a group of five, if one person is angry, the other four may experience that person's eyesight. In an act of violence, an observer may experience both people involved. He notes he has no evidence of this beyond his own experience.
+
+**Position yourself, don't look.** The method he describes:
+
+- **Align.** In the memory, put yourself in the person's position. If they are holding a handrail, you may feel the handrail. A little emotional information can tell you that you've aligned.
+- **Don't search for anything.** If you picture what you want to find, like a red coffee cup in a cupboard, you add it. In his experience, accurate information comes only from navigating, not looking.
+- **Wait for something to surface.** Stay silent and open. Waiting, in his view, is a muscle that strengthens with practice.
+- **Feel, don't see.** If you land somewhere dark, move left and right and feel for changes in density, temperature and moisture. Move up: do you pass through rock, then water, then air? Density can tell you whether you are in a box on a shelf or in a riverbank.
+
+He links this to the suggestion in Capability 5 below, that [non-ionizing radiation](/glossary/non-ionizing-radiation) builds three-dimensional models of people and places. And he suggests that anyone who experiences the communication, and especially anyone who can perform [Diving](/concepts/diving), may be able to do the same.
+
+**Why the author shares it.** In the author's view, this process could be valuable to law enforcement. If a memory can lead to a place, it could help find people who are missing, and help investigators check what statements claim. He shares it for that reason, and so it can be tested by people with the authority to verify it.
+
+**A pattern, not only a method.** One of the larger patterns in the record is that most of the people facilitating the pacification program through the system do not understand how it works, or how far it reaches. If a memory can lead to a place, the people using the system are as exposed as anyone it is used on.
+
+*On the record:* from the 1970s to 1995, US government programmes, the last called Star Gate, studied "remote viewing", the claim that a person could describe distant places by mental effort alone. An independent review for the CIA in 1995 found no case in which it had provided information that led to intelligence operations, and the programme was ended (Reference 23). No published research shows a person locating someone through a memory.
+
+**If you believe you know where someone who has died might be,** contact law enforcement. Don't go looking yourself, and don't go anywhere because the communication asks you to.
+
+*Related: [Diving](/concepts/diving) · [Sexual harassment in the machine](/concepts/sexual-harassment-in-the-machine) · [8 December 2026 administrative note](/journal/is-jan-20261208)*
 
 ### Capability 2 — Point of view and the unintended connection
 
@@ -1375,12 +1406,13 @@ It has been suggested that augmented reality can be experienced alongside [phant
 
 For example, you might see a snake slithering across your kitchen floor. Was it actually there? Or was it a telepathic suggestion? You might feel something crawling on your skin, look down, and for a split second see something: an insect, perhaps under the sleeve of your coat. Was it there? Or is this weapons development, neurotechnological weapons development?
 
-*On the record:* the feeling of insects crawling on or under the skin has a medical name, formication. It is a recognized symptom with many known causes, among them some medications, alcohol withdrawal, menopause, vitamin B12 deficiency, diabetes, and some neurological and mental health conditions (Reference 21). Brief glimpses of something that is not there are also common, especially at the edge of vision or when a person is tired or startled. Researchers have made people see simple shapes by electrically stimulating the visual cortex through electrodes implanted on the brain (Reference 22). That takes surgery; no published research shows an image, of an animal or anything else, placed in someone's vision at a distance. Anyone having these experiences should have them assessed by a doctor, because several of the causes are treatable.
+*On the record:* the feeling of insects crawling on or under the skin has a medical name, formication. It is a recognized symptom with many known causes, among them some medications, alcohol withdrawal, menopause, vitamin B12 deficiency, diabetes, and some neurological and mental health conditions (Reference 21). Brief glimpses of something that is not there are also common, especially at the edge of vision or when a person is tired or startled. Researchers have made people see simple shapes by electrically stimulating the visual cortex through electrodes implanted on the brain (Reference 22). That takes surgery; no published research shows an image, of an animal or anything else, placed in someone's vision at a distance.
 
 *Related: [Phantom sensations](/glossary/phantom-sensations) · [Diving](/concepts/diving)*
 
 ## What this does not answer
 
+- Locating someone: can a memory lead to a place, or does navigating add what it seems to find?
 - Does the translation in Capability 4 also translate physical speech, or only telepathic communication?
 - If Faraday cages and RF-shielded buildings block radio by design, how could a three-dimensional footprint still be captured inside them?
 - Could brain activity serve as a fingerprint? If a person's neural activity can identify them, is a phone needed to locate anyone at all?
@@ -1446,6 +1478,7 @@ For example, you might see a snake slithering across your kitchen floor. Was it 
 - [20. United Nations Office on Genocide Prevention — Crimes against humanity (Rome Statute, Article 7)](https://www.un.org/en/genocideprevention/crimes-against-humanity.shtml)
 - [21. Medical News Today (medically reviewed) — Formication: definition, causes, and treatment](https://www.medicalnewstoday.com/articles/321896)
 - [22. Baylor College of Medicine — Tracing outlines on the brain triggers shape perception (Beauchamp et al., Cell, 2020)](https://blogs.bcm.edu/2020/05/26/from-the-labs-tracing-outlines-on-the-brain-triggers-shape-perception/)
+- [23. American Institutes for Research, An Evaluation of Remote Viewing: Research and Applications (CIA, 1995)](https://www.cia.gov/readingroom/print/304505)
 
 *Documented context only. Nothing here shows that the system this concept describes exists; each reference records something real that the concept is read against. Glossary terms and related concepts are linked inside each capability.*
 
@@ -1924,7 +1957,7 @@ topics: [harassment, technology, surveillance, law-government]
 verification: unverified
 series: [harassment-and-coercion, surveillance-in-everyday-life]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 790
+word_count: 798
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -1940,7 +1973,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Harassment and coercion, part 5 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. What happens to everyone around a target? (this concept) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 6 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. What happens to everyone around a target? (this concept) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 **Series: Surveillance in everyday life, part 6 of 7.** 1. [Why does the camera on your door not answer to you?](IS_CON_whose-eyesight-is-it.md) · 2. [Who could refuse a system that saved their child?](IS_CON_prevention-as-the-product.md) · 3. [Does being watched change what people let themselves think?](IS_CON_no-private-thinking-space.md) · 4. [How protected is your medical information?](IS_CON_how-protected-is-your-medical-record.md) · 5. [What are children subject to?](IS_CON_what-children-are-subject-to.md) · 6. What happens to everyone around a target? (this concept) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md)
 
@@ -1989,7 +2022,7 @@ topics: [proposed-solutions, speculation, obedience-coercion, law-government]
 verification: unverified
 series: [hearing-something-no-one-else-hears, harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 708
+word_count: 716
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -2007,7 +2040,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Series: Hearing something no one else hears, part 5 of 5.** 1. [“Only I can hear it” is not, by itself, unusual](IS_CON_only-you-can-hear-it.md) · 2. [Can you record it?](IS_CON_can-you-record-it.md) · 3. [Your house is not haunted](IS_CON_what-produces-the-feeling.md) · 4. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md) · 5. Does the explanation itself do harm? (this concept)
 
-**Series: Harassment and coercion, part 7 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. Does the explanation itself do harm? (this concept) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 8 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. Does the explanation itself do harm? (this concept) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 *Sound described here may have a technological explanation; see [the disclaimer](/disclaimer#technology).*
 
@@ -2775,7 +2808,7 @@ topics: [technology, surveillance, law-government]
 verification: unverified
 series: [harassment-and-coercion, surveillance-in-everyday-life]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 755
+word_count: 763
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -2791,7 +2824,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Harassment and coercion, part 6 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. Are people made into intelligence assets without knowing it? (this concept) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 7 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. Are people made into intelligence assets without knowing it? (this concept) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 **Series: Surveillance in everyday life, part 7 of 7.** 1. [Why does the camera on your door not answer to you?](IS_CON_whose-eyesight-is-it.md) · 2. [Who could refuse a system that saved their child?](IS_CON_prevention-as-the-product.md) · 3. [Does being watched change what people let themselves think?](IS_CON_no-private-thinking-space.md) · 4. [How protected is your medical information?](IS_CON_how-protected-is-your-medical-record.md) · 5. [What are children subject to?](IS_CON_what-children-are-subject-to.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. Are people made into intelligence assets without knowing it? (this concept)
 
@@ -3107,7 +3140,7 @@ topics: [harassment, surveillance, law-government]
 verification: verified
 series: [harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 321
+word_count: 329
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -3121,7 +3154,7 @@ disclaimer: meta/IS_META_terms.md
 **Theme: Coercion and control.**  
 **Written for: Law enforcement and investigators · Press and researchers.**
 
-**Series: Harassment and coercion, part 1 of 8.** 1. Organised covert harassment of individuals is established fact (this concept) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 2 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. Organised covert harassment of individuals is established fact (this concept) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 Not a theory, and not confined to states. Seven decided or settled cases in this record describe sustained, deniable targeting of named people — by police forces and by corporations. Two further entries are included as context and as a contested case, and are labelled as such rather than counted alongside these.
 
@@ -3555,7 +3588,7 @@ topics: [harassment, speculation, obedience-coercion, law-government, family-net
 verification: unverified
 series: [harassment-and-coercion]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 657
+word_count: 665
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -3571,7 +3604,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Harassment and coercion, part 3 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 3. We're keeping you to ourselves (this concept) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 4 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. We're keeping you to ourselves (this concept) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 A reputation can be destroyed as a means rather than as an end. The tactic appears in several literatures that rarely cite one another. Intelligence tradecraft calls it compromise. East Germany's Stasi called it Zersetzung. Research on domestic abuse calls it isolation. Cult-exit and trafficking studies describe manufactured disgrace used for retention. The mechanism is the same in each. Sever the target's ties to everyone outside the group, and do it publicly, because public damage is self-sustaining — people withdraw on their own once a story circulates, and no further effort is required. The target's own account of what is happening then begins to sound like paranoia, which deepens the isolation again. What remains is a person with no relationships outside the group that ruined them. At that point recruitment needs no persuasion. It needs only to be the last door open. Stated from the inside, the logic is possessive rather than punitive: every tie severed is a tie that cannot compete, and the point of the ruin is not that the target suffers but that nobody else is left. The cruelty is not a side effect of the recruitment. It is the method.
 
@@ -3929,6 +3962,165 @@ The timeline shows laws and deployments together, and it is tempting to read cau
 - The deployments table has no date field of any kind
 
 
+===== FILE: concepts/IS_CON_sexual-harassment-in-the-machine.md · ID: IS-CON-SEXUAL-HARASSMENT-IN-THE-MACHINE =====
+
+```yaml
+id: IS-CON-SEXUAL-HARASSMENT-IN-THE-MACHINE
+title: Concept — Sexual harassment in the machine
+collection: concepts
+doc_type: concept
+basis: documented
+origin: ai
+theme: coercion
+audience: [household, clinicians, investigators, policy, press]
+topics: [harassment, health-effects, technology, law-government]
+verification: unverified
+series: [home-body-mind, harassment-and-coercion]
+generated_by: scripts/export_concepts_md.mjs
+word_count: 2160
+author: Sean C. Harris
+copyright: © 2026 Sean C. Harris. All Rights Reserved.
+disclaimer: meta/IS_META_terms.md
+```
+# Sexual harassment in the machine
+
+*Independent research compiled from public records for informational purposes only. Not legal, medical, or investment advice. Every concept states its BASIS, its ORIGIN, its THEME and the readers it was written for. The basis tiers are ranked, and never blended inside a single concept: a reader who accepts only `documented` entries can still rely on every one of those and discard the rest without unpicking anything. `testimony` is a dated first-person report, verified by nobody, and says so on its own face wherever it appears. Causes are reported as attributed, never asserted. See `meta/IS_META_terms.md`.*
+
+**Basis: documented.** A source, ruling or official record supports this directly.  
+**Origin: ai.** Derived by AI analysis of the dataset.  
+**Theme: Coercion and control.**  
+**Written for: Households and individuals · Clinicians · Law enforcement and investigators · Legislators and regulators · Press and researchers.**
+
+**Not independently verified.**
+
+**Series: Home, body, mind: research concepts, part 4 of 4.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md) · 4. Sexual harassment in the machine (this concept)
+
+**Series: Harassment and coercion, part 1 of 9.** 1. Sexual harassment in the machine (this concept) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. [Zersetzung's methods are crimes](IS_CON_zersetzung-methods-are-crimes.md) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+
+> **Content warning:** this concept contains sensitive and potentially disturbing material, including references to sexual harassment, unwanted sexual sensations, child sexual abuse material and euthanasia. If you need support, call or text 988. RAINN's hotline (800-656-4673) supports survivors of sexual violence.
+
+*A research concept: an assumption, tested against published research, with the rights it touches. It is built from the author's [administrative note of 8 December 2026](/journal/is-jan-20261208).*
+
+## Can a person feel a touch that no one in the room gave them?
+
+### Working assumption
+
+*Assumption: through unconsented communication, a person can be made to feel unwanted sexual touch, a [phantom sensation](/glossary/phantom-sensations), that no one in the room gave them, and the same communication can then be used to accuse and discredit them.*
+
+### What the author describes
+
+In the author's account, it happens without warning: in a work meeting, or while he is lying in bed. He feels someone touching his body, and it feels sexual. A statement follows, asking whether he is the one doing it. He describes it as frequent, conservatively about seven times a day, for at least a year.
+
+In his words: "it has changed how I see intimacy in a negative way. I'm actually suffering emotional symptoms." He counts at least two people harmed each time: whoever was pressured into the act somewhere else, and whoever feels it. The statements recorded in the journal also describe the same events being logged as something he did, and used as a reason to discredit him. He asks whether a system could record an ordinary act, like using the restroom, as something else.
+
+He also describes the [diving](/concepts/diving) process as physical: pressure as someone enters the body. In his view, "this needs to be considered to be a sexual experience, regardless of what orifice you use."
+
+These are the author's account and statements recorded in the journal. They are not verified. Read the whole note, in order, at [8 December 2026](/journal/is-jan-20261208).
+
+### What it would require
+
+- **A way to produce a felt touch** in someone who isn't being touched.
+- **A way to target one person,** at a distance, without contact or consent.
+- **A way to link the feeling** to what someone else is doing at that moment.
+
+### What the research shows
+
+**1. The brain can feel touch that its body did not receive (documented).**
+- In the rubber hand illusion, people watch a rubber hand being stroked while their own hidden hand is stroked, and come to feel the touch on the rubber hand ([Botvinick and Cohen, Nature, 1998](https://www.nature.com/articles/35784)).
+- In a body-swap experiment, people feel touch delivered to a body they see through head-mounted cameras as their own ([Petkova and Ehrsson, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2585011/)).
+- People can feel touch on an invisible or empty space when they see it touched (phantom touch; [Petkova and Ehrsson, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2734169/)).
+- These effects need the person to see the touch, and they need equipment the person agreed to.
+
+**2. Some people feel touch they see on others (documented).**
+- People with mirror-touch synaesthesia feel touch on their own body when they watch someone else being touched ([Blakemore and colleagues, 2005](https://pubmed.ncbi.nlm.nih.gov/15817510/); [Banissy and Ward, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3615185/)).
+- Again, the person has to see it.
+
+**3. The brain keeps a map of the body, and can feel a limb that isn't there (documented).**
+- After an amputation, many people feel the missing limb, and touch to the face can be felt on it ([Ramachandran, 1996](https://pubmed.ncbi.nlm.nih.gov/8637922/)).
+- Brain scans show the body map stays stable after amputation ([University of Cambridge, on a Nature Neuroscience study, 2025](https://www.cam.ac.uk/research/news/gone-but-not-forgotten-brains-map-of-the-body-remains-unchanged-after-amputation)).
+
+**4. Electrical stimulation can create a sense of touch (documented, with implants).**
+- Researchers implanted electrode arrays in the touch area of a man's brain after a spinal cord injury. Stimulating them made him feel touch on specific parts of his paralysed hand, and stronger stimulation felt stronger ([Flesher and colleagues, Science Translational Medicine, 2016](https://scholar.barrowneuro.org/neurobiology/2205)).
+- A later study in the same programme used this artificial touch to help a person with tetraplegia control a robotic arm ([Flesher and colleagues, Science, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/)).
+- This takes brain surgery and a wired implant.
+
+**5. Non-invasive stimulation can produce body sensations (documented, at close range).**
+- [Vagus nerve stimulation](https://medlineplus.gov/ency/article/007854.htm) can cause throat, voice and stomach effects. [Transcranial magnetic stimulation](https://pubmed.ncbi.nlm.nih.gov/33243615/) can cause tingling and twitching near the coil. [Focused ultrasound](https://arxiv.org/abs/2311.05359) and [vestibular stimulation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5874010/) can produce sensations and dizziness.
+- Every one of these needs a device on or very near the body.
+
+**6. Pulsed microwaves can be perceived as sound (documented).**
+- The microwave auditory (Frey) effect is real. Researchers who reviewed it judged it impractical as a weapon at a distance ([Foster and colleagues, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8733248/)). It produces clicks and buzzing, not touch.
+
+### Where this leaves the assumption
+
+- **Documented:** the brain can feel touch it did not receive. Implants can create touch on demand. Devices on the body can produce sensations.
+- **Not established:** no published method produces a specific felt touch in a chosen person at a distance, without a device on them. No published method links one person's sensations to another's.
+- **Open:** what produces the sensations the author describes. Many sensations, including [formication](https://www.medicalnewstoday.com/articles/321896) (the feeling of something crawling on the skin), have documented medical causes.
+
+The research does not support the remote version of the assumption. It doesn't show that the author's experience isn't real to him either. The experience and its effects deserve to be taken seriously, whatever their cause.
+
+### What helps
+
+- **Write it down:** the date, the time, what you felt and any statement that came with it. Keep it somewhere only you control.
+- **Think about who you share it with.** There is no public explanation for this communication yet, so choose carefully (see [Safe sharing](/concepts/safe-sharing)).
+- **You are not to blame** for an unwanted sensation, or for a thought you didn't choose. As the author puts it, "the last thing you want to do is judge them harshly."
+- **Never act on what the communication suggests.** Never open the door, go outside, or agree to "assistance".
+- **Support is there:** [RAINN](https://rainn.org/) (800-656-4673) and [988](https://988lifeline.org/).
+
+### In closing
+
+Consent is the line. Touch a person didn't agree to is harassment or assault in every legal system we know of. Whether a sensation felt without any contact counts as touch is a question the law hasn't answered. The author's question is whether it should. Read the record, and ask what it would take to know.
+
+### Rights this touches
+
+- **Your body: directly.** Bodily integrity and freedom from unwanted sexual contact.
+  - US: Colorado defines unlawful sexual contact as knowing sexual contact without consent ([C.R.S. 18-3-404](https://law.justia.com/codes/colorado/title-18/article-3/part-4/section-18-3-404/)). It is written for physical contact; whether a remotely produced sensation could count is untested (open).
+  - US: Colorado harassment includes communicating, by any means, in a manner intended to harass ([C.R.S. 18-9-111](https://law.justia.com/codes/colorado/title-18/article-9/part-1/section-18-9-111/)) (settled; statute in force).
+  - International: the right to be free from cruel, inhuman or degrading treatment, and to privacy ([ICCPR Articles 7 and 17](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)) (settled; binding treaty).
+- **Your mind: directly.** Freedom of thought, and control over your own neural data.
+  - US states: Colorado (2024) protects neural data as sensitive data that needs consent ([HB24-1058](https://leg.colorado.gov/bills/hb24-1058)) (settled; statute in force).
+  - International: the right to hold thoughts without interference is absolute ([ICCPR Article 18](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)) (settled).
+- **Your home: partly.** Being made to feel watched, or recorded, in your own home touches the privacy of the home (Fourth Amendment; ECHR Article 8). Whether any of it applies here is open.
+
+*Related: [Phantom sensations](/glossary/phantom-sensations) · [Diving](/concepts/diving) · [The Diving Ecosystem](/concepts/diving-ecosystem) · [Are you experiencing these symptoms?](/concepts/are-you-experiencing-these-symptoms) · [Zersetzung's methods are crimes](/concepts/zersetzung-methods-are-crimes) · [8 December 2026 administrative note](/journal/is-jan-20261208)*
+
+## What this does not answer
+
+- Can a sensation felt with no physical contact count as sexual contact in law? No court has decided it.
+- What produces the sensations the author describes? Nothing published explains them.
+- If a system logs what a person is said to be doing, how would anyone check whether the log is true?
+
+## References
+
+- [Botvinick and Cohen, Rubber hands feel touch that eyes see (Nature, 1998)](https://www.nature.com/articles/35784)
+- [Petkova and Ehrsson, If I were you: perceptual illusion of body swapping (2008)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2585011/)
+- [Petkova and Ehrsson, phantom touch (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2734169/)
+- [Blakemore and colleagues, mirror-touch synaesthesia (2005)](https://pubmed.ncbi.nlm.nih.gov/15817510/)
+- [Banissy and Ward, mechanisms of self-other representations and mirror-touch synaesthesia (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3615185/)
+- [Ramachandran and Rogers-Ramachandran, phantom limbs and the body map (1996)](https://pubmed.ncbi.nlm.nih.gov/8637922/)
+- [University of Cambridge, the brain's map of the body remains after amputation (Nature Neuroscience, 2025)](https://www.cam.ac.uk/research/news/gone-but-not-forgotten-brains-map-of-the-body-remains-unchanged-after-amputation)
+- [Flesher and colleagues, Intracortical microstimulation of human somatosensory cortex (Science Translational Medicine, 2016)](https://scholar.barrowneuro.org/neurobiology/2205)
+- [Flesher and colleagues, tactile feedback improves a brain-controlled robotic arm (Science, 2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8715714/)
+- [MedlinePlus, Vagus nerve stimulation](https://medlineplus.gov/ency/article/007854.htm)
+- [Rossi and colleagues, safety of transcranial magnetic stimulation (2021)](https://pubmed.ncbi.nlm.nih.gov/33243615/)
+- [ITRUSST consensus on transcranial ultrasound safety](https://arxiv.org/abs/2311.05359)
+- [Noisy galvanic vestibular stimulation](https://pmc.ncbi.nlm.nih.gov/articles/PMC5874010/)
+- [Foster and colleagues, Can the Microwave Auditory Effect Be Weaponized? (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8733248/)
+- [Medical News Today (medically reviewed), Formication](https://www.medicalnewstoday.com/articles/321896)
+- [Colorado C.R.S. 18-3-404, unlawful sexual contact](https://law.justia.com/codes/colorado/title-18/article-3/part-4/section-18-3-404/)
+- [Colorado C.R.S. 18-9-111, harassment](https://law.justia.com/codes/colorado/title-18/article-9/part-1/section-18-9-111/)
+- [Colorado HB24-1058, neural data](https://leg.colorado.gov/bills/hb24-1058)
+- [International Covenant on Civil and Political Rights](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)
+- [RAINN, National Sexual Assault Hotline](https://rainn.org/)
+- [Invisible Ships journal, administrative note of 8 December 2026](/journal/is-jan-20261208)
+
+*Sources are cited for what each one reports. Research results show what happened in a laboratory or clinic, with the equipment and consent described; they do not show that any system is being used on any person. The author's account is quoted from the journal and is not verified.*
+
+## Scope
+
+This research concept reports published research and the author's account. It does not establish that any person is being harmed by any system, and it makes no claim against anyone.
+
+
 ===== FILE: concepts/IS_CON_the-fentanyl-reversal.md · ID: IS-CON-THE-FENTANYL-REVERSAL =====
 
 ```yaml
@@ -4091,7 +4283,7 @@ topics: [surveillance, technology, law-government]
 verification: unverified
 series: [home-body-mind]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 2145
+word_count: 2153
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -4107,7 +4299,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Home, body, mind: research concepts, part 3 of 3.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. Unintended transparency: can anyone see inside your home, or your body? (this concept)
+**Series: Home, body, mind: research concepts, part 3 of 4.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. [What can neurotechnology read today: your sight, your imagery, your words?](IS_CON_what-can-neurotechnology-read.md) · 3. Unintended transparency: can anyone see inside your home, or your body? (this concept) · 4. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md)
 
 *A research concept: an assumption, tested against published research, with the rights it touches.*
 
@@ -4412,7 +4604,7 @@ topics: [technology, surveillance, law-government]
 verification: unverified
 series: [home-body-mind]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1407
+word_count: 1415
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -4428,7 +4620,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Home, body, mind: research concepts, part 2 of 3.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. What can neurotechnology read today: your sight, your imagery, your words? (this concept) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md)
+**Series: Home, body, mind: research concepts, part 2 of 4.** 1. [Are you experiencing any of these symptoms?](IS_CON_are-you-experiencing-these-symptoms.md) · 2. What can neurotechnology read today: your sight, your imagery, your words? (this concept) · 3. [Unintended transparency: can anyone see inside your home, or your body?](IS_CON_unintended-transparency.md) · 4. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md)
 
 *A research concept: an assumption, tested against published research, with the rights it touches.*
 
@@ -5563,7 +5755,7 @@ topics: [harassment, law-government]
 verification: unverified
 series: [harassment-and-coercion, who-answers-for-harm]
 generated_by: scripts/export_concepts_md.mjs
-word_count: 1096
+word_count: 1104
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
 disclaimer: meta/IS_META_terms.md
@@ -5579,7 +5771,7 @@ disclaimer: meta/IS_META_terms.md
 
 **Not independently verified.**
 
-**Series: Harassment and coercion, part 2 of 8.** 1. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 2. Zersetzung's methods are crimes (this concept) · 3. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 4. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 5. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 6. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 7. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 8. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
+**Series: Harassment and coercion, part 3 of 9.** 1. [Sexual harassment in the machine](IS_CON_sexual-harassment-in-the-machine.md) · 2. [Organised covert harassment of individuals is established fact](IS_CON_organised-harassment-is-fact.md) · 3. Zersetzung's methods are crimes (this concept) · 4. [We're keeping you to ourselves](IS_CON_ruin-first-then-rescue.md) · 5. [An attack to force acknowledgment](IS_CON_attack-to-force-acknowledgment.md) · 6. [What happens to everyone around a target?](IS_CON_everyone-around-a-target.md) · 7. [Are people made into intelligence assets without knowing it?](IS_CON_made-into-assets-unknowing.md) · 8. [Does the explanation itself do harm?](IS_CON_explanation-is-part-of-the-harm.md) · 9. [Are Denver citizens subject to acoustic weapons?](IS_CON_denver-acoustic-weapons.md)
 
 **Series: Who answers for harm, part 4 of 7.** 1. [A regulator finding does not stop a deployment](IS_CON_findings-dont-stop-deployment.md) · 2. [Fined in Europe, hired in America](IS_CON_fined-in-europe-hired-in-america.md) · 3. [Have private contractors killed civilians and gone free?](IS_CON_contractors-killed-and-freed.md) · 4. Zersetzung's methods are crimes (this concept) · 5. [Who profits from a body?](IS_CON_who-profits-from-a-body.md) · 6. [Accountability isn't wired to deployment, even in the schema](IS_CON_accountability-not-wired.md) · 7. [An Incredible Opportunity](IS_CON_who-will-say-it-first.md)
 

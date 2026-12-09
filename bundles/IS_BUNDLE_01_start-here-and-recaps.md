@@ -59,7 +59,7 @@ This file joins 32 files from the Invisible Ships archive so it can be uploaded 
 
 # Invisible Ships — start here
 
-*The research archive behind invisibleships.com, compiled by Sean C. Harris · generated 2026-12-08 · 2,953 files · about 2,565,000 words*
+*The research archive behind invisibleships.com, compiled by Sean C. Harris · generated 2026-12-08 · 2,955 files · about 2,575,000 words*
 
 This is the first file to read, for a person or for an AI assistant. It covers:
 1. Instructions for an AI assistant that has been given this archive
@@ -141,10 +141,10 @@ Use these formats:
 | **Journal Part 01** | Aug 2024 – 22 Aug 2025 · typed entries, then recordings; front matter | 151 | 349,000 | `summaries/IS_SUM_J01.md` |
 | **Journal Part 02** | 23 Aug – 28 Sep 2025 · recordings and entries | 115 | 344,000 | `summaries/IS_SUM_J02.md` |
 | **Journal Part 03** | 29 Sep – 8 Nov 2025 · recordings and entries | 57 | 207,000 | `summaries/IS_SUM_J03.md` |
-| **Journal Part 04** | 9 Nov 2025 – 2026 · recordings, then typed entries; administrative notes and entries written for the site | 85 | 260,000 | `summaries/IS_SUM_J04.md` |
+| **Journal Part 04** | 9 Nov 2025 – 2026 · recordings, then typed entries; administrative notes and entries written for the site | 86 | 270,000 | `summaries/IS_SUM_J04.md` |
 | **Discovery Notes** | Apr – May 2026 · unofficial notes the entries are written from | 23 | 28,000 | `summaries/IS_SUM_JDN.md` |
 | **Documents** | Six reference documents, section by section | 243 | 138,000 | `summaries/IS_SUM_documents.md` |
-| **Concepts** | The archive's arguments and headline findings | 64 | 125,000 | `summaries/IS_SUM_concepts.md` |
+| **Concepts** | The archive's arguments and headline findings | 65 | 130,000 | `summaries/IS_SUM_concepts.md` |
 | **Glossary** | Terms from the source series and terms written for the site | 113 | 49,000 | `summaries/IS_SUM_glossary.md` |
 | **Research** | Crime, public health, government cloud: briefs and row data | 233 | 259,000 | `summaries/IS_SUM_research.md` |
 | **News** | Official releases, outside reporting and thought leaders' analysis, summarised and linked; neurorights and the law | 1347 | 704,000 | `summaries/IS_SUM_news.md` |
@@ -175,9 +175,9 @@ The archive is also provided as 9 large files, one per part, so you never have t
 | 02 | `bundles/IS_BUNDLE_02_journal-part-01.md` | Journal Part 01 (Aug 2024 – 22 Aug 2025) | 151 | 357,000 | 1.4 MB |
 | 03 | `bundles/IS_BUNDLE_03_journal-part-02.md` | Journal Part 02 (23 Aug – 28 Sep 2025) | 115 | 350,000 | 1.4 MB |
 | 04 | `bundles/IS_BUNDLE_04_journal-part-03.md` | Journal Part 03 (29 Sep – 8 Nov 2025) | 57 | 210,000 | 0.8 MB |
-| 05 | `bundles/IS_BUNDLE_05_journal-part-04-and-discovery-notes.md` | Journal Part 04 (9 Nov 2025 – 2026) and Discovery Notes | 108 | 294,000 | 1.2 MB |
+| 05 | `bundles/IS_BUNDLE_05_journal-part-04-and-discovery-notes.md` | Journal Part 04 (9 Nov 2025 – 2026) and Discovery Notes | 109 | 305,000 | 1.2 MB |
 | 06 | `bundles/IS_BUNDLE_06_documents.md` | Documents | 243 | 160,000 | 0.6 MB |
-| 07 | `bundles/IS_BUNDLE_07_concepts-glossary-terms.md` | Concepts, glossary and terms | 182 | 185,000 | 0.7 MB |
+| 07 | `bundles/IS_BUNDLE_07_concepts-glossary-terms.md` | Concepts, glossary and terms | 183 | 191,000 | 0.8 MB |
 | 08 | `bundles/IS_BUNDLE_08_research.md` | Research: crime, public health, government cloud | 82 | 263,000 | 1.1 MB |
 | 09 | `bundles/IS_BUNDLE_09_news.md` | News | 1338 | 850,000 | 3.4 MB |
 
@@ -313,11 +313,11 @@ The Journal, Concepts, Research and Glossary pages on **invisibleships.com** are
 |---|---|---|
 | `news/` | 1339 | Official releases and outside reporting, each summarised and linked to the original. |
 | `evidence/` | 478 | Each news article as captured on the day it was collected, credited to its publisher, with a change log. |
-| `journal/` | 431 | The primary record — dated entries and verbatim transcripts. |
+| `journal/` | 432 | The primary record — dated entries and verbatim transcripts. |
 | `references/` | 242 | The analysis and reference documents, chunked by section. |
 | `public-health/` | 109 | Suicide, overdose and the indicators around them. |
 | `glossary-site/` | 95 | Terms written for the site to explain the work. |
-| `concepts/` | 64 | The archive's arguments, each labelled by basis, origin, theme and reader. |
+| `concepts/` | 65 | The archive's arguments, each labelled by basis, origin, theme and reader. |
 | `government-cloud/` | 58 | Awards, deployments, litigation and capital flows. |
 | `crime/` | 55 | Nine findings, their row data, and every source behind them. |
 | `summaries/` | 31 | AI-assisted recaps of every part and month. They describe the record; they are not part of it. |
@@ -329,7 +329,7 @@ The Journal, Concepts, Research and Glossary pages on **invisibleships.com** are
 | `upcoming/` | 2 | Planning notes for content not yet written. Not completed entries — do not cite. |
 | `documents/` | 1 | The register of the source document series. |
 
-**Concepts** are labelled with a BASIS (documented 36 · structural 11 · pattern 9 · testimony 2), an ORIGIN (ai / author), a THEME and the readers they were written for. The tiers are ranked and never mixed inside one concept. A reader who accepts only `documented` concepts can rely on every one of those and set the rest aside.
+**Concepts** are labelled with a BASIS (documented 37 · structural 11 · pattern 9 · testimony 2), an ORIGIN (ai / author), a THEME and the readers they were written for. The tiers are ranked and never mixed inside one concept. A reader who accepts only `documented` concepts can rely on every one of those and set the rest aside.
 
 **Evidence tiers.** Every figure in the research folders carries one:
 - **A — documented.** A primary source states it: an agency table, a court record, a statistical release.
