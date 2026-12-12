@@ -1,6 +1,6 @@
 # Invisible Ships — start here
 
-*The research archive behind invisibleships.com, compiled by Sean C. Harris · generated 2026-12-09 · 2,975 files · about 2,581,000 words*
+*The research archive behind invisibleships.com, compiled by Sean C. Harris · generated 2026-12-12 · 2,975 files · about 2,581,000 words*
 
 This is the first file to read, for a person or for an AI assistant. It covers:
 1. Instructions for an AI assistant that has been given this archive

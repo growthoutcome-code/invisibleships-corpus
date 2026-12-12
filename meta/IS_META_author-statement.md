@@ -26,7 +26,7 @@ The sections below are here so readers can check who I am for themselves. Damagi
 
 - UX / Product Designer, lead and senior roles, 12+ years
 - [LinkedIn](https://www.linkedin.com/in/growthoutcome)
-- [Portfolio](https://seanharr.is)
+- [Portfolio](https://seanharrisdesign.com)
 - Founder, Design Leaders meetup, Denver, CO — Sponsored industry events and workshops on design leadership, 1+ year
 
 ## Self-development

@@ -4,7 +4,7 @@ title: "Concepts, glossary and terms"
 collection: bundles
 doc_type: bundle
 files: 183
-approx_tokens: 185,936
+approx_tokens: 185,938
 contains: [concepts, glossary, glossary-site, meta]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -9242,7 +9242,7 @@ The sections below are here so readers can check who I am for themselves. Damagi
 
 - UX / Product Designer, lead and senior roles, 12+ years
 - [LinkedIn](https://www.linkedin.com/in/growthoutcome)
-- [Portfolio](https://seanharr.is)
+- [Portfolio](https://seanharrisdesign.com)
 - Founder, Design Leaders meetup, Denver, CO — Sponsored industry events and workshops on design leadership, 1+ year
 
 ## Self-development
