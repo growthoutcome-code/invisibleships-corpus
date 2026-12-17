@@ -20,6 +20,7 @@ stage: sentenced
 related: 
 summary_status: draft
 found_via: web search (Russian, Mediazona, 10-13 Nov 2026 window); Mediazona presents the FSB's account, citing the court and TASS (state media); title translated and reworded from the Russian; defendants not named
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

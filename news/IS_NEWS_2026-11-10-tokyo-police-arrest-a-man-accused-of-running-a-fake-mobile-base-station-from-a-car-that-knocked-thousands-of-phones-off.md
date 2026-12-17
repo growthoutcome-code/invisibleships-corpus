@@ -18,6 +18,7 @@ stage: arrested
 related: 
 summary_status: draft
 found_via: web search (carried over from the 12 Nov run: fake base station); the arrest is confirmed by the Ministry of Internal Affairs and Communications Kanto bureau release of 9 Nov (https://www.soumu.go.jp/soutsu/kanto/press/2026/1109k2.html); suspect not named
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

@@ -20,6 +20,7 @@ stage:
 related: 
 summary_status: draft
 found_via: web search (French, cyberattaque, 10-13 Nov 2026 window); date and details read from the franceinfo/AFP report; title translated from the French
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

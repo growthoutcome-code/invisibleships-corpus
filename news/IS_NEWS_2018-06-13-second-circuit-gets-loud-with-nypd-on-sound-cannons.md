@@ -18,6 +18,7 @@ stage: settled
 related: 2011-09-21-bystander-sues-city-of-pittsburgh-over-pain-and-hearing-loss-caused-by-lrad
 summary_status: draft
 found_via: bullhorn and symptoms research (4 Dec 2026); date set to the ruling it reports (Edrei v. Bratton, 2d Cir. No. 17-2065, 13 Jun 2018: https://law.justia.com/cases/federal/appellate-courts/ca2/17-2065/17-2065-2018-06-13.html); the page shows only a site date of 23 Apr 2025, confirm the article's own date line; settlement: New York Law Journal, 19 Apr 2021 (https://law.com/newyorklawjournal/2021/04/19/new-york-city-reaches-settlement-over-police-use-of-sound-cannon-in-protest)
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

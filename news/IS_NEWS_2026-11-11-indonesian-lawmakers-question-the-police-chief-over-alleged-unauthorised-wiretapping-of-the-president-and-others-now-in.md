@@ -18,6 +18,7 @@ stage: arrested
 related: 
 summary_status: draft
 found_via: acknowledgement watch, English search (line crossed: unlawful use of government surveillance, 10-13 Nov 2026 window); date and details read from the AP report; the story first broke on 3 Nov, the parliamentary hearing and treason inquiry are new; officers not named
+source_status: unreachable 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

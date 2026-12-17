@@ -18,6 +18,7 @@ stage: settled
 related: 2018-06-13-second-circuit-gets-loud-with-nypd-on-sound-cannons
 summary_status: draft
 found_via: bullhorn and symptoms research (4 Dec 2026); date confirmed on the page by Sean; settlement: ACLU-PA release (https://www.aclupa.org/?p=8389) and WESA, 14 Nov 2012 (https://www.wesa.fm/politics-government/2012-11-14/city-settles-g20-suits-for-215-000); case formally ended Aug 2013 (WESA)
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

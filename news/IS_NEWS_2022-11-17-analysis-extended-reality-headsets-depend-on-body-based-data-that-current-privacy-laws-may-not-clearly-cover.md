@@ -20,6 +20,7 @@ kind: analysis
 commentator: Daniel Berrick and Jameson Spivack
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 23 Nov 2026; FPF AI listing, oldest first from late 2022; second part of a two-part series on extended reality data flows; read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

@@ -18,10 +18,10 @@ confirm the text is exactly what was captured.
 
 ## What is here
 
-- 477 files, one per News item (`IS_EVD_<slug>.md`, matching `news/IS_NEWS_<slug>.md`).
-- 469 captured in full; 8 could not be captured (paywall, block or
+- 702 files, one per News item (`IS_EVD_<slug>.md`, matching `news/IS_NEWS_<slug>.md`).
+- 691 captured in full; 11 could not be captured (paywall, block or
   error), and say why. The Internet Archive copy is the record for those.
-- 140 are U.S. federal government pages (public domain).
+- 204 are U.S. federal government pages (public domain).
 - 1 have changed since capture, and 1 are no longer available. Each
   change is in that file's change log.
 

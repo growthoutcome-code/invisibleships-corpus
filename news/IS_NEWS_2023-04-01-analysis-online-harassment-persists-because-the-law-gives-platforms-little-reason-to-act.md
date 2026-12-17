@@ -20,6 +20,7 @@ kind: analysis
 commentator: Danielle Citron
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; Spring 2023 issue (No. 68), dated to the year, the day shown is a placeholder; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

@@ -20,6 +20,7 @@ kind: analysis
 commentator: Future of Privacy Forum
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; backlog row from FPF AI listing page 19; read from the original; an unsigned one-paragraph statement, credited to the organization; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

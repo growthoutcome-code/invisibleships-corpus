@@ -20,6 +20,7 @@ stage:
 related: 
 summary_status: draft
 found_via: web search (Arabic, facial recognition, 10-13 Nov 2026 window); details read from the Youm7 report; title translated and reworded from the Arabic
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

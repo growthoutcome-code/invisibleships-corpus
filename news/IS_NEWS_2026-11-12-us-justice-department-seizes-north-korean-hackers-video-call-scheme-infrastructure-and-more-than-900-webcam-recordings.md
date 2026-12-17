@@ -18,6 +18,7 @@ stage:
 related: 
 summary_status: draft
 found_via: justice.gov Office of Public Affairs feed (10-13 Nov 2026 window); details read from the release (No. 26-1356); no one is charged in the release
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

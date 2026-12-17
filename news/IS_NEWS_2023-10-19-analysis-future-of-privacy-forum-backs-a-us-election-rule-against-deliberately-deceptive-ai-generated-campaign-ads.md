@@ -20,6 +20,7 @@ kind: analysis
 commentator: Amber Ezzell
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; backlog row from FPF AI listing page 19; the blog page is a pointer, so the summary is read from the linked comment letter (PDF, 16 Oct 2023) signed by the author; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

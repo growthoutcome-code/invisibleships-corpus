@@ -20,6 +20,7 @@ stage: convicted
 related: 
 summary_status: draft
 found_via: web search (Persian, Iran International and Radio Farda homepages, 10-13 Nov 2026 window); the journalists work for the publisher itself; also reported by Radio Farda and Monte Carlo Doualiya (citing Reuters); title translated and reworded from the Persian; defendants not named
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

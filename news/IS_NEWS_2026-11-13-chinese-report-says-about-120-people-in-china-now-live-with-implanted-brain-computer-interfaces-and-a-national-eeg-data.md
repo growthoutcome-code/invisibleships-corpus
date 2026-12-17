@@ -20,6 +20,7 @@ stage:
 related: 
 summary_status: draft
 found_via: web search (Chinese, 脑机接口, 10-13 Nov 2026 window); The Paper is state-owned, so its figures are attributed to it; title translated and reworded from the Chinese
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

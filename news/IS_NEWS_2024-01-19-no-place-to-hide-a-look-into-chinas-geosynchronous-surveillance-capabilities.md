@@ -18,6 +18,7 @@ stage:
 related: 
 summary_status: draft
 found_via: satellite research (4 Dec 2026); the page carries no date; date from a RAND testimony that cites it as 19 Jan 2024 (https://www.rand.org/content/dam/rand/pubs/testimonies/CTA3900/CTA3951-2/RAND_CTA3951-2.pdf)
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

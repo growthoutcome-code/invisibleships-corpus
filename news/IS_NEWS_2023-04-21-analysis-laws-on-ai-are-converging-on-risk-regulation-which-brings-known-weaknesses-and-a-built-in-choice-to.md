@@ -20,6 +20,7 @@ kind: analysis
 commentator: Margot E. Kaminski
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; an essay drawn from her longer paper on AI risk regulation
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

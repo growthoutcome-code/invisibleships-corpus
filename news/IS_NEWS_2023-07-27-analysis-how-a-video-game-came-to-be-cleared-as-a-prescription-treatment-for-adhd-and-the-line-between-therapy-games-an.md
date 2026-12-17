@@ -20,6 +20,7 @@ kind: analysis
 commentator: Christine Strauss
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 30 Nov 2026; Law and Biosciences Blog listed in full through the site's post index; read from the original (Part II; Part I, the same day, describes the product and is not written separately); product and company names left out; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
