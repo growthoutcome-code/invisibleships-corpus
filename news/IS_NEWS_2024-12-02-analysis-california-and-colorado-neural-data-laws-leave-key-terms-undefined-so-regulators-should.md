@@ -20,6 +20,7 @@ kind: analysis
 commentator: Walter Johnson
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill (analysis-backlog.md), 19 Nov 2026; listed by web search of the Law and Biosciences Blog and read from the original
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

@@ -20,6 +20,7 @@ kind: analysis
 commentator: Gabriela Zanfir-Fortuna
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 11 (listed this run); the FPF page of 12 Feb 2025 (https://fpf.org/blog/why-data-protection-legislation-offers-a-powerful-tool-for-regulating-ai/) is an excerpt, so the full essay was read on the LSE blog; read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

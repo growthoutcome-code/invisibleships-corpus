@@ -20,6 +20,7 @@ kind: analysis
 commentator: Tatiana Rice
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; backlog row from FPF AI listing page 16 (queued 25 Nov 2026); read from the original; a short post that points to the bill text and a fact sheet; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

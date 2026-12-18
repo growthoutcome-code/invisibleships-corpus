@@ -20,6 +20,7 @@ kind: analysis
 commentator: Samuel Adams, Stacey Gray, Aaron Massey and Rob van Eijk
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; queued 26 Nov (the post is a pointer); read from the linked report PDF (2025 update: https://fpf.org/wp-content/uploads/2025/04/FPF_Confidential_Computing_Digital_R3_-_2025_Update.pdf), whose authors are credited; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

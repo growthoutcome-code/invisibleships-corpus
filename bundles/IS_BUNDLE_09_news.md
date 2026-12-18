@@ -3,8 +3,8 @@ id: IS-BUNDLE-09-NEWS
 title: "News"
 collection: bundles
 doc_type: bundle
-files: 1523
-approx_tokens: 890,070
+files: 1547
+approx_tokens: 905,546
 contains: [news]
 author: Sean C. Harris
 copyright: © 2026 Sean C. Harris. All Rights Reserved.
@@ -15,7 +15,7 @@ disclaimer: meta/IS_META_terms.md
 
 Official releases and outside reporting, one item per section, each summarised and linked.
 
-This file joins 1523 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
+This file joins 1547 files from the Invisible Ships archive so it can be uploaded to an AI assistant in one piece. Each file starts with a line `===== FILE: <path> · ID: <id> =====` and keeps its metadata header; cite the ID. Nothing has been rewritten. The disclaimer below applies to every file in this bundle (it is repeated at the end of each file in the full archive). For how to use this with an AI, read bundle 01 or `00-START-HERE.md`.
 
 > **Critical Disclaimer.** Transcripts and statements recorded in this archive are external communications and do NOT represent the author's beliefs, views, or intent. Nothing here accuses, blames, or alleges malfeasance by any named person, company, or government body, and all of this information requires independent verification. Full terms: `meta/IS_META_terms.md` and https://www.invisibleships.com/disclaimer.
 
@@ -1499,7 +1499,10 @@ This file joins 1523 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-14-a-russian-draft-law-would-let-the-digital-ministry-cap-citizens-foreign-internet-traffic-with-a-50-gigabyte-monthly-limit-reported.md` — A Russian draft law would let the digital ministry cap citizens' foreign internet traffic, with a 50-gigabyte monthly limit reportedly under discussion, exile media report
 - `news/IS_NEWS_2026-12-14-albania-says-it-used-facial-recognition-to-identify-protesters-suspected-of-violence-as-a-smart-city-surveillance-contract-draws-s.md` — Albania says it used facial recognition to identify protesters suspected of violence, as a smart-city surveillance contract draws scrutiny
 - `news/IS_NEWS_2026-12-14-amnesty-international-says-a-us-and-a-uk-company-supplied-or-marketed-phone-hacking-exploits-used-with-predator-spyware-against-jo.md` — Amnesty International says a US and a UK company supplied or marketed phone-hacking exploits used with Predator spyware against journalists and activists
+- `news/IS_NEWS_2026-12-14-analysis-physical-ai-trained-on-real-world-video-audio-and-sensor-data-will-test-eu-data-protection-principles-including-bystander-privacy.md` — Physical AI trained on real-world video, audio and sensor data will test EU data-protection principles, including bystander privacy
+- `news/IS_NEWS_2026-12-14-analysis-shared-care-strains-one-person-consent-2026-bills-on-ageing-caregiving-and-ai-chatbots-for-older-adults.md` — Shared care strains one-person consent: 2026 bills on ageing, caregiving and AI chatbots for older adults
 - `news/IS_NEWS_2026-12-14-belarus-opens-proceedings-in-absentia-against-six-exiled-belarusians-including-the-head-of-a-civic-initiative-already-labelled-ext.md` — Belarus opens proceedings in absentia against six exiled Belarusians, including the head of a civic initiative already labelled extremist, an exile outlet reports
+- `news/IS_NEWS_2026-12-14-chinas-state-news-agency-says-brain-computer-interface-research-is-moving-faster-into-clinical-use-including-a-dedicated-trial-ward-in.md` — China's state news agency says brain-computer interface research is moving faster into clinical use, including a dedicated trial ward in Tianjin
 - `news/IS_NEWS_2026-12-14-dhs-release-angel-family-advent-remembering-name.md` — DHS release: Angel Family Advent: Remembering [name]
 - `news/IS_NEWS_2026-12-14-dhs-release-bah-humbug-ice-lodges-detainer-for-illegal-alien-burglar-who-got-stuck-in-chimney.md` — DHS release: BAH, HUMBUG: ICE Lodges Detainer for Illegal Alien Burglar Who Got Stuck in Chimney
 - `news/IS_NEWS_2026-12-14-dhs-release-name-administration-delivers-19-straight-months-of-zero-releases-at-the-border.md` — DHS release: [name] Administration Delivers 19 Straight Months of Zero Releases at the Border
@@ -1524,7 +1527,9 @@ This file joins 1523 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-15-dhs-ccht-chronicle-december-2026.md` — DHS release: CCHT Chronicle: December 2026
 - `news/IS_NEWS_2026-12-15-dhs-release-angel-family-advent-remembering-name.md` — DHS release: Angel Family Advent: Remembering [name]
 - `news/IS_NEWS_2026-12-15-dhs-release-worst-of-the-worst-ice-arrests-kidnappers-drive-by-shooters-and-violent-assailants.md` — DHS release: WORST OF THE WORST: ICE Arrests Kidnappers, Drive-by Shooters, and Violent Assailants
+- `news/IS_NEWS_2026-12-15-health-canadas-annual-report-says-assisted-deaths-rose-8-per-cent-in-2025-to-17-953.md` — Health Canada's annual report says assisted deaths rose 8 per cent in 2025, to 17,953
 - `news/IS_NEWS_2026-12-15-russias-financial-monitoring-agency-proposes-freezing-peoples-bank-operations-for-up-to-30-days-when-their-details-only.md` — Russia's financial monitoring agency proposes freezing people's bank operations for up to 30 days when their details only partly match its list of terrorists and extremists
+- `news/IS_NEWS_2026-12-15-the-fda-approves-the-first-blood-test-that-screens-adults-aged-50-and-over-for-several-cancers-at-once.md` — The FDA approves the first blood test that screens adults aged 50 and over for several cancers at once
 - `news/IS_NEWS_2026-12-15-turkey-amends-its-search-regulation-to-require-strong-suspicion-and-a-judges-decision-before-suspects-computers-and-data-are-searc.md` — Turkey amends its search regulation to require strong suspicion and a judge's decision before suspects' computers and data are searched or copied, state news agency reports
 - `news/IS_NEWS_2026-12-15-ukraines-security-service-says-a-regional-tax-official-recruited-by-russias-fsb-through-a-messaging-channel-used-closed.md` — Ukraine's security service says a regional tax official recruited by Russia's FSB through a messaging channel used closed databases to gather data on defence plants and their managers
 - `news/IS_NEWS_2026-12-15-us-health-officials-are-building-a-vaccine-monitoring-system-from-medical-records-health-exchanges-and-health-apps-after.md` — US health officials are building a vaccine monitoring system from medical records, health exchanges and health apps after being refused broad access to an existing database, a health news outlet reports
@@ -1538,10 +1543,29 @@ This file joins 1523 files from the Invisible Ships archive so it can be uploade
 - `news/IS_NEWS_2026-12-15-white-house-release-the-name-route-for-international-peace-and-prosperity-accords-declaration.md` — White House release: The [name] Route for International Peace and Prosperity Accords Declaration
 - `news/IS_NEWS_2026-12-15-white-house-release-through-strong-leadership-president-name-delivers-american-energy-dominance-and-unleashes-american.md` — White House release: Through Strong Leadership, President [name] Delivers American Energy Dominance and Unleashes American Innovation
 - `news/IS_NEWS_2026-12-16-a-former-police-officer-in-victoria-australia-is-jailed-for-stalking-27-people-by-hiding-bluetooth-trackers-on-their-cars.md` — A former police officer in Victoria, Australia, is jailed for stalking 27 people by hiding Bluetooth trackers on their cars
+- `news/IS_NEWS_2026-12-16-belarus-opens-a-trial-in-absence-procedure-against-an-exiled-journalist.md` — Belarus opens a trial-in-absence procedure against an exiled journalist
+- `news/IS_NEWS_2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from.md` — Canada's intelligence service says shootings in Toronto bear the hallmarks of Iranian operations, and that a suspected agent was removed from the country
+- `news/IS_NEWS_2026-12-16-chinas-state-security-ministry-warns-that-location-data-from-more-than-40-million-japanese-phones-is-traded-abroad-citing-a-japanese.md` — China's state security ministry warns that location data from more than 40 million Japanese phones is traded abroad, citing a Japanese newspaper investigation
+- `news/IS_NEWS_2026-12-16-dhs-release-angel-family-advent-remembering-name.md` — DHS release: Angel Family Advent: Remembering [name]
+- `news/IS_NEWS_2026-12-16-dhs-release-dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-in-houston-texas-over-executive-order-forbidding-local-cooperation.md` — DHS release: DHS and DOJ Announce Lawsuit Against Sanctuary Politicians in Houston, Texas Over Executive Order Forbidding Local Cooperation with ICE
+- `news/IS_NEWS_2026-12-16-dhs-release-dhs-terminates-temporary-protected-status-for-sudan.md` — DHS release: DHS Terminates Temporary Protected Status for Sudan
+- `news/IS_NEWS_2026-12-16-dhs-release-ice-lodges-detainer-against-illegal-alien-from-mexico-after-he-burns-down-a-nursing-home.md` — DHS release: ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home
+- `news/IS_NEWS_2026-12-16-dhs-release-worst-of-the-worst-ice-arrests-murderers-statutory-rapists-and-violent-assailants.md` — DHS release: WORST OF THE WORST: ICE Arrests Murderers, Statutory Rapists, and Violent Assailants
+- `news/IS_NEWS_2026-12-16-exile-media-report-that-a-moscow-software-firm-used-ai-tools-to-build-a-fake-visa-app-that-let-recruiters-track-foreigners-sent-to-russias.md` — Exile media report that a Moscow software firm used AI tools to build a fake visa app that let recruiters track foreigners sent to Russia's war
+- `news/IS_NEWS_2026-12-16-german-parliaments-legal-affairs-committee-approves-three-month-retention-of-ip-addresses-extended-to-the-intelligence-services.md` — German parliament's legal affairs committee approves three-month retention of IP addresses, extended to the intelligence services
+- `news/IS_NEWS_2026-12-16-iran-international-reports-arrests-of-relatives-of-protesters-killed-in-january-and-a-bereaved-mothers-account-of-being-beaten-in-custody.md` — Iran International reports arrests of relatives of protesters killed in January, and a bereaved mother's account of being beaten in custody
+- `news/IS_NEWS_2026-12-16-paris-prosecutors-open-a-preliminary-inquiry-into-a-former-editor-of-a-russian-state-channels-french-service-for-not-joining-frances.md` — Paris prosecutors open a preliminary inquiry into a former editor of a Russian state channel's French service for not joining France's foreign-influence register
+- `news/IS_NEWS_2026-12-16-prosecutors-in-russias-sverdlovsk-region-propose-putting-families-of-people-convicted-of-treason-extremism-or-army-fakes-on-a-preventive.md` — Prosecutors in Russia's Sverdlovsk region propose putting families of people convicted of treason, extremism or army "fakes" on a preventive register
+- `news/IS_NEWS_2026-12-16-russian-universities-press-students-to-install-the-state-backed-messenger-max-some-threatening-to-bar-them-from-exams.md` — Russian universities press students to install the state-backed messenger Max, some threatening to bar them from exams
 - `news/IS_NEWS_2026-12-16-spains-national-court-sentences-a-former-interior-minister-and-his-security-chief-to-more-than-12-years-over-a-covert-police.md` — Spain's National Court sentences a former interior minister and his security chief to more than 12 years over a covert police operation to obtain a party treasurer's files
 - `news/IS_NEWS_2026-12-16-taiwans-security-bureau-says-it-found-about-630-venues-near-military-bases-that-china-could-use-to-cultivate-soldiers-now.md` — Taiwan's security bureau says it found about 630 venues near military bases that China could use to cultivate soldiers, now inspected regularly by police
 - `news/IS_NEWS_2026-12-16-ukraines-security-service-warns-that-russian-services-lure-soldiers-and-activists-with-invitations-to-fake-events-and-that.md` — Ukraine's security service warns that Russian services lure soldiers and activists with invitations to fake events, and that donated cars may carry trackers or listening devices
 - `news/IS_NEWS_2026-12-16-un-human-rights-experts-call-on-belarus-to-stop-pressuring-students-of-an-exiled-university-in-lithuania-and-their-families.md` — UN human rights experts call on Belarus to stop pressuring students of an exiled university in Lithuania and their families, and call it transnational repression
+- `news/IS_NEWS_2026-12-16-white-house-release-congressional-bill-h-r-185-vetoed.md` — White House release: Congressional Bill H.R. 185 Vetoed
+- `news/IS_NEWS_2026-12-16-white-house-release-first-lady-name-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law.md` — White House release: First Lady [name] Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law
+- `news/IS_NEWS_2026-12-16-white-house-release-joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade.md` — White House release: JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE
+- `news/IS_NEWS_2026-12-16-white-house-release-president-name-s-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami.md` — White House release: President [name]’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami
+- `news/IS_NEWS_2026-12-16-white-house-release-time-has-now-run-out-dni-name-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national.md` — White House release: “Time Has Now Run Out” – DNI [name] Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool
 - `news/IS_NEWS_undated-anomalous-health-incidents.md` — Anomalous health incidents
 - `news/IS_NEWS_undated-critical-information-infrastructure-of-russia-fstec-fsb.md` — Critical Information Infrastructure of Russia (FSTEC/FSB)
 
@@ -1560,28 +1584,28 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1522 items, 2011-09-21 to 2026-12-16: 554 official, 398 news, 349 analysis, 190 trade press, 31 research.
-- 1522 of 1522 carry a summary so far; the rest say so.
+- 1546 items, 2011-09-21 to 2026-12-16: 566 official, 408 news, 351 analysis, 190 trade press, 31 research.
+- 1546 of 1546 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 431 |
-|  | 220 |
-| Courts & litigation | 164 |
+| Regulation & law | 440 |
+|  | 226 |
+| Courts & litigation | 165 |
 | Contracts & deployments | 157 |
-| Espionage & foreign agents | 133 |
-| Research & breakthroughs | 104 |
-| Transnational repression | 73 |
+| Espionage & foreign agents | 135 |
+| Research & breakthroughs | 105 |
+| Transnational repression | 76 |
 | Technology theft & export control | 67 |
-| Reports & statistics | 62 |
+| Reports & statistics | 63 |
 | Outages & disruptions | 28 |
 | Public health | 27 |
 | Murder for hire & violent plots | 26 |
 | Protests | 16 |
-| Global conflict | 14 |
+| Global conflict | 15 |
 
 ## Fields
 
@@ -8537,6 +8561,7 @@ kind: analysis
 commentator: Josh Lee Kok Thong
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; backlog row from FPF AI listing page 18; read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -8609,6 +8634,7 @@ kind: analysis
 commentator: Daniel J. Solove
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill (analysis-backlog.md), 19 Nov 2026; listed from the TeachPrivacy AI category archive and read from the original
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -8646,6 +8672,7 @@ kind: analysis
 commentator: Jordan Wrigley
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; backlog row from FPF AI listing page 17 (queued 25 Nov 2026); read from the original; the post is two short paragraphs and links to no separate report, so only the post is summarised; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -8754,6 +8781,7 @@ kind: analysis
 commentator: Niharika Vattikonda
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 17 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -8826,6 +8854,7 @@ kind: analysis
 commentator: Jules Polonetsky
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 17 (listed this run); read from the original; a short statement; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -8900,6 +8929,7 @@ kind: analysis
 commentator: Bailey Sanchez
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 17 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -8972,6 +9002,7 @@ kind: analysis
 commentator: Anne J. Flanagan
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 17 (listed this run); read from the original; a short statement quoting the author; office-holder's name left out of title and summary; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9044,6 +9075,7 @@ kind: analysis
 commentator: Suzan Slijpen, Mauritz Kop and I. Glenn Cohen
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 30 Nov 2026; Law and Biosciences Blog listed in full through the site's post index; read from the original (cross-posted with the Petrie-Flom Center's Bill of Health blog on 4 Apr 2024); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9116,6 +9148,7 @@ kind: analysis
 commentator: Amber Ezzell
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 16 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9153,6 +9186,7 @@ kind: analysis
 commentator: Margot E. Kaminski and Meg Leta Jones
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; essay "Constructing AI Speech", 133 Yale L.J. Forum 1212 (2024); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9190,6 +9224,7 @@ kind: analysis
 commentator: Yirong Sun and Jingxian Zeng
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 16 (listed this run); read from the original (guest post); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9227,6 +9262,7 @@ kind: analysis
 commentator: David Sallay
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 16 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9264,6 +9300,7 @@ kind: analysis
 commentator: Tatiana Rice
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 16 (listed this run); read from the original; legislator's name left out; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9301,6 +9338,7 @@ kind: analysis
 commentator: Daniel J. Solove
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill, 18 Nov 2026; read from the original
+source_status: unreadable 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9338,6 +9376,7 @@ kind: analysis
 commentator: Jameson Spivack
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 25 Nov 2026; FPF AI listing page 16 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9480,6 +9519,7 @@ kind: analysis
 commentator: Beth Do
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; backlog row from FPF AI listing page 16 (queued 25 Nov 2026); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9587,6 +9627,7 @@ kind: analysis
 commentator: Tatiana Rice
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; backlog row from FPF AI listing page 16 (queued 25 Nov 2026); read from the original; a short post that points to the bill text and a fact sheet; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9624,6 +9665,7 @@ kind: analysis
 commentator: Dominic Paulger
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; backlog row from FPF AI listing page 16 (queued 25 Nov 2026); read from the original; the post summarises a longer report, which was not read; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9661,6 +9703,7 @@ kind: analysis
 commentator: Woodrow Hartzog
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 21 Nov 2026; read from the essay PDF (26 Yale J.L. & Tech. 595, 2024); the essay gives the year only, so the date is the year and the day shown is a placeholder; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9698,6 +9741,7 @@ kind: analysis
 commentator: Danielle Keats Citron
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; essay "A More Perfect Privacy", 104 B.U. L. Rev. 1073 (2024), read from the free PDF; the essay gives the year only, so the date is the year and the day shown is a placeholder; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9735,6 +9779,7 @@ kind: analysis
 commentator: Eduardo Bertoni and Marcello Ienca
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; the Council of Europe link refused automated access, so the paper was read from the identical copy hosted by Columbia Global Freedom of Expression (https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2024/08/Expert-Report-Neuroscience.docx.pdf); prepared for the committee's 46th plenary, 5 June 2024, dated to the month; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9772,6 +9817,7 @@ kind: analysis
 commentator: Daniel Berrick
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 15 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9809,6 +9855,7 @@ kind: analysis
 commentator: Bianca-Ioana Marcu
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 15 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9846,6 +9893,7 @@ kind: analysis
 commentator: Stacey Gray
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 15 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9883,6 +9931,7 @@ kind: analysis
 commentator: Daniel J. Solove
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill (analysis-backlog.md), 19 Nov 2026; listed from the TeachPrivacy AI category archive and read from the original
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9955,6 +10004,7 @@ kind: analysis
 commentator: Daniel J. Solove
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill (analysis-backlog.md), 19 Nov 2026; listed from the TeachPrivacy AI category archive and read from the original
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -9992,6 +10042,7 @@ kind: analysis
 commentator: Tatiana Rice and Samuel Adams
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 15 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10029,6 +10080,7 @@ kind: analysis
 commentator: Ryan Calo
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; prepared written testimony for the hearing "The Need to Protect Americans' Privacy and the AI Accelerant"; listed by web search
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10066,6 +10118,7 @@ kind: analysis
 commentator: José M. Muñoz
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; listed by web search of Tech Policy Press
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10103,6 +10156,7 @@ kind: analysis
 commentator: Samuel Adams, Stacey Gray, Aaron Massey and Rob van Eijk
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; queued 26 Nov (the post is a pointer); read from the linked report PDF (2025 update: https://fpf.org/wp-content/uploads/2025/04/FPF_Confidential_Computing_Digital_R3_-_2025_Update.pdf), whose authors are credited; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10140,6 +10194,7 @@ kind: analysis
 commentator: Gabriele Cifrodelli and Lilian Edwards
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; first published on the Kluwer Copyright Blog (old address copyrightblog.kluweriplaw.com redirects here) and reposted by CREATe on 25 July 2024; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10350,6 +10405,7 @@ kind: analysis
 commentator: Future of Privacy Forum
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 14 (listed this run); read from the original; an unsigned short statement, credited to the organization; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10422,6 +10478,7 @@ kind: analysis
 commentator: Adonne Washington and Tatiana Rice
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 14 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10529,6 +10586,7 @@ kind: analysis
 commentator: Aaron Massey
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 14 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10743,6 +10801,7 @@ kind: analysis
 commentator: Bilal Mohamed
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 14 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10780,6 +10839,7 @@ kind: analysis
 commentator: Tatiana Rice
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 13 (listed this run); read from the original; the post summarises a longer report, which was not read; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10817,6 +10877,7 @@ kind: analysis
 commentator: Bojana Bellamy and Eduardo Bertoni
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; listed by web search of Tech Policy Press
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10890,6 +10951,7 @@ kind: analysis
 commentator: Jordan Wrigley and Judy Wang
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 13 (listed this run); read from the original; the full analysis is for members only, so only the public post is summarised; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -10927,6 +10989,7 @@ kind: analysis
 commentator: Jameson Spivack
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; queued 26 Nov (the post is a pointer); read from the linked report PDF (https://fpf.org/wp-content/uploads/2024/10/Synthetic-Content-Report-Oct-2024.pdf); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11072,6 +11135,7 @@ kind: analysis
 commentator: Jordan Francis, Beth Do and Stacey Gray
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 13 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11109,6 +11173,7 @@ kind: analysis
 commentator: Maria Badillo
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 13 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11146,6 +11211,7 @@ kind: analysis
 commentator: Jameson Spivack
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 13 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11219,6 +11285,7 @@ kind: analysis
 commentator: Chuma Akana and Mercy King'ori
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 12 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11256,6 +11323,7 @@ kind: analysis
 commentator: Daniel J. Solove
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill, 18 Nov 2026; read from the original
+source_status: unreadable 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11327,6 +11395,7 @@ kind: analysis
 commentator: Walter Johnson
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill (analysis-backlog.md), 19 Nov 2026; listed by web search of the Law and Biosciences Blog and read from the original
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11400,6 +11469,7 @@ kind: analysis
 commentator: Daniel J. Solove
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; listed in analysis-backlog.md
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11437,6 +11507,7 @@ kind: analysis
 commentator: Susie Alegre
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; listed from her Tech Policy Press author page
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11474,6 +11545,7 @@ kind: analysis
 commentator: Daniel Berrick
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; queued 26 Nov; read from the press release, which states the findings (report: https://fpf.org/wp-content/uploads/2025/04/FPF_AI_Governance_Behind_the_Scenes_Digital_-_2025_Update.pdf, not read in full); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11511,6 +11583,7 @@ kind: analysis
 commentator: Margot E. Kaminski
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; a guest post in a book symposium; listed by web search
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11548,6 +11621,7 @@ kind: analysis
 commentator: Keir Lamont
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 12 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11621,6 +11695,7 @@ kind: analysis
 commentator: Dominic Paulger
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 12 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11799,6 +11874,7 @@ kind: analysis
 commentator: Jules Polonetsky
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; FPF AI listing page 12 (listed this run); the FPF page of 13 Jan 2025 is an excerpt, so the full op-ed was read on Tech Policy Press; read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -11942,6 +12018,7 @@ kind: analysis
 commentator: Gabriela Zanfir-Fortuna
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 11 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12085,6 +12162,7 @@ kind: analysis
 commentator: Daniel Berrick
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 11 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12122,6 +12200,7 @@ kind: analysis
 commentator: Danielle Citron
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12159,6 +12238,7 @@ kind: analysis
 commentator: Gabriela Zanfir-Fortuna
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 11 (listed this run); the FPF page of 12 Feb 2025 (https://fpf.org/blog/why-data-protection-legislation-offers-a-powerful-tool-for-regulating-ai/) is an excerpt, so the full essay was read on the LSE blog; read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12230,6 +12310,7 @@ kind: analysis
 commentator: Jordan Francis and Keir Lamont
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 11 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12267,6 +12348,7 @@ kind: analysis
 commentator: Christopher Kuner and Gabriela Zanfir-Fortuna
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 11 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12304,6 +12386,7 @@ kind: analysis
 commentator: Gabriela Rios
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; listed in analysis-backlog.md; checked to fit: health-data privacy including mental-health and wearable data, with AI in healthcare
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -12341,6 +12424,7 @@ kind: analysis
 commentator: Woodrow Hartzog, Neil Richards, Ryan Durrie and Jordan Francis
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 23 Nov 2026; found while searching for Hartzog's free writing; read from the free PDF, a 46-page draft headed [2025] and created 17 March 2025, dated to the month, the day shown is a placeholder; a later paper cites it as forthcoming in the Florida Law Review (2026); develops the argument of his September 2023 Senate testimony, already on the site; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
@@ -55073,6 +55157,84 @@ Amnesty International says its "Hidden Exploits" investigation, produced with Li
 According to Amnesty's forensic analysis, exploits from the US company were used in attacks on journalists and opposition figures in Greece, Egypt and Angola. Amnesty reports that the US company denied all knowledge of how its tools were deployed, and that the UK company and a related firm said they had never knowingly supplied anything to Intellexa. These are Amnesty's findings, and the companies dispute them.
 
 
+===== FILE: news/IS_NEWS_2026-12-14-analysis-physical-ai-trained-on-real-world-video-audio-and-sensor-data-will-test-eu-data-protection-principles-including-bystander-privacy.md · ID: IS-NEWS-2026-12-14-ANALYSIS-PHYSICAL-AI-TRAINED-ON-REAL-WORLD-VIDEO-AUDIO-AND-SENSOR-DATA-WILL-TEST-EU-DATA-PROTECTION-PRINCIPLES-INCLUDING-BYSTANDER-PRIVACY =====
+
+```yaml
+id: IS-NEWS-2026-12-14-ANALYSIS-PHYSICAL-AI-TRAINED-ON-REAL-WORLD-VIDEO-AUDIO-AND-SENSOR-DATA-WILL-TEST-EU-DATA-PROTECTION-PRINCIPLES-INCLUDING-BYSTANDER-PRIVACY
+slug: 2026-12-14-analysis-physical-ai-trained-on-real-world-video-audio-and-sensor-data-will-test-eu-data-protection-principles-including-bystander-privacy
+title: Physical AI trained on real-world video, audio and sensor data will test EU data-protection principles, including bystander privacy
+collection: news
+doc_type: analysis-item
+date: 2026-12-14
+date_precision: day
+publisher: Tech Policy Press
+source_type: Analysis
+issuing_office:
+url: https://www.techpolicy.press/is-eu-privacy-law-ready-for-physical-ai
+archived_url:
+industry: Artificial intelligence · Neurotechnology
+event: Regulation & law
+country: European Union
+stage:
+related:
+kind: analysis
+commentator: Bianca-Ioana Marcu
+summary_status: draft
+found_via: thought-leader analysis (decision 0031), web search of Tech Policy Press, 17 Dec 2026; the author is the Future of Privacy Forum's managing director for Europe; read from the original; title in our own words
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Physical AI trained on real-world video, audio and sensor data will test EU data-protection principles, including bystander privacy
+
+*Bianca-Ioana Marcu, Tech Policy Press, 2026-12-14. Original: <https://www.techpolicy.press/is-eu-privacy-law-ready-for-physical-ai>*
+
+Bianca-Ioana Marcu argues that "physical AI" systems, trained on real-world video, audio and sensor data, will test the EU's core data-protection principles of necessity, proportionality and data minimisation. In her view, cheaper and more accurate re-identification will make bystanders' privacy, and the loss of what she calls "practical obscurity", central questions.
+
+She names neurotechnologies as another source of pressure on the same rules, and says policymakers must choose between new technology-specific rules and stronger enforcement of existing law.
+
+
+===== FILE: news/IS_NEWS_2026-12-14-analysis-shared-care-strains-one-person-consent-2026-bills-on-ageing-caregiving-and-ai-chatbots-for-older-adults.md · ID: IS-NEWS-2026-12-14-ANALYSIS-SHARED-CARE-STRAINS-ONE-PERSON-CONSENT-2026-BILLS-ON-AGEING-CAREGIVING-AND-AI-CHATBOTS-FOR-OLDER-ADULTS =====
+
+```yaml
+id: IS-NEWS-2026-12-14-ANALYSIS-SHARED-CARE-STRAINS-ONE-PERSON-CONSENT-2026-BILLS-ON-AGEING-CAREGIVING-AND-AI-CHATBOTS-FOR-OLDER-ADULTS
+slug: 2026-12-14-analysis-shared-care-strains-one-person-consent-2026-bills-on-ageing-caregiving-and-ai-chatbots-for-older-adults
+title: Shared care strains one-person consent: 2026 bills on ageing, caregiving and AI chatbots for older adults
+collection: news
+doc_type: analysis-item
+date: 2026-12-14
+date_precision: day
+publisher: Future of Privacy Forum
+source_type: Analysis
+issuing_office:
+url: https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/
+archived_url:
+industry: Artificial intelligence · Biotechnology & health
+event: Regulation & law
+country: United States
+stage:
+related:
+kind: analysis
+commentator: Jordan Wrigley
+summary_status: draft
+found_via: thought-leader analysis (decision 0031), web search of the Future of Privacy Forum blog, 17 Dec 2026; read from the original; title in our own words
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Shared care strains one-person consent: 2026 bills on ageing, caregiving and AI chatbots for older adults
+
+*Jordan Wrigley, Future of Privacy Forum, 2026-12-14. Original: <https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/>*
+
+Jordan Wrigley uses three 2026 federal bills to show lawmakers' growing attention to health data, consumer technology and caregiving: counting caregivers in national surveys, a National Academies study of AI's effects on older adults, and safety rules for chatbots used by seniors.
+
+Wrigley argues that consent from one person often fails when care is shared, and recommends defaults that fit the context, consent from both the older adult and the caregiver, and simple, accessible design.
+
+
 ===== FILE: news/IS_NEWS_2026-12-14-belarus-opens-proceedings-in-absentia-against-six-exiled-belarusians-including-the-head-of-a-civic-initiative-already-labelled-ext.md · ID: IS-NEWS-2026-12-14-BELARUS-OPENS-PROCEEDINGS-IN-ABSENTIA-AGAINST-SIX-EXILED-BELARUSIANS-INCLUDING-THE-HEAD-OF-A-CIVIC-INITIATIVE-ALREADY-LABELLED-EXT =====
 
 ```yaml
@@ -55109,6 +55271,45 @@ disclaimer: meta/IS_META_terms.md
 Zerkalo reports that Belarus's Investigative Committee opened "special proceedings" on 11 December against six Belarusians, including the head of the civic initiative Honest People, which the security services have declared an "extremist formation". The six are told to appear before the committee in Vitebsk.
 
 The outlet explains that special proceedings end in a trial and sentence in absentia, and recalls that similar proceedings were opened against four members of the initiative in 2025 and that its head was sentenced in absentia to four years in 2024. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-14-chinas-state-news-agency-says-brain-computer-interface-research-is-moving-faster-into-clinical-use-including-a-dedicated-trial-ward-in.md · ID: IS-NEWS-2026-12-14-CHINAS-STATE-NEWS-AGENCY-SAYS-BRAIN-COMPUTER-INTERFACE-RESEARCH-IS-MOVING-FASTER-INTO-CLINICAL-USE-INCLUDING-A-DEDICATED-TRIAL-WARD-IN =====
+
+```yaml
+id: IS-NEWS-2026-12-14-CHINAS-STATE-NEWS-AGENCY-SAYS-BRAIN-COMPUTER-INTERFACE-RESEARCH-IS-MOVING-FASTER-INTO-CLINICAL-USE-INCLUDING-A-DEDICATED-TRIAL-WARD-IN
+slug: 2026-12-14-chinas-state-news-agency-says-brain-computer-interface-research-is-moving-faster-into-clinical-use-including-a-dedicated-trial-ward-in
+title: China's state news agency says brain-computer interface research is moving faster into clinical use, including a dedicated trial ward in Tianjin
+title_original: 中国脑机接口科研成果加速走向临床应用
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-14
+date_precision: day
+publisher: Xinhua (state media)
+source_type: News
+issuing_office:
+url: https://www.news.cn/tech/20261214/3af12f7bf0c84cb69b49b79ec1c2f7f8/c.html
+archived_url:
+industry: Neurotechnology
+event: Research & breakthroughs
+country: China
+stage:
+related:
+summary_status: draft
+found_via: Chinese-language search, 17 Dec 2026; read from the original; Xinhua is China's state news agency, so its claims are attributed to it; title translated and reworded; the people quoted are not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# China's state news agency says brain-computer interface research is moving faster into clinical use, including a dedicated trial ward in Tianjin
+
+*Xinhua (state media), 2026-12-14. Original, in Chinese: <https://www.news.cn/tech/20261214/3af12f7bf0c84cb69b49b79ec1c2f7f8/c.html>. Title translated from the Chinese.*
+
+Xinhua, China's state news agency, reports from a conference in Tianjin on brain-computer interfaces in neuro-critical care. It says a multicentre clinical trial began in August 2025, and that a Tianjin hospital opened what the agency calls the country's first integrated brain-computer interface clinical trial ward in October 2025.
+
+The agency cites a count of more than 190 brain-computer interface companies in China, and quotes a member of the Chinese Academy of Sciences who hopes the technology will enter hospital wards "in a sound and orderly way". These are the agency's own accounts. (Summary translated from the Chinese.)
 
 
 ===== FILE: news/IS_NEWS_2026-12-14-dhs-release-angel-family-advent-remembering-name.md · ID: IS-NEWS-2026-12-14-DHS-RELEASE-ANGEL-FAMILY-ADVENT-REMEMBERING-NAME =====
@@ -56002,6 +56203,43 @@ DHS said ICE arrested five people on 14 December in Virginia, Arizona, Nevada, T
 The release quotes the Secretary of Homeland Security and repeats the department's figure of "19 straight months of zero releases" at the border. Its descriptions of the people arrested are the department's own. An immigration arrest is not a finding on any new charge.
 
 
+===== FILE: news/IS_NEWS_2026-12-15-health-canadas-annual-report-says-assisted-deaths-rose-8-per-cent-in-2025-to-17-953.md · ID: IS-NEWS-2026-12-15-HEALTH-CANADAS-ANNUAL-REPORT-SAYS-ASSISTED-DEATHS-ROSE-8-PER-CENT-IN-2025-TO-17-953 =====
+
+```yaml
+id: IS-NEWS-2026-12-15-HEALTH-CANADAS-ANNUAL-REPORT-SAYS-ASSISTED-DEATHS-ROSE-8-PER-CENT-IN-2025-TO-17-953
+slug: 2026-12-15-health-canadas-annual-report-says-assisted-deaths-rose-8-per-cent-in-2025-to-17-953
+title: Health Canada's annual report says assisted deaths rose 8 per cent in 2025, to 17,953
+collection: news
+doc_type: news-item
+date: 2026-12-15
+date_precision: day
+publisher: The Canadian Press (via Medicine Hat News)
+source_type: News
+issuing_office:
+url: https://medicinehatnews.com/news/national-news/2026/12/15/number-of-people-who-received-maid-rose-8-per-cent-in-2025/
+archived_url:
+industry: Biotechnology & health
+event: Reports & statistics
+country: Canada
+stage:
+related:
+summary_status: draft
+found_via: English-language search, 17 Dec 2026; read from the Canadian Press report as carried by Medicine Hat News; CBC's report of the same release refused automated requests and the report itself was not found on canada.ca; title in our own words
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Health Canada's annual report says assisted deaths rose 8 per cent in 2025, to 17,953
+
+*The Canadian Press (via Medicine Hat News), 2026-12-15. Original: <https://medicinehatnews.com/news/national-news/2026/12/15/number-of-people-who-received-maid-rose-8-per-cent-in-2025/>*
+
+The Canadian Press reports that Health Canada's annual report counts 17,953 people who received medical assistance in dying in 2025, up from 16,575 in 2024. According to the report, more than 95 per cent of them had a reasonably foreseeable death.
+
+The outlet says cases where death was not reasonably foreseeable rose by almost 10 per cent, after a 17 per cent rise the year before. It adds that a federal bill that would stop the planned expansion to people whose only condition is a mental illness must become law by 17 March.
+
+
 ===== FILE: news/IS_NEWS_2026-12-15-russias-financial-monitoring-agency-proposes-freezing-peoples-bank-operations-for-up-to-30-days-when-their-details-only.md · ID: IS-NEWS-2026-12-15-RUSSIAS-FINANCIAL-MONITORING-AGENCY-PROPOSES-FREEZING-PEOPLES-BANK-OPERATIONS-FOR-UP-TO-30-DAYS-WHEN-THEIR-DETAILS-ONLY =====
 
 ```yaml
@@ -56038,6 +56276,43 @@ disclaimer: meta/IS_META_terms.md
 Novaya Gazeta Europe, citing Vedomosti, reports that a revised draft law from Rosfinmonitoring would require banks to suspend a client's operations for five days when the client's details only partly match the agency's list of "terrorists and extremists" or UN lists, and let the agency extend the freeze to 30 days.
 
 According to the report, the list already holds more than 15,000 people, and the draft does not define a partial match; a state legal institute warned that the gap could invite corruption, and a banking-industry representative noted there is no way to lift a mistaken block early. The agency says the aim is to stop people avoiding restrictions by spelling their details differently. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-15-the-fda-approves-the-first-blood-test-that-screens-adults-aged-50-and-over-for-several-cancers-at-once.md · ID: IS-NEWS-2026-12-15-THE-FDA-APPROVES-THE-FIRST-BLOOD-TEST-THAT-SCREENS-ADULTS-AGED-50-AND-OVER-FOR-SEVERAL-CANCERS-AT-ONCE =====
+
+```yaml
+id: IS-NEWS-2026-12-15-THE-FDA-APPROVES-THE-FIRST-BLOOD-TEST-THAT-SCREENS-ADULTS-AGED-50-AND-OVER-FOR-SEVERAL-CANCERS-AT-ONCE
+slug: 2026-12-15-the-fda-approves-the-first-blood-test-that-screens-adults-aged-50-and-over-for-several-cancers-at-once
+title: The FDA approves the first blood test that screens adults aged 50 and over for several cancers at once
+collection: news
+doc_type: news-item
+date: 2026-12-15
+date_precision: day
+publisher: U.S. Food and Drug Administration
+source_type: Official
+issuing_office:
+url: https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older
+archived_url: https://web.archive.org/web/20261217060747/https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older
+industry: Biotechnology & health
+event: Regulation & law
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: health sources (step 5 c2), FDA press announcements, 17 Dec 2026; read from the agency's release, headline "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older"; title in our own words; the device and company are not named here
+source_status: unreachable 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# The FDA approves the first blood test that screens adults aged 50 and over for several cancers at once
+
+*U.S. Food and Drug Administration, 2026-12-15. Original: <https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older>*
+
+The FDA said it granted premarket approval to a prescription blood test that screens for several cancers, including pancreatic, ovarian and liver cancer, in adults aged 50 and over who are not already being evaluated for cancer.
+
+According to the agency, the test detected 35 per cent of cancers within 12 months in a study of about 35,000 adults, with a false-positive rate of 0.15 per cent, and 31.6 per cent in a study of more than 140,000 adults. The FDA said a negative result does not rule out cancer and that the test finds advanced cancers more often than early ones.
 
 
 ===== FILE: news/IS_NEWS_2026-12-15-turkey-amends-its-search-regulation-to-require-strong-suspicion-and-a-judges-decision-before-suspects-computers-and-data-are-searc.md · ID: IS-NEWS-2026-12-15-TURKEY-AMENDS-ITS-SEARCH-REGULATION-TO-REQUIRE-STRONG-SUSPICION-AND-A-JUDGES-DECISION-BEFORE-SUSPECTS-COMPUTERS-AND-DATA-ARE-SEARC =====
@@ -56520,6 +56795,545 @@ ABC News reports that a Frankston magistrate sentenced a 66-year-old former Vict
 According to the report, between June and September 2026 he attached Apple AirTags to people's cars, and police linked the devices to his Apple ID. Some of the people learned of the tracking when their phones warned them. Police found audio recording devices, unopened trackers and diaries logging people's movements, the ABC says; the magistrate called the offending carefully planned and its impact serious and long-lasting.
 
 
+===== FILE: news/IS_NEWS_2026-12-16-belarus-opens-a-trial-in-absence-procedure-against-an-exiled-journalist.md · ID: IS-NEWS-2026-12-16-BELARUS-OPENS-A-TRIAL-IN-ABSENCE-PROCEDURE-AGAINST-AN-EXILED-JOURNALIST =====
+
+```yaml
+id: IS-NEWS-2026-12-16-BELARUS-OPENS-A-TRIAL-IN-ABSENCE-PROCEDURE-AGAINST-AN-EXILED-JOURNALIST
+slug: 2026-12-16-belarus-opens-a-trial-in-absence-procedure-against-an-exiled-journalist
+title: Belarus opens a trial-in-absence procedure against an exiled journalist
+title_original: Против журналистки Ирины Халип начали спецпроизводство
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Zerkalo
+source_type: News
+issuing_office:
+url: https://news.zerkalo.io/life/142786.html
+archived_url:
+industry:
+event: Transnational repression
+country: Belarus
+stage: charged
+related:
+summary_status: draft
+found_via: Russian-language search, 17 Dec 2026; read from the original, which reports an announcement by Belarus's Investigative Committee; title translated and reworded, without the journalist's name
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Belarus opens a trial-in-absence procedure against an exiled journalist
+
+*Zerkalo, 2026-12-16. Original, in Russian: <https://news.zerkalo.io/life/142786.html>. Title translated from the Russian.*
+
+Zerkalo reports that Belarus's Investigative Committee has opened a "special proceeding" against a journalist who lives outside the country, a procedure under which the trial and sentence take place in her absence once the investigation ends.
+
+According to the outlet, she is charged with facilitating extremist activity and insulting the president, and has been summoned to appear in Novopolotsk. She is presumed innocent. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from.md · ID: IS-NEWS-2026-12-16-CANADAS-INTELLIGENCE-SERVICE-SAYS-SHOOTINGS-IN-TORONTO-BEAR-THE-HALLMARKS-OF-IRANIAN-OPERATIONS-AND-THAT-A-SUSPECTED-AGENT-WAS-REMOVED-FROM =====
+
+```yaml
+id: IS-NEWS-2026-12-16-CANADAS-INTELLIGENCE-SERVICE-SAYS-SHOOTINGS-IN-TORONTO-BEAR-THE-HALLMARKS-OF-IRANIAN-OPERATIONS-AND-THAT-A-SUSPECTED-AGENT-WAS-REMOVED-FROM
+slug: 2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from
+title: Canada's intelligence service says shootings in Toronto bear the hallmarks of Iranian operations, and that a suspected agent was removed from the country
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Iran International (citing Reuters)
+source_type: News
+issuing_office:
+url: https://www.iranintl.com/en/202612166628
+archived_url:
+industry:
+event: Transnational repression
+country: Canada
+stage:
+related:
+summary_status: draft
+found_via: Persian- and English-language search, 17 Dec 2026; read from the English version, which cites Reuters (Persian version https://www.iranintl.com/202612165890; also reported by Radio Farda); the speech text on canada.ca could not be loaded; title in our own words; the official is described by role
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Canada's intelligence service says shootings in Toronto bear the hallmarks of Iranian operations, and that a suspected agent was removed from the country
+
+*Iran International (citing Reuters), 2026-12-16. Original: <https://www.iranintl.com/en/202612166628>*
+
+Iran International, citing Reuters, reports that the director of the Canadian Security Intelligence Service said in an annual address that the 2026 shootings at synagogues, Jewish-owned businesses and the U.S. consulate in Toronto show "hallmarks of Iranian tradecraft". The director said the investigation is continuing and gave no further detail, and no charges are reported.
+
+According to the report, the director also said Canada removed one person suspected of transnational repression and potentially lethal work for Iran's intelligence ministry, and that information sharing with the federal police on Iran cases rose by nearly 40 per cent this year. Reuters said Iran's UN mission did not respond.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-chinas-state-security-ministry-warns-that-location-data-from-more-than-40-million-japanese-phones-is-traded-abroad-citing-a-japanese.md · ID: IS-NEWS-2026-12-16-CHINAS-STATE-SECURITY-MINISTRY-WARNS-THAT-LOCATION-DATA-FROM-MORE-THAN-40-MILLION-JAPANESE-PHONES-IS-TRADED-ABROAD-CITING-A-JAPANESE =====
+
+```yaml
+id: IS-NEWS-2026-12-16-CHINAS-STATE-SECURITY-MINISTRY-WARNS-THAT-LOCATION-DATA-FROM-MORE-THAN-40-MILLION-JAPANESE-PHONES-IS-TRADED-ABROAD-CITING-A-JAPANESE
+slug: 2026-12-16-chinas-state-security-ministry-warns-that-location-data-from-more-than-40-million-japanese-phones-is-traded-abroad-citing-a-japanese
+title: China's state security ministry warns that location data from more than 40 million Japanese phones is traded abroad, citing a Japanese newspaper investigation
+title_original: 数据安全再敲警钟！国安部披露超 4000 万部日本手机定位信息泄露，位置授权不能大意
+title_language: Chinese
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Sina Tech (reposting IT之家)
+source_type: News
+issuing_office:
+url: https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml
+archived_url:
+industry: Government cloud & surveillance technology
+event: Espionage & foreign agents
+country: China
+stage:
+related:
+summary_status: draft
+found_via: Chinese-language search, 17 Dec 2026; read from the repost, which quotes the Ministry of State Security's WeChat account; the ministry's post and the underlying Nikkei investigation (about 16 Nov 2026) were not read directly; the ministry is a state body, so its claims are attributed to it; the privacy tips in the article are the outlet's, not the ministry's; title in our own words
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# China's state security ministry warns that location data from more than 40 million Japanese phones is traded abroad, citing a Japanese newspaper investigation
+
+*Sina Tech (reposting IT之家), 2026-12-16. Original, in Chinese: <https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml>. Title translated from the Chinese.*
+
+A Chinese tech outlet reports that China's Ministry of State Security, on its WeChat account, drew attention to a Nikkei investigation finding that location data from more than 40 million Japanese phone identifiers, gathered over about a month, is traded on overseas data markets.
+
+According to the ministry as quoted, the data covers more than 300 sites, including the prime minister's office, the parliament and Self-Defense Forces facilities, so the movements of personnel and units could be inferred. The ministry warned that location permissions on phones bear on national security. (Summary translated from the Chinese.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-dhs-release-angel-family-advent-remembering-name.md · ID: IS-NEWS-2026-12-16-DHS-RELEASE-ANGEL-FAMILY-ADVENT-REMEMBERING-NAME =====
+
+```yaml
+id: IS-NEWS-2026-12-16-DHS-RELEASE-ANGEL-FAMILY-ADVENT-REMEMBERING-NAME
+slug: 2026-12-16-dhs-release-angel-family-advent-remembering-name
+title: DHS release: Angel Family Advent: Remembering [name]
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/angel-families-project
+archived_url:
+industry:
+event:
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: Sean's inbox, DHS email received 17 Dec 2026 00:23 UTC (16 Dec in Washington) (decision 0052); emailed release; dhs.gov refused automated requests and no web version could be confirmed, so the link is the department's Angel Families Project page that the email points to; summary from the email text; title is the department's own, quoted, with the personal name in it replaced by [name]; the people named in the release are not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# DHS release: Angel Family Advent: Remembering [name]
+
+*U.S. Department of Homeland Security, 2026-12-16 (emailed release). Page the email links to: <https://www.dhs.gov/angel-families-project>*
+
+DHS published another release in its "Angel Family Advent" series, remembering an 18-year-old university student who was shot and killed in Chicago in March 2026. DHS said the man it identifies as responsible is a Venezuelan national who entered the United States in May 2023 and was released by federal authorities.
+
+The release quotes the student's family and the Secretary of Homeland Security. Its descriptions of the man and its statements about immigration policy are the department's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-dhs-release-dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-in-houston-texas-over-executive-order-forbidding-local-cooperation.md · ID: IS-NEWS-2026-12-16-DHS-RELEASE-DHS-AND-DOJ-ANNOUNCE-LAWSUIT-AGAINST-SANCTUARY-POLITICIANS-IN-HOUSTON-TEXAS-OVER-EXECUTIVE-ORDER-FORBIDDING-LOCAL-COOPERATION =====
+
+```yaml
+id: IS-NEWS-2026-12-16-DHS-RELEASE-DHS-AND-DOJ-ANNOUNCE-LAWSUIT-AGAINST-SANCTUARY-POLITICIANS-IN-HOUSTON-TEXAS-OVER-EXECUTIVE-ORDER-FORBIDDING-LOCAL-COOPERATION
+slug: 2026-12-16-dhs-release-dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-in-houston-texas-over-executive-order-forbidding-local-cooperation
+title: DHS release: DHS and DOJ Announce Lawsuit Against Sanctuary Politicians in Houston, Texas Over Executive Order Forbidding Local Cooperation with ICE
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news-releases/press-releases
+archived_url:
+industry:
+event: Courts & litigation
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: Sean's inbox, DHS email of 16 Dec 2026 (decision 0052); emailed release; dhs.gov refused automated requests and no web version could be confirmed, so the link is the department's press-release listing; summary from the email text; title is the department's own, quoted; the people named in the release are not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# DHS release: DHS and DOJ Announce Lawsuit Against Sanctuary Politicians in Houston, Texas Over Executive Order Forbidding Local Cooperation with ICE
+
+*U.S. Department of Homeland Security, 2026-12-16 (emailed release). Press-release listing: <https://www.dhs.gov/news-releases/press-releases>*
+
+DHS said it and the Justice Department filed a lawsuit against the City of Houston over a mayoral executive order of 6 November 2026. According to the complaint as described by DHS, the order bars police officers who stop and release a person named in a federal administrative immigration warrant from telling ICE where that person is, unless the person is also arrested.
+
+The announcement was made at the U.S. Attorney's Office in Houston. The release quotes federal officials and a bereaved mother, and its characterisation of the city's policy is the department's own; the court has not ruled.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-dhs-release-dhs-terminates-temporary-protected-status-for-sudan.md · ID: IS-NEWS-2026-12-16-DHS-RELEASE-DHS-TERMINATES-TEMPORARY-PROTECTED-STATUS-FOR-SUDAN =====
+
+```yaml
+id: IS-NEWS-2026-12-16-DHS-RELEASE-DHS-TERMINATES-TEMPORARY-PROTECTED-STATUS-FOR-SUDAN
+slug: 2026-12-16-dhs-release-dhs-terminates-temporary-protected-status-for-sudan
+title: DHS release: DHS Terminates Temporary Protected Status for Sudan
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news-releases/press-releases
+archived_url:
+industry:
+event: Regulation & law
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: Sean's inbox, DHS email of 16 Dec 2026 (decision 0052); emailed release; dhs.gov refused automated requests and no web version could be confirmed, so the link is the department's press-release listing; summary from the email text; title is the department's own, quoted
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# DHS release: DHS Terminates Temporary Protected Status for Sudan
+
+*U.S. Department of Homeland Security, 2026-12-16 (emailed release). Press-release listing: <https://www.dhs.gov/news-releases/press-releases>*
+
+DHS said it is ending Sudan's Temporary Protected Status designation, which has been in place since 4 November 1997 on the basis of armed conflict. The department said current conditions no longer show that requiring Sudanese nationals to return would seriously threaten their safety, and that the termination takes effect 60 days after a notice is published in the Federal Register.
+
+The release quotes the Secretary of Homeland Security and lists other countries whose designations the department has ended. Its descriptions of the programme and of the court cases about it are the department's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-dhs-release-ice-lodges-detainer-against-illegal-alien-from-mexico-after-he-burns-down-a-nursing-home.md · ID: IS-NEWS-2026-12-16-DHS-RELEASE-ICE-LODGES-DETAINER-AGAINST-ILLEGAL-ALIEN-FROM-MEXICO-AFTER-HE-BURNS-DOWN-A-NURSING-HOME =====
+
+```yaml
+id: IS-NEWS-2026-12-16-DHS-RELEASE-ICE-LODGES-DETAINER-AGAINST-ILLEGAL-ALIEN-FROM-MEXICO-AFTER-HE-BURNS-DOWN-A-NURSING-HOME
+slug: 2026-12-16-dhs-release-ice-lodges-detainer-against-illegal-alien-from-mexico-after-he-burns-down-a-nursing-home
+title: DHS release: ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://www.dhs.gov/news-releases/press-releases
+archived_url: https://web.archive.org/web/20261216172628/https://www.dhs.gov/news-releases/press-releases
+industry:
+event:
+country: United States
+stage: charged
+related:
+summary_status: draft
+found_via: Sean's inbox, DHS email of 16 Dec 2026 (decision 0052); emailed release; dhs.gov refused automated requests and no web version could be confirmed, so the link is the department's press-release listing; summary from the email text; title is the department's own, quoted; the man named in the release is not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# DHS release: ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home
+
+*U.S. Department of Homeland Security, 2026-12-16 (emailed release). Press-release listing: <https://www.dhs.gov/news-releases/press-releases>*
+
+DHS asked Fayette County, Georgia, to honour an ICE detainer against a Mexican national arrested on 25 November after a fire on 17 November destroyed a nursing home; DHS said all residents were evacuated and no one died. The department said he has been charged with two counts of first-degree arson and eight counts of aggravated assault, and ICE lodged its detainer on 26 November.
+
+The charges are allegations, and he is presumed innocent unless proven guilty in court. The release's description of the man and its account of what he told police are the department's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-dhs-release-worst-of-the-worst-ice-arrests-murderers-statutory-rapists-and-violent-assailants.md · ID: IS-NEWS-2026-12-16-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-MURDERERS-STATUTORY-RAPISTS-AND-VIOLENT-ASSAILANTS =====
+
+```yaml
+id: IS-NEWS-2026-12-16-DHS-RELEASE-WORST-OF-THE-WORST-ICE-ARRESTS-MURDERERS-STATUTORY-RAPISTS-AND-VIOLENT-ASSAILANTS
+slug: 2026-12-16-dhs-release-worst-of-the-worst-ice-arrests-murderers-statutory-rapists-and-violent-assailants
+title: DHS release: WORST OF THE WORST: ICE Arrests Murderers, Statutory Rapists, and Violent Assailants
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: U.S. Department of Homeland Security
+source_type: Official
+issuing_office: Office of Public Affairs
+url: https://wow.dhs.gov/
+archived_url: https://web.archive.org/web/20261217075015/https://www.dhs.gov/wow
+industry:
+event:
+country: United States
+stage: arrested
+related:
+summary_status: draft
+found_via: Sean's inbox, DHS email of 16 Dec 2026 (decision 0052); emailed release; dhs.gov refused automated requests and no web version could be confirmed, so the link is the WOW.DHS.gov page the email points to; summary from the email text; title is the department's own, quoted; the people named in the release are not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# DHS release: WORST OF THE WORST: ICE Arrests Murderers, Statutory Rapists, and Violent Assailants
+
+*U.S. Department of Homeland Security, 2026-12-16 (emailed release). Page the email links to: <https://wow.dhs.gov/>*
+
+DHS said ICE arrested five people on 15 December, from Mexico, El Salvador, Liberia and Venezuela, whom it describes as having earlier convictions for offences including murder, sexual offences, aggravated assault and cocaine distribution.
+
+The department listed arrests linked to New York, Rhode Island, Minnesota, New Jersey and Florida, and pointed readers to its WOW.DHS.gov website. The release's descriptions of the people arrested are the department's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-exile-media-report-that-a-moscow-software-firm-used-ai-tools-to-build-a-fake-visa-app-that-let-recruiters-track-foreigners-sent-to-russias.md · ID: IS-NEWS-2026-12-16-EXILE-MEDIA-REPORT-THAT-A-MOSCOW-SOFTWARE-FIRM-USED-AI-TOOLS-TO-BUILD-A-FAKE-VISA-APP-THAT-LET-RECRUITERS-TRACK-FOREIGNERS-SENT-TO-RUSSIAS =====
+
+```yaml
+id: IS-NEWS-2026-12-16-EXILE-MEDIA-REPORT-THAT-A-MOSCOW-SOFTWARE-FIRM-USED-AI-TOOLS-TO-BUILD-A-FAKE-VISA-APP-THAT-LET-RECRUITERS-TRACK-FOREIGNERS-SENT-TO-RUSSIAS
+slug: 2026-12-16-exile-media-report-that-a-moscow-software-firm-used-ai-tools-to-build-a-fake-visa-app-that-let-recruiters-track-foreigners-sent-to-russias
+title: Exile media report that a Moscow software firm used AI tools to build a fake visa app that let recruiters track foreigners sent to Russia's war
+title_original: Российская компания использовала ИИ в создании приложения для вербовки иностранцев на войну и слежки за ними
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Novaya Gazeta Europe
+source_type: News
+issuing_office:
+url: https://novayagazeta.eu/articles/2026/12/16/rossiiskaia-kompaniia-ispolzovala-ii-v-sozdanii-prilozheniia-dlia-verbovki-inostrantsev-na-voinu-i-slezhki-za-nimi-news
+archived_url: https://web.archive.org/web/20261217084014/https://novayagazeta.eu/articles/2026/12/16/rossiiskaia-kompaniia-ispolzovala-ii-v-sozdanii-prilozheniia-dlia-verbovki-inostrantsev-na-voinu-i-slezhki-za-nimi-news
+industry: Artificial intelligence · Government cloud & surveillance technology
+event: Global conflict
+country: Russia
+stage:
+related:
+summary_status: draft
+found_via: Russian-language search, 17 Dec 2026; read from the original; the outlet's main source is a report by Anthropic, the company that makes the AI tool used to find and write this item, so the report is credited to it and the outlet's independent reporting is kept separate; title translated and reworded; the company and people named are not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Exile media report that a Moscow software firm used AI tools to build a fake visa app that let recruiters track foreigners sent to Russia's war
+
+*Novaya Gazeta Europe, 2026-12-16. Original, in Russian: <https://novayagazeta.eu/articles/2026/12/16/rossiiskaia-kompaniia-ispolzovala-ii-v-sozdanii-prilozheniia-dlia-verbovki-inostrantsev-na-voinu-i-slezhki-za-nimi-news>. Title translated from the Russian.*
+
+Novaya Gazeta Europe reports, citing a report by the AI company Anthropic written with OpenAI and Meta, that a Moscow software firm allegedly used an AI chatbot to recruit people from Africa, Asia, Latin America and the Middle East with offers of non-combat jobs in Russia. According to the report, the promised pay was not delivered in full and recruits were sent to the front.
+
+The outlet says the firm's visa app required users to sign documents that in effect allowed their location to be tracked and their phone settings changed, so recruiters could monitor them. It adds that a recruiter told independent researchers the app worked on behalf of Russian special services, a claim it does not verify. The firm had not commented. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-german-parliaments-legal-affairs-committee-approves-three-month-retention-of-ip-addresses-extended-to-the-intelligence-services.md · ID: IS-NEWS-2026-12-16-GERMAN-PARLIAMENTS-LEGAL-AFFAIRS-COMMITTEE-APPROVES-THREE-MONTH-RETENTION-OF-IP-ADDRESSES-EXTENDED-TO-THE-INTELLIGENCE-SERVICES =====
+
+```yaml
+id: IS-NEWS-2026-12-16-GERMAN-PARLIAMENTS-LEGAL-AFFAIRS-COMMITTEE-APPROVES-THREE-MONTH-RETENTION-OF-IP-ADDRESSES-EXTENDED-TO-THE-INTELLIGENCE-SERVICES
+slug: 2026-12-16-german-parliaments-legal-affairs-committee-approves-three-month-retention-of-ip-addresses-extended-to-the-intelligence-services
+title: German parliament's legal affairs committee approves three-month retention of IP addresses, extended to the intelligence services
+title_original: Rechtsausschuss stimmt für Speicherung von IP-Adressen
+title_language: German
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Deutscher Bundestag (hib)
+source_type: Official
+issuing_office: Parliament news service (hib 1049/2026)
+url: https://www.bundestag.de/presse/hib/kurzmeldungen-1245654
+archived_url: https://web.archive.org/web/20261217083833/https://www.bundestag.de/presse/hib/kurzmeldungen-1245654
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Germany
+stage:
+related:
+summary_status: draft
+found_via: German-language search, 17 Dec 2026; read from the parliament's own news service; the final plenary vote was scheduled for 18 Dec and is not yet reported; title translated and reworded
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# German parliament's legal affairs committee approves three-month retention of IP addresses, extended to the intelligence services
+
+*Deutscher Bundestag (hib), 2026-12-16. Original, in German: <https://www.bundestag.de/presse/hib/kurzmeldungen-1245654>. Title translated from the German.*
+
+The Bundestag's news service reports that the Legal Affairs Committee approved an amended government bill on 16 December requiring internet providers to keep IP addresses for three months. According to the report, the bill also adds an order to preserve traffic data and brings back radio-cell queries, which identify phones in an area, for serious crimes.
+
+The committee's amendments extend the preservation rules to Germany's domestic and foreign intelligence services and to customs, and add protection for lawyers, doctors and journalists. The governing parties voted for it and the opposition parties against; the full parliament had yet to vote. (Summary translated from the German.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-iran-international-reports-arrests-of-relatives-of-protesters-killed-in-january-and-a-bereaved-mothers-account-of-being-beaten-in-custody.md · ID: IS-NEWS-2026-12-16-IRAN-INTERNATIONAL-REPORTS-ARRESTS-OF-RELATIVES-OF-PROTESTERS-KILLED-IN-JANUARY-AND-A-BEREAVED-MOTHERS-ACCOUNT-OF-BEING-BEATEN-IN-CUSTODY =====
+
+```yaml
+id: IS-NEWS-2026-12-16-IRAN-INTERNATIONAL-REPORTS-ARRESTS-OF-RELATIVES-OF-PROTESTERS-KILLED-IN-JANUARY-AND-A-BEREAVED-MOTHERS-ACCOUNT-OF-BEING-BEATEN-IN-CUSTODY
+slug: 2026-12-16-iran-international-reports-arrests-of-relatives-of-protesters-killed-in-january-and-a-bereaved-mothers-account-of-being-beaten-in-custody
+title: Iran International reports arrests of relatives of protesters killed in January, and a bereaved mother's account of being beaten in custody
+title_original: بازداشت چند عضو خانواده‌های دادخواه در استان فارس و ضرب‌وجرح مادر حمید زارع در بازداشت
+title_language: Persian
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Iran International
+source_type: News
+issuing_office:
+url: https://www.iranintl.com/202612162087
+archived_url: https://web.archive.org/web/20261217083404/https://www.iranintl.com/202612162087
+industry:
+event: Transnational repression
+country: Iran
+stage:
+related:
+summary_status: draft
+found_via: Persian-language search, 17 Dec 2026; read from the original (English version https://www.iranintl.com/en/202612164751); the outlet says the information was sent to it; event value is the nearest agreed one, since the pressure is on families at home; title translated and reworded; the people named are not named here
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Iran International reports arrests of relatives of protesters killed in January, and a bereaved mother's account of being beaten in custody
+
+*Iran International, 2026-12-16. Original, in Persian: <https://www.iranintl.com/202612162087>. Title translated from the Persian.*
+
+Iran International reports, from information sent to it, that two siblings of a protester killed in January were arrested in Fars province after protesting the removal of a memorial banner from the family's shop by Revolutionary Guards intelligence.
+
+The outlet says the mother of another protester who was killed was summoned by the cyber police, says she was beaten in custody and was later taken to hospital. It describes wider pressure on bereaved families before the anniversary, including summonses, blocked bank accounts and phone lines, and home searches. These accounts have not been confirmed by the authorities. (Summary translated from the Persian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-paris-prosecutors-open-a-preliminary-inquiry-into-a-former-editor-of-a-russian-state-channels-french-service-for-not-joining-frances.md · ID: IS-NEWS-2026-12-16-PARIS-PROSECUTORS-OPEN-A-PRELIMINARY-INQUIRY-INTO-A-FORMER-EDITOR-OF-A-RUSSIAN-STATE-CHANNELS-FRENCH-SERVICE-FOR-NOT-JOINING-FRANCES =====
+
+```yaml
+id: IS-NEWS-2026-12-16-PARIS-PROSECUTORS-OPEN-A-PRELIMINARY-INQUIRY-INTO-A-FORMER-EDITOR-OF-A-RUSSIAN-STATE-CHANNELS-FRENCH-SERVICE-FOR-NOT-JOINING-FRANCES
+slug: 2026-12-16-paris-prosecutors-open-a-preliminary-inquiry-into-a-former-editor-of-a-russian-state-channels-french-service-for-not-joining-frances
+title: Paris prosecutors open a preliminary inquiry into a former editor of a Russian state channel's French service for not joining France's foreign-influence register
+title_original: Франция начала расследование против бывшего главреда RT France Ксении Федоровой
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Meduza (citing Le Monde)
+source_type: News
+issuing_office:
+url: https://meduza.io/news/2026/12/16/frantsiya-nachala-rassledovanie-protiv-byvshego-glavreda-rt-france-ksenii-fedorovoy
+archived_url: https://web.archive.org/web/20261217083109/https://meduza.io/news/2026/12/16/frantsiya-nachala-rassledovanie-protiv-byvshego-glavreda-rt-france-ksenii-fedorovoy
+industry:
+event: Espionage & foreign agents
+country: France
+stage:
+related:
+summary_status: draft
+found_via: Russian-language search, 17 Dec 2026; read from the original, which cites Le Monde of 15 Dec; title translated and reworded, without the person's name
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Paris prosecutors open a preliminary inquiry into a former editor of a Russian state channel's French service for not joining France's foreign-influence register
+
+*Meduza (citing Le Monde), 2026-12-16. Original, in Russian: <https://meduza.io/news/2026/12/16/frantsiya-nachala-rassledovanie-protiv-byvshego-glavreda-rt-france-ksenii-fedorovoy>. Title translated from the Russian.*
+
+Meduza, citing Le Monde, reports that the Paris prosecutor's office has opened a preliminary investigation, the stage before any charge, into a former editor-in-chief of RT France for not registering in France's foreign-influence register, in force since 2025. The offence carries up to three years in prison or a fine of 45,000 euros.
+
+According to the report, her lawyer says she never acted for a foreign principal. France ordered her expulsion in July 2026 and the EU froze her assets in September. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-prosecutors-in-russias-sverdlovsk-region-propose-putting-families-of-people-convicted-of-treason-extremism-or-army-fakes-on-a-preventive.md · ID: IS-NEWS-2026-12-16-PROSECUTORS-IN-RUSSIAS-SVERDLOVSK-REGION-PROPOSE-PUTTING-FAMILIES-OF-PEOPLE-CONVICTED-OF-TREASON-EXTREMISM-OR-ARMY-FAKES-ON-A-PREVENTIVE =====
+
+```yaml
+id: IS-NEWS-2026-12-16-PROSECUTORS-IN-RUSSIAS-SVERDLOVSK-REGION-PROPOSE-PUTTING-FAMILIES-OF-PEOPLE-CONVICTED-OF-TREASON-EXTREMISM-OR-ARMY-FAKES-ON-A-PREVENTIVE
+slug: 2026-12-16-prosecutors-in-russias-sverdlovsk-region-propose-putting-families-of-people-convicted-of-treason-extremism-or-army-fakes-on-a-preventive
+title: Prosecutors in Russia's Sverdlovsk region propose putting families of people convicted of treason, extremism or army "fakes" on a preventive register
+title_original: В Свердловской области предложили ставить на учет семьи осужденных за антигосударственную деятельность
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Novaya Gazeta Europe
+source_type: News
+issuing_office:
+url: https://novayagazeta.eu/articles/2026/12/16/v-sverdlovskoi-oblasti-predlozhili-stavit-na-uchet-semi-osuzhdennykh-za-antigosudarstvennuiu-deiatelnost-news
+archived_url: https://web.archive.org/web/20261217082923/https://novayagazeta.eu/articles/2026/12/16/v-sverdlovskoi-oblasti-predlozhili-stavit-na-uchet-semi-osuzhdennykh-za-antigosudarstvennuiu-deiatelnost-news
+industry:
+event: Regulation & law
+country: Russia
+stage:
+related:
+summary_status: draft
+found_via: Russian-language search, 17 Dec 2026; read from the original; title translated and reworded
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Prosecutors in Russia's Sverdlovsk region propose putting families of people convicted of treason, extremism or army "fakes" on a preventive register
+
+*Novaya Gazeta Europe, 2026-12-16. Original, in Russian: <https://novayagazeta.eu/articles/2026/12/16/v-sverdlovskoi-oblasti-predlozhili-stavit-na-uchet-semi-osuzhdennykh-za-antigosudarstvennuiu-deiatelnost-news>. Title translated from the Russian.*
+
+Novaya Gazeta Europe reports that the Sverdlovsk regional prosecutor's office has submitted a bill that would let commissions on minors put families with children on a preventive register when a household member has been convicted of treason, terrorism, sabotage, extremism or spreading "fakes" about the army. Police would then carry out "preventive work" with these families.
+
+According to the outlet, registration would not require any finding that children's rights had been violated, and rights advocates say the plan breaches privacy and the UN Convention on the Rights of the Child. The bill has not been adopted. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-russian-universities-press-students-to-install-the-state-backed-messenger-max-some-threatening-to-bar-them-from-exams.md · ID: IS-NEWS-2026-12-16-RUSSIAN-UNIVERSITIES-PRESS-STUDENTS-TO-INSTALL-THE-STATE-BACKED-MESSENGER-MAX-SOME-THREATENING-TO-BAR-THEM-FROM-EXAMS =====
+
+```yaml
+id: IS-NEWS-2026-12-16-RUSSIAN-UNIVERSITIES-PRESS-STUDENTS-TO-INSTALL-THE-STATE-BACKED-MESSENGER-MAX-SOME-THREATENING-TO-BAR-THEM-FROM-EXAMS
+slug: 2026-12-16-russian-universities-press-students-to-install-the-state-backed-messenger-max-some-threatening-to-bar-them-from-exams
+title: Russian universities press students to install the state-backed messenger Max, some threatening to bar them from exams
+title_original: Российские вузы угрожают не допустить к экзаменам студентов, не установивших мессенджер Max
+title_language: Russian
+collection: news
+doc_type: news-item
+date: 2026-12-16
+date_precision: day
+publisher: Novaya Gazeta Europe
+source_type: News
+issuing_office:
+url: https://novayagazeta.eu/articles/2026/12/16/rossiiskie-vuzy-ugrozhaiut-ne-dopustit-k-ekzamenam-studentov-ne-ustanovivshikh-messendzher-max-news
+archived_url: https://web.archive.org/web/20261217082655/https://novayagazeta.eu/articles/2026/12/16/rossiiskie-vuzy-ugrozhaiut-ne-dopustit-k-ekzamenam-studentov-ne-ustanovivshikh-messendzher-max-news
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: Russia
+stage:
+related:
+summary_status: draft
+found_via: Russian-language search, 17 Dec 2026; read from the original, which relies on a count by another outlet and on posts it links; title translated and reworded
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# Russian universities press students to install the state-backed messenger Max, some threatening to bar them from exams
+
+*Novaya Gazeta Europe, 2026-12-16. Original, in Russian: <https://novayagazeta.eu/articles/2026/12/16/rossiiskie-vuzy-ugrozhaiut-ne-dopustit-k-ekzamenam-studentov-ne-ustanovivshikh-messendzher-max-news>. Title translated from the Russian.*
+
+Novaya Gazeta Europe, citing a count by another outlet, reports that at least 13 Russian universities and colleges have pressed students to install Max, the state-backed messenger, using threatened exam bans, reprimands and demands for screenshots of their accounts.
+
+According to the report, one aviation university said students without a digital ID in the messenger would not be admitted to exams, and some institutions now share timetables or passwords only through it. (Summary translated from the Russian.)
+
+
 ===== FILE: news/IS_NEWS_2026-12-16-spains-national-court-sentences-a-former-interior-minister-and-his-security-chief-to-more-than-12-years-over-a-covert-police.md · ID: IS-NEWS-2026-12-16-SPAINS-NATIONAL-COURT-SENTENCES-A-FORMER-INTERIOR-MINISTER-AND-HIS-SECURITY-CHIEF-TO-MORE-THAN-12-YEARS-OVER-A-COVERT-POLICE =====
 
 ```yaml
@@ -56670,6 +57484,196 @@ disclaimer: meta/IS_META_terms.md
 Zerkalo reports that UN human rights experts called on Belarus to stop intimidating students of the European Humanities University in Vilnius and their relatives in Belarus, describing it as transnational repression, and to reverse the Supreme Court ruling of 14 April 2026 that labelled the university "extremist".
 
 According to the report, a criminal case over "financing extremism" followed, reaching back to tuition payments made in 2016, and at least 193 people had been prosecuted by 29 September, 175 of them inside Belarus. The experts describe searches of family homes for receipts, pressure on parents to bring their children home and, in one case, officers reading a student's private messages, the outlet says. (Summary translated from the Russian.)
+
+
+===== FILE: news/IS_NEWS_2026-12-16-white-house-release-congressional-bill-h-r-185-vetoed.md · ID: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-CONGRESSIONAL-BILL-H-R-185-VETOED =====
+
+```yaml
+id: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-CONGRESSIONAL-BILL-H-R-185-VETOED
+slug: 2026-12-16-white-house-release-congressional-bill-h-r-185-vetoed
+title: White House release: Congressional Bill H.R. 185 Vetoed
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office:
+url: https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/
+archived_url: https://web.archive.org/web/20261217072854/https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/
+industry:
+event: Regulation & law
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: whitehouse.gov briefings-statements listing, 17 Dec 2026 (decision 0052); title is the White House's own, quoted
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# White House release: Congressional Bill H.R. 185 Vetoed
+
+*The White House, 2026-12-16. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/>*
+
+The White House said the President vetoed H.R. 185, a bill on releasing Justice Department files from a past criminal investigation. In the veto message, the President said the bill would expose private information about victims and witnesses, let state and local officials sue federal officers, and raise constitutional problems about executive authority.
+
+The reasons given are the President's own; Congress can try to override the veto.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-white-house-release-first-lady-name-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law.md · ID: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-SECURES-HISTORIC-LEGISLATIVE-VICTORY-AS-FOSTERING-THE-FUTURE-ACT-BECOMES-FEDERAL-LAW =====
+
+```yaml
+id: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-FIRST-LADY-NAME-SECURES-HISTORIC-LEGISLATIVE-VICTORY-AS-FOSTERING-THE-FUTURE-ACT-BECOMES-FEDERAL-LAW
+slug: 2026-12-16-white-house-release-first-lady-name-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law
+title: White House release: First Lady [name] Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office:
+url: https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/
+archived_url: https://web.archive.org/web/20261217073228/https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/
+industry:
+event:
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: whitehouse.gov briefings-statements listing, 17 Dec 2026 (decision 0052); title is the White House's own, quoted, with the personal name in it replaced by [name]
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# White House release: First Lady [name] Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law
+
+*The White House, 2026-12-16. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/>*
+
+The White House said the Senate passed the Fostering the Future Act and credited the First Lady's advocacy for young people in foster care. It describes the Act as the first full update to the federal Chafee foster care programme since 1999.
+
+The characterisations are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-white-house-release-joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade.md · ID: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-JOINT-STATEMENT-ON-FRAMEWORK-FOR-UNITED-STATES-COLOMBIA-AGREEMENT-ON-RECIPROCAL-TRADE =====
+
+```yaml
+id: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-JOINT-STATEMENT-ON-FRAMEWORK-FOR-UNITED-STATES-COLOMBIA-AGREEMENT-ON-RECIPROCAL-TRADE
+slug: 2026-12-16-white-house-release-joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade
+title: White House release: JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office:
+url: https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/
+archived_url: https://web.archive.org/web/20261217021047/https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/
+industry:
+event:
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: whitehouse.gov briefings-statements listing, 17 Dec 2026 (decision 0052); title is the White House's own, quoted
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# White House release: JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE
+
+*The White House, 2026-12-16. Original: <https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/>*
+
+The United States and Colombia said they have nearly finished a reciprocal trade agreement that builds on their 2012 trade pact. According to the joint statement, Colombia would remove its remaining agricultural tariffs and quotas, reduce other barriers and commit to digital trade rules, and the United States would give preferential treatment to certain Colombian exports.
+
+Both governments said they plan to finish the agreement in the coming weeks.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-white-house-release-president-name-s-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami.md · ID: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-PRESIDENT-NAME-S-STRONG-LEADERSHIP-DELIVERS-BILLIONS-IN-DEALS-FOR-AMERICANS-AT-G20-MIAMI =====
+
+```yaml
+id: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-PRESIDENT-NAME-S-STRONG-LEADERSHIP-DELIVERS-BILLIONS-IN-DEALS-FOR-AMERICANS-AT-G20-MIAMI
+slug: 2026-12-16-white-house-release-president-name-s-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami
+title: White House release: President [name]’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office:
+url: https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/
+archived_url: https://web.archive.org/web/20261216205756/https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/
+industry: Artificial intelligence
+event:
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: whitehouse.gov fact-sheets listing, 17 Dec 2026 (decision 0052); title is the White House's own, quoted, with the personal name in it replaced by [name]
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# White House release: President [name]’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami
+
+*The White House, 2026-12-16. Original: <https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/>*
+
+The White House said the G20 summit in Miami ended with trade agreements and about 700 billion dollars in commercial deals in aviation, energy, critical minerals and defence, with countries including Vietnam, India, Kazakhstan, Argentina, Saudi Arabia and Poland.
+
+The fact sheet also lists computing campuses it calls "Super Intelligence (SI)" campuses, an export programme for them and data centres in Kazakhstan and Saudi Arabia. The figures and descriptions are the White House's own.
+
+
+===== FILE: news/IS_NEWS_2026-12-16-white-house-release-time-has-now-run-out-dni-name-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national.md · ID: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-TIME-HAS-NOW-RUN-OUT-DNI-NAME-ISSUES-GRAVE-WARNING-TO-CONGRESS-URGING-IMMEDIATE-REAUTHORIZATION-OF-CRITICAL-NATIONAL =====
+
+```yaml
+id: IS-NEWS-2026-12-16-WHITE-HOUSE-RELEASE-TIME-HAS-NOW-RUN-OUT-DNI-NAME-ISSUES-GRAVE-WARNING-TO-CONGRESS-URGING-IMMEDIATE-REAUTHORIZATION-OF-CRITICAL-NATIONAL
+slug: 2026-12-16-white-house-release-time-has-now-run-out-dni-name-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national
+title: White House release: “Time Has Now Run Out” – DNI [name] Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool
+collection: news
+doc_type: news-item
+kind: official
+date: 2026-12-16
+date_precision: day
+publisher: The White House
+source_type: Official
+issuing_office:
+url: https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/
+archived_url: https://web.archive.org/web/20261217073232/https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/
+industry: Government cloud & surveillance technology
+event: Regulation & law
+country: United States
+stage:
+related:
+summary_status: draft
+found_via: whitehouse.gov releases listing, 17 Dec 2026 (decision 0052); title is the White House's own, quoted, with the personal name in it replaced by [name]
+source_status: available 2026-12-17
+author: Sean C. Harris
+copyright: Summary © 2026 Sean C. Harris. The linked release belongs to its publisher.
+disclaimer: meta/IS_META_terms.md
+```
+
+# White House release: “Time Has Now Run Out” – DNI [name] Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool
+
+*The White House, 2026-12-16. Original: <https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/>*
+
+The White House promoted an opinion piece in which the Director of National Intelligence urges Congress to renew Section 702 of the Foreign Intelligence Surveillance Act at once. According to the release, the Director says the 9 December deadline for avoiding a gap in collection has passed, so the programme may stop and would take a long time to restart.
+
+Section 702 allows warrantless collection of foreign targets' communications through U.S. providers. The warnings are the Director's own.
 
 
 ===== FILE: news/IS_NEWS_undated-anomalous-health-incidents.md · ID: IS-NEWS-UNDATED-ANOMALOUS-HEALTH-INCIDENTS =====

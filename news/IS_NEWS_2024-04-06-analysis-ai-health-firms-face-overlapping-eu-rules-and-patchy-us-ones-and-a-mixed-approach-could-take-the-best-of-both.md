@@ -20,6 +20,7 @@ kind: analysis
 commentator: Suzan Slijpen, Mauritz Kop and I. Glenn Cohen
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 30 Nov 2026; Law and Biosciences Blog listed in full through the site's post index; read from the original (cross-posted with the Petrie-Flom Center's Bill of Health blog on 4 Apr 2024); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

@@ -20,6 +20,7 @@ kind: analysis
 commentator: Jordan Wrigley
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 26 Nov 2026; backlog row from FPF AI listing page 17 (queued 25 Nov 2026); read from the original; the post is two short paragraphs and links to no separate report, so only the post is summarised; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

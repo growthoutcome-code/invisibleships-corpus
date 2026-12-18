@@ -20,6 +20,7 @@ kind: analysis
 commentator: Jameson Spivack
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; queued 26 Nov (the post is a pointer); read from the linked report PDF (https://fpf.org/wp-content/uploads/2024/10/Synthetic-Content-Report-Oct-2024.pdf); title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

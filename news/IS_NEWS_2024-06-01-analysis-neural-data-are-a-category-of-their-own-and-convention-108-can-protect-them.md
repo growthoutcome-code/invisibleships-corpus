@@ -20,6 +20,7 @@ kind: analysis
 commentator: Eduardo Bertoni and Marcello Ienca
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; the Council of Europe link refused automated access, so the paper was read from the identical copy hosted by Columbia Global Freedom of Expression (https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2024/08/Expert-Report-Neuroscience.docx.pdf); prepared for the committee's 46th plenary, 5 June 2024, dated to the month; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

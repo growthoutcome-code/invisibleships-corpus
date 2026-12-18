@@ -20,6 +20,7 @@ kind: analysis
 commentator: Woodrow Hartzog
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 21 Nov 2026; read from the essay PDF (26 Yale J.L. & Tech. 595, 2024); the essay gives the year only, so the date is the year and the day shown is a placeholder; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

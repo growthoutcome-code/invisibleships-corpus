@@ -20,6 +20,7 @@ kind: analysis
 commentator: Woodrow Hartzog, Neil Richards, Ryan Durrie and Jordan Francis
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 23 Nov 2026; found while searching for Hartzog's free writing; read from the free PDF, a 46-page draft headed [2025] and created 17 March 2025, dated to the month, the day shown is a placeholder; a later paper cites it as forthcoming in the Florida Law Review (2026); develops the argument of his September 2023 Senate testimony, already on the site; title in our own words
+source_status: available 2026-12-17
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md
