@@ -20,6 +20,8 @@ kind: analysis
 commentator: Tatiana Rice, Jordan Francis, Jordan Wrigley, Beth Do, Daniel Hales and Justine Gluck
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 28 Nov 2026; FPF AI listing page 6; read from the original; title in our own words
+source_status: changed 2026-12-19
+source_changes: 2026-12-19 removed and added
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

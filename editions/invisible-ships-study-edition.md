@@ -41,7 +41,7 @@ You have been given files from the Invisible Ships archive (invisibleships.com),
 | Documents |  | 242 | `bundles/IS_BUNDLE_06_*.md` |
 | Concepts, glossary, terms |  | 65 | `bundles/IS_BUNDLE_07_*.md` |
 | Research |  | 55 | `bundles/IS_BUNDLE_08_*.md` |
-| News |  | 1548 | `bundles/IS_BUNDLE_09_*.md` |
+| News |  | 1568 | `bundles/IS_BUNDLE_09_*.md` |
 
 ## Recaps of each Part and section
 
@@ -1930,11 +1930,11 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 
 ## News catalogue
 
-1546 items: official releases and outside reporting. Each links to the original, which belongs to its publisher. Summaries are in `bundles/IS_BUNDLE_09_news.md`.
+1566 items: official releases and outside reporting. Each links to the original, which belongs to its publisher. Summaries are in `bundles/IS_BUNDLE_09_news.md`.
 
-**By event type:** Regulation & law 440 · Other 226 · Courts & litigation 165 · Contracts & deployments 157 · Espionage & foreign agents 135 · Research & breakthroughs 105 · Transnational repression 76 · Technology theft & export control 67 · Reports & statistics 63 · Outages & disruptions 28 · Public health 27 · Murder for hire & violent plots 26 · Protests 16 · Global conflict 15
+**By event type:** Regulation & law 443 · Other 231 · Courts & litigation 168 · Contracts & deployments 159 · Espionage & foreign agents 136 · Research & breakthroughs 105 · Transnational repression 77 · Technology theft & export control 68 · Reports & statistics 65 · Outages & disruptions 29 · Public health 27 · Murder for hire & violent plots 26 · Global conflict 16 · Protests 16
 
-**By year:** 2011 2 · 2013 1 · 2014 1 · 2016 2 · 2017 2 · 2018 6 · 2019 19 · 2020 46 · 2021 26 · 2022 37 · 2023 47 · 2024 93 · 2025 151 · 2026 1111 · ???? 2
+**By year:** 2011 2 · 2013 1 · 2014 1 · 2016 2 · 2017 2 · 2018 6 · 2019 19 · 2020 46 · 2021 26 · 2022 37 · 2023 47 · 2024 93 · 2025 151 · 2026 1131 · ???? 2
 
 - Anomalous health incidents · Official · Neurotechnology · Biotechnology & health · Public health · https://www.health.mil/Military-Health-Topics/Warfighter-Brain-Health/Brain-Health-Topics/Anomalous-Health-Incidents
 - Critical Information Infrastructure of Russia (FSTEC/FSB) · Trade press · Government cloud & surveillance technology · Contracts & deployments · https://tadviser.com/index.php/Article:Critical_Information_Infrastructure_of_Russia
@@ -3443,7 +3443,9 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 - 2026-12-15 · DHS release: CCHT Chronicle: December 2026 · Official · https://content.govdelivery.com/accounts/USDHS/bulletins/4365b53
 - 2026-12-15 · DHS release: Angel Family Advent: Remembering [name] · Official · https://www.dhs.gov/angel-families-project
 - 2026-12-15 · DHS release: WORST OF THE WORST: ICE Arrests Kidnappers, Drive-by Shooters, and Violent Assailants · Official · https://wow.dhs.gov/
+- 2026-12-15 · Dutch newspaper reports that military intelligence hackers work inside a secret European network disrupting Russian systems at Ukraine's request · News · Government cloud & surveillance technology · Global conflict · https://www.dutchnews.nl/2026/12/dutch-hackers-in-secret-network-sabotaging-russia-volkskrant/
 - 2026-12-15 · Health Canada's annual report says assisted deaths rose 8 per cent in 2025, to 17,953 · News · Biotechnology & health · Reports & statistics · https://medicinehatnews.com/news/national-news/2026/12/15/number-of-people-who-received-maid-rose-8-per-cent-in-2025/
+- 2026-12-15 · Rome prosecutors open an inquiry after hidden microphones and cameras are found in the Italian football federation's offices · News · Government cloud & surveillance technology · Courts & litigation · https://telenord.it/microspie-figc-procura-roma-apre-inchiesta-spionaggio-112682
 - 2026-12-15 · Russia's financial monitoring agency proposes freezing people's bank operations for up to 30 days when their details only partly match its list of terrorists and extremists · News · Government cloud & surveillance technology · Regulation & law · https://novayagazeta.eu/articles/2026/12/15/rosfinmonitoring-khochet-blokirovat-scheta-rossiian-na-srok-do-30-sutok-pri-chastichnom-sovpadenii-dannykh-s-perechnem-terroristov-i-ekstremistov-news
 - 2026-12-15 · The FDA approves the first blood test that screens adults aged 50 and over for several cancers at once · Official · Biotechnology & health · Regulation & law · https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older
 - 2026-12-15 · Turkey amends its search regulation to require strong suspicion and a judge's decision before suspects' computers and data are searched or copied, state news agency reports · News · Government cloud & surveillance technology · Regulation & law · https://www.aa.com.tr/tr/gundem/adli-ve-onleme-aramalari-yonetmeligindeki-degisiklik-resmi-gazetede/4159344
@@ -3461,6 +3463,7 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 - 2026-12-16 · A former police officer in Victoria, Australia, is jailed for stalking 27 people by hiding Bluetooth trackers on their cars · News · Government cloud & surveillance technology · Courts & litigation · https://www.abc.net.au/news/2026-12-16/former-police-officer-stalker-used-apple-airtags-sentence/107507640
 - 2026-12-16 · Belarus opens a trial-in-absence procedure against an exiled journalist · News · Transnational repression · https://news.zerkalo.io/life/142786.html
 - 2026-12-16 · Canada's intelligence service says shootings in Toronto bear the hallmarks of Iranian operations, and that a suspected agent was removed from the country · News · Transnational repression · https://www.iranintl.com/en/202612166628
+- 2026-12-16 · CDC final figures: US drug overdose deaths fell 13 per cent in 2025, to 69,391 · Official · Biotechnology & health · Reports & statistics · https://www.cdc.gov/nchs/products/databriefs/db580.htm
 - 2026-12-16 · China's state security ministry warns that location data from more than 40 million Japanese phones is traded abroad, citing a Japanese newspaper investigation · News · Government cloud & surveillance technology · Espionage & foreign agents · https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml
 - 2026-12-16 · DHS release: Angel Family Advent: Remembering [name] · Official · https://www.dhs.gov/angel-families-project
 - 2026-12-16 · DHS release: DHS and DOJ Announce Lawsuit Against Sanctuary Politicians in Houston, Texas Over Executive Order Forbidding Local Cooperation with ICE · Official · Courts & litigation · https://www.dhs.gov/news-releases/press-releases
@@ -3475,6 +3478,7 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 - 2026-12-16 · Russian universities press students to install the state-backed messenger Max, some threatening to bar them from exams · News · Government cloud & surveillance technology · Regulation & law · https://novayagazeta.eu/articles/2026/12/16/rossiiskie-vuzy-ugrozhaiut-ne-dopustit-k-ekzamenam-studentov-ne-ustanovivshikh-messendzher-max-news
 - 2026-12-16 · Spain's National Court sentences a former interior minister and his security chief to more than 12 years over a covert police operation to obtain a party treasurer's files · News · Government cloud & surveillance technology · Courts & litigation · https://www.eldebate.com/espana/20261216/claves-caso-kitchen-operacion-clandestina-acabado-fernandez-diaz-condenado-12-anos_492082.html
 - 2026-12-16 · Taiwan's security bureau says it found about 630 venues near military bases that China could use to cultivate soldiers, now inspected regularly by police · News · Espionage & foreign agents · https://www.cna.com.tw/news/aipl/202612160062.aspx
+- 2026-12-16 · The Dutch government proposes a legal basis for police facial recognition, after a decade of comparing suspects' photos under general powers · News · Government cloud & surveillance technology · Regulation & law · https://www.security.nl/posting/966072/Kabinet+wil+inzet+gezichtsherkenning+door+politie+wettelijk+vastleggen
 - 2026-12-16 · Ukraine's security service warns that Russian services lure soldiers and activists with invitations to fake events, and that donated cars may carry trackers or listening devices · News · Government cloud & surveillance technology · Espionage & foreign agents · https://ukrinform.ua/rubric-society/4195697-sbu-zasterigae-pro-sprobi-zamahiv-na-ukrainskih-vijskovih-ta-aktivistiv-cerez-zaprosenna-na-fejkovi-zahodi.html
 - 2026-12-16 · UN human rights experts call on Belarus to stop pressuring students of an exiled university in Lithuania and their families, and call it transnational repression · News · Transnational repression · https://news.zerkalo.io/economics/142752.html
 - 2026-12-16 · White House release: Congressional Bill H.R. 185 Vetoed · Official · Regulation & law · https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/
@@ -3482,6 +3486,22 @@ IS-JDN-20260420-1408 (2), IS-JDN-20260501-1016, IS-JDN-20260501-1030 (4), IS-JDN
 - 2026-12-16 · White House release: JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE · Official · https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/
 - 2026-12-16 · White House release: President [name]’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami · Official · Artificial intelligence · https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/
 - 2026-12-16 · White House release: “Time Has Now Run Out” – DNI [name] Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool · Official · Government cloud & surveillance technology · Regulation & law · https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/
+- 2026-12-17 · A Colombian senator says official information suggests Pegasus spyware may be in use again, and asks whether military bases are running it · News · Government cloud & surveillance technology · Contracts & deployments · https://laopinion.co/colombia/volvio-pegasus-colombia-ivan-cepeda-alerta-sobre-posible-uso-del-software-espia
+- 2026-12-17 · A London court jails two men convicted of spying on exiled Persian-language journalists for Iran's Revolutionary Guards, for nine and four years · News · Transnational repression · https://www.iranintl.com/202612171665
+- 2026-12-17 · A Russian court extends compulsory psychiatric treatment for a Yakut shaman held since 2021 after he set out to walk to Moscow to "drive out" the president · News · Courts & litigation · https://novayagazeta.eu/articles/2026/12/17/iakutskomu-shamanu-shedshemu-v-moskvu-izgoniat-putina-prodlili-prinuditelnoe-lechenie-ego-pomestili-v-obshchuiu-palatu-s-buinymi-patsientami-news
+- 2026-12-17 · CDC final figures: US life expectancy rose to 79.3 years in 2025 and the age-adjusted death rate fell 4.5 per cent · Official · Biotechnology & health · Reports & statistics · https://www.cdc.gov/nchs/products/databriefs/db581.htm
+- 2026-12-17 · DHS release: Angel Family Advent: Remembering [name] · Official · https://www.dhs.gov/angel-families-project
+- 2026-12-17 · DHS release: ARRESTED: ICE Arrests Child Rapist Released by Sanctuary Politicians in Fairfax County, Virginia · Official · https://www.dhs.gov/news-releases/press-releases
+- 2026-12-17 · DHS release: Feature Article: Going Kinetic (Against Drones) in Oklahoma · Official · Government cloud & surveillance technology · Contracts & deployments · https://www.dhs.gov/science-and-technology/news/2026/12/17/feature-article-going-kinetic-against-drones-oklahoma
+- 2026-12-17 · DHS release: ICE Arrests Haitian Illegal Alien Who Abandoned His Disabled Stepdaughter in a Moving Vehicle to Flee Law Enforcement · Official · https://www.dhs.gov/news-releases/press-releases
+- 2026-12-17 · DHS release: ICE Lodges Detainers for Two Indian Illegal Aliens Arrested in $200 Million NVIDIA Chip Cargo Theft in Southern California · Official · Artificial intelligence · Technology theft & export control · https://www.dhs.gov/news-releases/press-releases
+- 2026-12-17 · DHS release: WORST OF THE WORST: ICE Arrests Murderers, Violent Assailants, and Alien Smugglers · Official · https://wow.dhs.gov/
+- 2026-12-17 · Finland's security service says Russian services tried to take over officials' and defence executives' Signal accounts through phishing · News · Espionage & foreign agents · https://theins.ru/news/300795
+- 2026-12-17 · Poland's state-controlled energy group confirms a serious cyberattack that disrupted card payments at fuel stations and aircraft refuelling in Warsaw · News · Outages & disruptions · https://www.polsatnews.pl/wiadomosc/2026-12-17/orlen-zaatakowany-przez-hakerow-slady-prowadza-do-rosji/
+- 2026-12-17 · The UN General Assembly adopts a resolution condemning Iran's crackdown on protests, internet shutdowns and digital monitoring · News · Regulation & law · https://www.radiofarda.com/a/un-general-assembly-iran-human-rights-resolution-2026/33922966.html
+- 2026-12-17 · US federal court sets an October 2028 trial in a wrongful-arrest suit over a facial recognition match · News · Government cloud & surveillance technology · Courts & litigation · https://www.valleynewslive.com/2026/12/17/trial-set-october-2028-tennessee-womans-lawsuit-over-fargo-facial-recognition-arrest/
+- 2026-12-17 · White House release: At Historic Pace, the [name] Administration Is Racking Up Big Wins on Security, Trade, Energy, and More · Official · https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/
+- 2026-12-17 · White House release: President [name] Calls on Congress to Pass The [name] Victims Bill of Rights · Official · Regulation & law · https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/
 
 ## Headline findings, and what the archive does not establish
 

@@ -1,5 +1,512 @@
 [
 {
+"slug": "2026-12-17-white-house-release-president-name-calls-on-congress-to-pass-the-name-victims-bill-of-rights",
+"file": "IS_NEWS_2026-12-17-white-house-release-president-name-calls-on-congress-to-pass-the-name-victims-bill-of-rights.md",
+"title": "White House release: President [name] Calls on Congress to Pass The [name] Victims Bill of Rights",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "The White House",
+"sourceType": "Official",
+"office": "",
+"url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+"archivedUrl": "https://web.archive.org/web/20261217201437/https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+"industry": [],
+"event": "Regulation & law",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-17",
+"archivedAt": "2026-12-17T20:14Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-white-house-release-president-name-calls-on-congress-to-pass-the-name-victims-bill-of-rights.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:33Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-white-house-release-at-historic-pace-the-name-administration-is-racking-up-big-wins-on-security-trade-energy-and-more",
+"file": "IS_NEWS_2026-12-17-white-house-release-at-historic-pace-the-name-administration-is-racking-up-big-wins-on-security-trade-energy-and-more.md",
+"title": "White House release: At Historic Pace, the [name] Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "The White House",
+"sourceType": "Official",
+"office": "",
+"url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+"archivedUrl": "https://web.archive.org/web/20261217214716/https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-17",
+"archivedAt": "2026-12-17T21:47Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-white-house-release-at-historic-pace-the-name-administration-is-racking-up-big-wins-on-security-trade-energy-and-more.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:32Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-us-federal-court-sets-an-october-2028-trial-in-a-wrongful-arrest-suit-over-a-facial-recognition-match",
+"file": "IS_NEWS_2026-12-17-us-federal-court-sets-an-october-2028-trial-in-a-wrongful-arrest-suit-over-a-facial-recognition-match.md",
+"title": "US federal court sets an October 2028 trial in a wrongful-arrest suit over a facial recognition match",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "Valley News Live",
+"sourceType": "News",
+"office": "",
+"url": "https://www.valleynewslive.com/2026/12/17/trial-set-october-2028-tennessee-womans-lawsuit-over-fargo-facial-recognition-arrest/",
+"archivedUrl": "https://web.archive.org/web/20261218074232/https://www.valleynewslive.com/2026/12/17/trial-set-october-2028-tennessee-womans-lawsuit-over-fargo-facial-recognition-arrest/",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Courts & litigation",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T07:42Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-us-federal-court-sets-an-october-2028-trial-in-a-wrongful-arrest-suit-over-a-facial-recognition-match.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:31Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-the-un-general-assembly-adopts-a-resolution-condemning-irans-crackdown-on-protests-internet-shutdowns-and-digital-monitoring",
+"file": "IS_NEWS_2026-12-17-the-un-general-assembly-adopts-a-resolution-condemning-irans-crackdown-on-protests-internet-shutdowns-and-digital-monitoring.md",
+"title": "The UN General Assembly adopts a resolution condemning Iran's crackdown on protests, internet shutdowns and digital monitoring",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "Radio Farda",
+"sourceType": "News",
+"office": "",
+"url": "https://www.radiofarda.com/a/un-general-assembly-iran-human-rights-resolution-2026/33922966.html",
+"archivedUrl": "https://web.archive.org/web/20261218011650/https://www.radiofarda.com/a/un-general-assembly-iran-human-rights-resolution-2026/33922966.html",
+"industry": [],
+"event": "Regulation & law",
+"country": "Iran",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T01:16Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-the-un-general-assembly-adopts-a-resolution-condemning-irans-crackdown-on-protests-internet-shutdowns-and-digital-monitoring.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:29Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-polands-state-controlled-energy-group-confirms-a-serious-cyberattack-that-disrupted-card-payments-at-fuel-stations-and-aircraft-refuelling",
+"file": "IS_NEWS_2026-12-17-polands-state-controlled-energy-group-confirms-a-serious-cyberattack-that-disrupted-card-payments-at-fuel-stations-and-aircraft-refuelling.md",
+"title": "Poland's state-controlled energy group confirms a serious cyberattack that disrupted card payments at fuel stations and aircraft refuelling in Warsaw",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "Polsat News",
+"sourceType": "News",
+"office": "",
+"url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/orlen-zaatakowany-przez-hakerow-slady-prowadza-do-rosji/",
+"archivedUrl": "https://web.archive.org/web/20261218075037/https://www.polsatnews.pl/wiadomosc/2026-12-17/orlen-zaatakowany-przez-hakerow-slady-prowadza-do-rosji/",
+"industry": [],
+"event": "Outages & disruptions",
+"country": "Poland",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T07:50Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-polands-state-controlled-energy-group-confirms-a-serious-cyberattack-that-disrupted-card-payments-at-fuel-stations-and-aircraft-refuelling.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:27Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-finlands-security-service-says-russian-services-tried-to-take-over-officials-and-defence-executives-signal-accounts-through-phishing",
+"file": "IS_NEWS_2026-12-17-finlands-security-service-says-russian-services-tried-to-take-over-officials-and-defence-executives-signal-accounts-through-phishing.md",
+"title": "Finland's security service says Russian services tried to take over officials' and defence executives' Signal accounts through phishing",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "The Insider (citing Reuters)",
+"sourceType": "News",
+"office": "",
+"url": "https://theins.ru/news/300795",
+"archivedUrl": "https://web.archive.org/web/20261218075139/https://theins.ru/news/300795",
+"industry": [],
+"event": "Espionage & foreign agents",
+"country": "Finland",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T07:51Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-finlands-security-service-says-russian-services-tried-to-take-over-officials-and-defence-executives-signal-accounts-through-phishing.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:26Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-dhs-release-worst-of-the-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers",
+"file": "IS_NEWS_2026-12-17-dhs-release-worst-of-the-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers.md",
+"title": "DHS release: WORST OF THE WORST: ICE Arrests Murderers, Violent Assailants, and Alien Smugglers",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://wow.dhs.gov/",
+"archivedUrl": "https://web.archive.org/web/20261219072555/https://www.dhs.gov/wow",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "arrested",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:25Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-dhs-release-worst-of-the-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:24Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-dhs-release-ice-lodges-detainers-for-two-indian-illegal-aliens-arrested-in-200-million-nvidia-chip-cargo-theft-in-southern-california",
+"file": "IS_NEWS_2026-12-17-dhs-release-ice-lodges-detainers-for-two-indian-illegal-aliens-arrested-in-200-million-nvidia-chip-cargo-theft-in-southern-california.md",
+"title": "DHS release: ICE Lodges Detainers for Two Indian Illegal Aliens Arrested in $200 Million NVIDIA Chip Cargo Theft in Southern California",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://www.dhs.gov/news-releases/press-releases",
+"archivedUrl": "https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases",
+"industry": [
+"Artificial intelligence"
+],
+"event": "Technology theft & export control",
+"country": "United States",
+"stage": "charged",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T20:20Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-dhs-release-ice-lodges-detainers-for-two-indian-illegal-aliens-arrested-in-200-million-nvidia-chip-cargo-theft-in-southern-california.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:23Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-dhs-release-ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-in-a-moving-vehicle-to-flee-law-enforcement",
+"file": "IS_NEWS_2026-12-17-dhs-release-ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-in-a-moving-vehicle-to-flee-law-enforcement.md",
+"title": "DHS release: ICE Arrests Haitian Illegal Alien Who Abandoned His Disabled Stepdaughter in a Moving Vehicle to Flee Law Enforcement",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://www.dhs.gov/news-releases/press-releases",
+"archivedUrl": "https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "arrested",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T20:20Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-dhs-release-ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-in-a-moving-vehicle-to-flee-law-enforcement.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:22Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-dhs-release-feature-article-going-kinetic-against-drones-in-oklahoma",
+"file": "IS_NEWS_2026-12-17-dhs-release-feature-article-going-kinetic-against-drones-in-oklahoma.md",
+"title": "DHS release: Feature Article: Going Kinetic (Against Drones) in Oklahoma",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Science and Technology Directorate",
+"url": "https://www.dhs.gov/science-and-technology/news/2026/12/17/feature-article-going-kinetic-against-drones-oklahoma",
+"archivedUrl": "https://web.archive.org/web/20261219073009/https://www.dhs.gov/science-and-technology/news/2026/12/17/feature-article-going-kinetic-against-drones-oklahoma",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Contracts & deployments",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:30Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-dhs-release-feature-article-going-kinetic-against-drones-in-oklahoma.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:21Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-dhs-release-arrested-ice-arrests-child-rapist-released-by-sanctuary-politicians-in-fairfax-county-virginia",
+"file": "IS_NEWS_2026-12-17-dhs-release-arrested-ice-arrests-child-rapist-released-by-sanctuary-politicians-in-fairfax-county-virginia.md",
+"title": "DHS release: ARRESTED: ICE Arrests Child Rapist Released by Sanctuary Politicians in Fairfax County, Virginia",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://www.dhs.gov/news-releases/press-releases",
+"archivedUrl": "https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "arrested",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T20:20Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-dhs-release-arrested-ice-arrests-child-rapist-released-by-sanctuary-politicians-in-fairfax-county-virginia.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:20Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-dhs-release-angel-family-advent-remembering-name",
+"file": "IS_NEWS_2026-12-17-dhs-release-angel-family-advent-remembering-name.md",
+"title": "DHS release: Angel Family Advent: Remembering [name]",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "U.S. Department of Homeland Security",
+"sourceType": "Official",
+"office": "Office of Public Affairs",
+"url": "https://www.dhs.gov/angel-families-project",
+"archivedUrl": "https://web.archive.org/web/20261217154450/https://www.dhs.gov/angel-families-project",
+"industry": [],
+"event": "",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-17",
+"archivedAt": "2026-12-17T15:44Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-dhs-release-angel-family-advent-remembering-name.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:19Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-cdc-final-figures-us-life-expectancy-rose-to-79-3-years-in-2025-and-the-age-adjusted-death-rate-fell-4-5-per-cent",
+"file": "IS_NEWS_2026-12-17-cdc-final-figures-us-life-expectancy-rose-to-79-3-years-in-2025-and-the-age-adjusted-death-rate-fell-4-5-per-cent.md",
+"title": "CDC final figures: US life expectancy rose to 79.3 years in 2025 and the age-adjusted death rate fell 4.5 per cent",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "CDC National Center for Health Statistics",
+"sourceType": "Official",
+"office": "National Center for Health Statistics (NCHS Data Brief No. 581)",
+"url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm",
+"archivedUrl": "https://web.archive.org/web/20261217174134/https://www.cdc.gov/nchs/products/databriefs/db581.htm",
+"industry": [
+"Biotechnology & health"
+],
+"event": "Reports & statistics",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-17",
+"archivedAt": "2026-12-17T17:41Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-cdc-final-figures-us-life-expectancy-rose-to-79-3-years-in-2025-and-the-age-adjusted-death-rate-fell-4-5-per-cent.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:12Z",
+"capturedFrom": "wayback",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-a-russian-court-extends-compulsory-psychiatric-treatment-for-a-yakut-shaman-held-since-2021-after-he-set-out-to-walk-to-moscow-to-drive-out",
+"file": "IS_NEWS_2026-12-17-a-russian-court-extends-compulsory-psychiatric-treatment-for-a-yakut-shaman-held-since-2021-after-he-set-out-to-walk-to-moscow-to-drive-out.md",
+"title": "A Russian court extends compulsory psychiatric treatment for a Yakut shaman held since 2021 after he set out to walk to Moscow to \"drive out\" the president",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "Novaya Gazeta Europe",
+"sourceType": "News",
+"office": "",
+"url": "https://novayagazeta.eu/articles/2026/12/17/iakutskomu-shamanu-shedshemu-v-moskvu-izgoniat-putina-prodlili-prinuditelnoe-lechenie-ego-pomestili-v-obshchuiu-palatu-s-buinymi-patsientami-news",
+"archivedUrl": "https://web.archive.org/web/20261219073414/https://novayagazeta.eu/articles/2026/12/17/iakutskomu-shamanu-shedshemu-v-moskvu-izgoniat-putina-prodlili-prinuditelnoe-lechenie-ego-pomestili-v-obshchuiu-palatu-s-buinymi-patsientami-news",
+"industry": [],
+"event": "Courts & litigation",
+"country": "Russia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:34Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-a-russian-court-extends-compulsory-psychiatric-treatment-for-a-yakut-shaman-held-since-2021-after-he-set-out-to-walk-to-moscow-to-drive-out.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:11Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-a-london-court-jails-two-men-convicted-of-spying-on-exiled-persian-language-journalists-for-irans-revolutionary-guards-for-nine-and-four",
+"file": "IS_NEWS_2026-12-17-a-london-court-jails-two-men-convicted-of-spying-on-exiled-persian-language-journalists-for-irans-revolutionary-guards-for-nine-and-four.md",
+"title": "A London court jails two men convicted of spying on exiled Persian-language journalists for Iran's Revolutionary Guards, for nine and four years",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "Iran International",
+"sourceType": "News",
+"office": "",
+"url": "https://www.iranintl.com/202612171665",
+"archivedUrl": "https://web.archive.org/web/20261219073444/https://www.iranintl.com/202612171665",
+"industry": [],
+"event": "Transnational repression",
+"country": "United Kingdom",
+"stage": "sentenced",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:34Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-a-london-court-jails-two-men-convicted-of-spying-on-exiled-persian-language-journalists-for-irans-revolutionary-guards-for-nine-and-four.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:08Z",
+"addedOn": "2026-12-18"
+},
+{
+"slug": "2026-12-17-a-colombian-senator-says-official-information-suggests-pegasus-spyware-may-be-in-use-again-and-asks-whether-military-bases-are-running-it",
+"file": "IS_NEWS_2026-12-17-a-colombian-senator-says-official-information-suggests-pegasus-spyware-may-be-in-use-again-and-asks-whether-military-bases-are-running-it.md",
+"title": "A Colombian senator says official information suggests Pegasus spyware may be in use again, and asks whether military bases are running it",
+"date": "2026-12-17",
+"precision": "day",
+"publisher": "La Opinión",
+"sourceType": "News",
+"office": "",
+"url": "https://laopinion.co/colombia/volvio-pegasus-colombia-ivan-cepeda-alerta-sobre-posible-uso-del-software-espia",
+"archivedUrl": "https://web.archive.org/web/20261219073750/https://laopinion.co/colombia/volvio-pegasus-colombia-ivan-cepeda-alerta-sobre-posible-uso-del-software-espia",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Contracts & deployments",
+"country": "Colombia",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:37Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-17-a-colombian-senator-says-official-information-suggests-pegasus-spyware-may-be-in-use-again-and-asks-whether-military-bases-are-running-it.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:07Z",
+"addedOn": "2026-12-18"
+},
+{
 "slug": "2026-12-16-white-house-release-time-has-now-run-out-dni-name-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national",
 "file": "IS_NEWS_2026-12-16-white-house-release-time-has-now-run-out-dni-name-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national.md",
 "title": "White House release: “Time Has Now Run Out” – DNI [name] Issues Grave Warning to Congress, Urging Immediate Reauthorization of Critical National Security Tool",
@@ -219,6 +726,39 @@
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T07:19:18Z",
 "addedOn": "2026-12-16"
+},
+{
+"slug": "2026-12-16-the-dutch-government-proposes-a-legal-basis-for-police-facial-recognition-after-a-decade-of-comparing-suspects-photos-under-general-powers",
+"file": "IS_NEWS_2026-12-16-the-dutch-government-proposes-a-legal-basis-for-police-facial-recognition-after-a-decade-of-comparing-suspects-photos-under-general-powers.md",
+"title": "The Dutch government proposes a legal basis for police facial recognition, after a decade of comparing suspects' photos under general powers",
+"date": "2026-12-16",
+"precision": "day",
+"publisher": "Security.NL",
+"sourceType": "News",
+"office": "",
+"url": "https://www.security.nl/posting/966072/Kabinet+wil+inzet+gezichtsherkenning+door+politie+wettelijk+vastleggen",
+"archivedUrl": "https://web.archive.org/web/20261219073828/https://www.security.nl/posting/966072/Kabinet+wil+inzet+gezichtsherkenning+door+politie+wettelijk+vastleggen",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Regulation & law",
+"country": "Netherlands",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:38Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-the-dutch-government-proposes-a-legal-basis-for-police-facial-recognition-after-a-decade-of-comparing-suspects-photos-under-general-powers.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:05Z",
+"addedOn": "2026-12-18"
 },
 {
 "slug": "2026-12-16-taiwans-security-bureau-says-it-found-about-630-venues-near-military-bases-that-china-could-use-to-cultivate-soldiers-now",
@@ -549,7 +1089,7 @@
 "sourceType": "Official",
 "office": "Office of Public Affairs",
 "url": "https://www.dhs.gov/news-releases/press-releases",
-"archivedUrl": "",
+"archivedUrl": "https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases",
 "industry": [],
 "event": "Regulation & law",
 "country": "United States",
@@ -563,6 +1103,8 @@
 "status": "available",
 "checked": "2026-12-17"
 },
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T20:20Z",
 "evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-dhs-release-dhs-terminates-temporary-protected-status-for-sudan.md",
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T08:14:39Z",
@@ -578,7 +1120,7 @@
 "sourceType": "Official",
 "office": "Office of Public Affairs",
 "url": "https://www.dhs.gov/news-releases/press-releases",
-"archivedUrl": "",
+"archivedUrl": "https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases",
 "industry": [],
 "event": "Courts & litigation",
 "country": "United States",
@@ -592,6 +1134,8 @@
 "status": "available",
 "checked": "2026-12-17"
 },
+"archivedOn": "2026-12-18",
+"archivedAt": "2026-12-18T20:20Z",
 "evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-dhs-release-dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-in-houston-texas-over-executive-order-forbidding-local-cooperation.md",
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T08:14:37Z",
@@ -607,7 +1151,7 @@
 "sourceType": "Official",
 "office": "Office of Public Affairs",
 "url": "https://www.dhs.gov/angel-families-project",
-"archivedUrl": "",
+"archivedUrl": "https://web.archive.org/web/20261217154450/https://www.dhs.gov/angel-families-project",
 "industry": [],
 "event": "",
 "country": "United States",
@@ -621,6 +1165,8 @@
 "status": "available",
 "checked": "2026-12-17"
 },
+"archivedOn": "2026-12-17",
+"archivedAt": "2026-12-17T15:44Z",
 "evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-dhs-release-angel-family-advent-remembering-name.md",
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T08:14:35Z",
@@ -636,7 +1182,7 @@
 "sourceType": "News",
 "office": "",
 "url": "https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml",
-"archivedUrl": "",
+"archivedUrl": "https://web.archive.org/web/20261219073929/https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml",
 "industry": [
 "Government cloud & surveillance technology"
 ],
@@ -652,10 +1198,46 @@
 "status": "available",
 "checked": "2026-12-17"
 },
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:39Z",
 "evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-chinas-state-security-ministry-warns-that-location-data-from-more-than-40-million-japanese-phones-is-traded-abroad-citing-a-japanese.md",
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T08:14:32Z",
 "addedOn": "2026-12-17"
+},
+{
+"slug": "2026-12-16-cdc-final-figures-us-drug-overdose-deaths-fell-13-per-cent-in-2025-to-69-391",
+"file": "IS_NEWS_2026-12-16-cdc-final-figures-us-drug-overdose-deaths-fell-13-per-cent-in-2025-to-69-391.md",
+"title": "CDC final figures: US drug overdose deaths fell 13 per cent in 2025, to 69,391",
+"date": "2026-12-16",
+"precision": "day",
+"publisher": "CDC National Center for Health Statistics",
+"sourceType": "Official",
+"office": "National Center for Health Statistics (NCHS Data Brief No. 580)",
+"url": "https://www.cdc.gov/nchs/products/databriefs/db580.htm",
+"archivedUrl": "https://web.archive.org/web/20261217174136/https://www.cdc.gov/nchs/products/databriefs/db580.htm",
+"industry": [
+"Biotechnology & health"
+],
+"event": "Reports & statistics",
+"country": "United States",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "official",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"archivedOn": "2026-12-17",
+"archivedAt": "2026-12-17T17:41Z",
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-cdc-final-figures-us-drug-overdose-deaths-fell-13-per-cent-in-2025-to-69-391.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:07:03Z",
+"capturedFrom": "wayback",
+"addedOn": "2026-12-18"
 },
 {
 "slug": "2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from",
@@ -667,7 +1249,7 @@
 "sourceType": "News",
 "office": "",
 "url": "https://www.iranintl.com/en/202612166628",
-"archivedUrl": "",
+"archivedUrl": "https://web.archive.org/web/20261219074441/https://www.iranintl.com/en/202612166628",
 "industry": [],
 "event": "Transnational repression",
 "country": "Canada",
@@ -681,6 +1263,8 @@
 "status": "available",
 "checked": "2026-12-17"
 },
+"archivedOn": "2026-12-19",
+"archivedAt": "2026-12-19T07:44Z",
 "evidenceFile": "/data/evidence/md/IS_EVD_2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from.md",
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T08:14:29Z",
@@ -1202,6 +1786,44 @@
 "addedOn": "2026-12-16"
 },
 {
+"slug": "2026-12-15-rome-prosecutors-open-an-inquiry-after-hidden-microphones-and-cameras-are-found-in-the-italian-football-federations-offices",
+"file": "IS_NEWS_2026-12-15-rome-prosecutors-open-an-inquiry-after-hidden-microphones-and-cameras-are-found-in-the-italian-football-federations-offices.md",
+"title": "Rome prosecutors open an inquiry after hidden microphones and cameras are found in the Italian football federation's offices",
+"date": "2026-12-15",
+"precision": "day",
+"publisher": "Telenord (citing ANSA)",
+"sourceType": "News",
+"office": "",
+"url": "https://telenord.it/microspie-figc-procura-roma-apre-inchiesta-spionaggio-112682",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Courts & litigation",
+"country": "Italy",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceChanges": [
+{
+"date": "2026-12-19",
+"kind": "removed and added",
+"note": "the headline was changed"
+}
+],
+"sourceStatus": {
+"status": "changed",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-15-rome-prosecutors-open-an-inquiry-after-hidden-microphones-and-cameras-are-found-in-the-italian-football-federations-offices.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:01Z",
+"addedOn": "2026-12-18"
+},
+{
 "slug": "2026-12-15-health-canadas-annual-report-says-assisted-deaths-rose-8-per-cent-in-2025-to-17-953",
 "file": "IS_NEWS_2026-12-15-health-canadas-annual-report-says-assisted-deaths-rose-8-per-cent-in-2025-to-17-953.md",
 "title": "Health Canada's annual report says assisted deaths rose 8 per cent in 2025, to 17,953",
@@ -1231,6 +1853,37 @@
 "capturedOn": "2026-12-17",
 "capturedAt": "2026-12-17T08:13:48Z",
 "addedOn": "2026-12-17"
+},
+{
+"slug": "2026-12-15-dutch-newspaper-reports-that-military-intelligence-hackers-work-inside-a-secret-european-network-disrupting-russian-systems-at-ukraines",
+"file": "IS_NEWS_2026-12-15-dutch-newspaper-reports-that-military-intelligence-hackers-work-inside-a-secret-european-network-disrupting-russian-systems-at-ukraines.md",
+"title": "Dutch newspaper reports that military intelligence hackers work inside a secret European network disrupting Russian systems at Ukraine's request",
+"date": "2026-12-15",
+"precision": "day",
+"publisher": "DutchNews.nl (reporting de Volkskrant)",
+"sourceType": "News",
+"office": "",
+"url": "https://www.dutchnews.nl/2026/12/dutch-hackers-in-secret-network-sabotaging-russia-volkskrant/",
+"archivedUrl": "",
+"industry": [
+"Government cloud & surveillance technology"
+],
+"event": "Global conflict",
+"country": "Netherlands",
+"stage": "",
+"related": [],
+"hasSummary": true,
+"kind": "event",
+"commentator": "",
+"topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-12-15-dutch-newspaper-reports-that-military-intelligence-hackers-work-inside-a-secret-european-network-disrupting-russian-systems-at-ukraines.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:15:58Z",
+"addedOn": "2026-12-18"
 },
 {
 "slug": "2026-12-15-dhs-release-worst-of-the-worst-ice-arrests-kidnappers-drive-by-shooters-and-violent-assailants",
@@ -28634,6 +29287,14 @@
 "Mental privacy",
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-03-02-analysis-ai-that-infers-mental-states-moves-from-hiring-into-schools-and-workplaces-where-legal-protection-is.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:24:26Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -28660,6 +29321,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-25-analysis-disability-law-offers-strong-tools-against-ai-hiring-inferences-on-paper-but-opaque-systems-put-them-out-of-re.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:24:18Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -28686,6 +29355,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-24-analysis-the-eu-ai-act-s-bans-on-manipulative-ai-and-on-exploiting-people-s-vulnerabilities-explained.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:24:16Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -28712,6 +29388,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-23-analysis-two-state-approaches-to-companion-chatbots-for-minors-regulating-their-design-or-banning-them-in.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:24:09Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -28738,6 +29422,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-23-analysis-senate-testimony-on-a-teenager-s-death-after-companion-chatbot-use-and-why-chatbot-output-may-fall.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:23:55Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -28764,6 +29456,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-23-analysis-ai-personality-profiling-tools-get-basic-facts-wrong-and-employers-may-rely-on-them-in-hiring.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:23:47Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -28790,6 +29490,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-20-analysis-three-television-advertisements-as-evidence-that-technology-companies-misread-public-concern.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:58Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-19"
 },
 {
@@ -28816,6 +29524,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-19-analysis-us-ai-laws-enacted-from-2023-to-2025-and-when-their-duties-take-effect.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:56Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -28842,6 +29557,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-17-analysis-the-eu-ai-act-s-banned-practices-and-how-they-overlap-with-eu-data-protection-and-platform-law.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:54Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -28868,6 +29590,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-16-analysis-companion-chatbots-are-built-to-validate-users-without-condition-which-sets-them-apart-legally-from-social-med.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:41Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -28894,6 +29624,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-15-analysis-why-consent-cannot-legitimise-most-data-collection-in-the-age-of-ai-and-what-should-replace-it.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:21Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-19"
 },
 {
@@ -28920,6 +29658,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-13-analysis-is-a-recommendation-algorithm-protected-speech-or-a-product-and-what-that-means-for-regulating-platforms.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:09Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -28944,6 +29690,14 @@
 "kind": "analysis",
 "commentator": "Katherine Wu",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-13-analysis-brain-scans-as-evidence-of-a-defendants-state-of-mind-and-why-courts-have-kept-them-out-so-far.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:18:02Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-30"
 },
 {
@@ -28970,6 +29724,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-11-analysis-how-section-230-has-shielded-platforms-for-thirty-years-and-the-design-defect-exception-courts-have-opened.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:17:54Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -28994,6 +29756,11 @@
 "kind": "analysis",
 "commentator": "Nita Farahany",
 "topics": [],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": "2026-11-18"
 },
 {
@@ -29020,6 +29787,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-09-analysis-people-describe-harm-from-social-media-but-say-they-would-not-sue-and-the-science-behind-the-harm-is-contested.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:17:31Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29046,6 +29821,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-06-analysis-who-bears-the-loss-when-an-ai-shopping-agent-makes-a-mistaken-purchase.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:17:30Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -29070,6 +29852,14 @@
 "kind": "analysis",
 "commentator": "Nita Farahany",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-04-analysis-the-behavioural-science-behind-dark-patterns-and-which-parts-of-it-hold-up.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:17:17Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29094,6 +29884,14 @@
 "kind": "analysis",
 "commentator": "Daniel J. Solove",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-02-03-analysis-protecting-privacy-against-authoritarianism-requires-regulating-corporate-data-collection-as.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:16:41Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-19"
 },
 {
@@ -29120,6 +29918,11 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": ""
 },
 {
@@ -29146,6 +29949,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-30-analysis-why-2026-is-a-turning-point-for-data-protection-worldwide-with-ai-among-the-pressures.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:12:17Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -29172,6 +29982,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-30-analysis-right-to-disconnect-laws-target-employer-demands-not-attention-captured-by-design.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:12:04Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29199,6 +30017,14 @@
 "topics": [
 "Neuroethics"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-28-analysis-whether-lab-grown-neural-organoids-fall-under-international-definitions-of-neurotechnology.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:11:36Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29223,6 +30049,14 @@
 "kind": "analysis",
 "commentator": "Nita Farahany",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-28-analysis-the-research-on-screens-and-attention-is-mixed-while-the-ad-funded-business-model-rewards-capturing-it.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:11:12Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29247,6 +30081,14 @@
 "kind": "analysis",
 "commentator": "Daniel J. Solove",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-28-analysis-privacy-teams-are-shrinking-as-their-workload-grows-and-privacy-offices-need-to-show-they.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:11:02Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-19"
 },
 {
@@ -29336,6 +30178,14 @@
 "kind": "analysis",
 "commentator": "Nita Farahany",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-26-analysis-a-three-day-attention-audit-shows-how-algorithmic-feeds-take-over-phone-use.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:10:35Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29362,6 +30212,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-23-analysis-privacy-and-ai-innovation-need-not-be-at-odds-a-former-regulator-argues-from-south-korea-s-experience.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:10:33Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -29391,6 +30248,14 @@
 "Mental privacy",
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-20-analysis-a-review-of-privacy-and-ai-law-in-2025-no-new-state-privacy-laws-neural-data-on-the-agenda-and.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:10:00Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-19"
 },
 {
@@ -29417,6 +30282,11 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": "2026-11-18"
 },
 {
@@ -29443,6 +30313,11 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": "2026-11-18"
 },
 {
@@ -29580,6 +30455,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-14-analysis-ai-companies-offering-health-advice-should-owe-users-fiduciary-duties.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:30:23Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -29672,6 +30555,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2026-01-08-analysis-new-york-and-california-s-laws-on-the-largest-ai-models-compared-after-new-york-s-amendments.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:30:22Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -29769,6 +30659,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-12-22-analysis-a-holiday-gift-guide-weighs-the-privacy-risks-of-ai-toys-wellness-devices-and-smart-speakers.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:30:11Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -29835,6 +30733,20 @@
 "topics": [
 "AI law"
 ],
+"sourceChanges": [
+{
+"date": "2026-12-19",
+"kind": "removed and added",
+"note": "the headline was changed; 2 paragraphs removed or rewritten; 2 new paragraphs added"
+}
+],
+"sourceStatus": {
+"status": "changed",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-12-17-analysis-five-open-questions-for-us-privacy-and-ai-law-in-2026-including-chatbots-and-a-federal-pause-on-state-ai-laws.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:30:10Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -29896,6 +30808,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-12-09-analysis-when-ai-agents-act-on-their-own-failures-agency-law-and-the-gaps-in-governance.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:29:59Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -29958,6 +30878,11 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": "2026-11-23"
 },
 {
@@ -29984,6 +30909,11 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": "2026-11-18"
 },
 {
@@ -30010,6 +30940,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-11-25-analysis-the-world-s-privacy-regulators-adopt-resolutions-on-ai-training-data-and-human-oversight-of-ai-decisions.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:26:04Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -30034,6 +30971,14 @@
 "kind": "analysis",
 "commentator": "Nita Farahany",
 "topics": [],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-11-19-analysis-u-s-chip-export-controls-as-a-tool-for-managing-ai-risk-and-their-limits.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:24:20Z",
+"capturedFrom": "wayback",
 "addedOn": ""
 },
 {
@@ -30060,6 +31005,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-11-19-analysis-rolling-back-privacy-and-ai-rules-will-not-spur-innovation-an-argument-aimed-at-europe-s.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:23:54Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -30301,6 +31254,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-11-04-analysis-california-s-companion-chatbot-law-and-the-wave-of-state-chatbot-bills-around-it.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:23:53Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -30637,6 +31597,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-10-22-analysis-california-s-new-privacy-regulations-on-automated-decision-making-risk-assessments-and-security-audits.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:23:52Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -30698,6 +31665,13 @@
 "Neurorights",
 "Neuroethics"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-10-14-analysis-implantable-brain-devices-for-non-medical-use-should-wait-for-a-mental-impact-assessment.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:23:50Z",
 "addedOn": "2026-11-22"
 },
 {
@@ -30761,6 +31735,14 @@
 "Neurorights",
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-10-08-analysis-lawsuits-over-harm-to-teenagers-after-companion-chatbot-use-test-speech-protection-with-an-argument.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:20:22Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -30857,6 +31839,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-10-03-analysis-california-s-first-law-on-the-safety-of-the-largest-ai-models-explained.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:20:22Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -30883,6 +31872,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-10-02-analysis-us-states-moved-away-from-sweeping-ai-laws-in-2025-toward-narrower-transparency-based-rules.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:20:20Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -30947,6 +31943,14 @@
 "Neuroethics",
 "Mental privacy"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-10-01-analysis-brain-data-is-becoming-readable-so-the-mind-needs-a-right-to-cognitive-liberty.md",
+"capturedOn": "2026-12-19",
+"capturedAt": "2026-12-19T07:06:05Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-23"
 },
 {
@@ -31250,6 +32254,11 @@
 "kind": "analysis",
 "commentator": "Nita Farahany",
 "topics": [],
+"sourceStatus": {
+"status": "unreadable",
+"checked": "2026-12-19"
+},
+"captureNote": "HTTP 403 (blocked, paywalled or removed)",
 "addedOn": "2026-11-18"
 },
 {
@@ -31476,6 +32485,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-09-10-analysis-managing-the-risks-of-chatbot-memory-and-chatbot-personas-through-governance-privacy-controls-and-companion-de.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:51Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -31572,6 +32588,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-09-04-analysis-which-areas-of-us-law-reach-chatbot-memory-and-chatbot-personas.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:50Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -31800,6 +32823,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-08-27-analysis-the-uses-and-the-risks-of-chatbot-memory-and-chatbot-personas-set-out-side-by-side.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:48Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -31894,6 +32924,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-08-25-analysis-the-first-class-of-an-ai-law-course-asks-how-to-write-laws-for-something-that-resists-definition.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:36Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -32019,6 +33057,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-08-21-analysis-chatbots-that-remember-you-and-chatbots-that-seem-like-someone-two-separate-trends-in-conversational-ai.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:35Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -32079,6 +33124,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-08-20-analysis-ai-bills-across-six-latin-american-countries-and-the-trends-they-share.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:34Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -32141,6 +33193,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-08-18-analysis-how-us-state-bills-on-algorithmic-and-data-driven-pricing-are-drafted-and-what-they-risk-catching.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:33Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -32684,6 +33743,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-08-04-analysis-regulatory-sandboxes-as-a-way-to-test-ai-under-supervision-with-five-national-and-state-examples.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:32Z",
 "addedOn": "2026-11-28"
 },
 {
@@ -32746,6 +33812,14 @@
 "Neurorights",
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-15-analysis-a-podcast-episode-on-weak-u-s-ai-safeguards-and-why-transparency-should-come-first.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:21Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -32772,6 +33846,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-14-analysis-how-companies-use-data-and-algorithms-to-set-prices-and-the-policy-questions-it-raises.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:20Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -32798,6 +33879,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-10-analysis-five-privacy-questions-for-technology-that-supports-older-adults-and-caregivers-including-how-it-uses-ai.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:19Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -32827,6 +33915,13 @@
 "Mental privacy",
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-07-analysis-eu-policy-has-to-catch-up-with-a-fast-growing-consumer-neurotechnology-market.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:17Z",
 "addedOn": "2026-11-20"
 },
 {
@@ -32853,6 +33948,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-06-analysis-malaysia-s-updated-data-protection-law-and-voluntary-ai-ethics-guidelines-explained.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:16Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -32879,6 +33981,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-06-analysis-a-trained-language-model-generally-does-not-hold-personal-data-the-way-a-database-does-a-guest-essay-argues.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:15Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -32905,6 +34014,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-05-analysis-japan-s-ai-promotion-act-takes-an-innovation-first-approach-with-no-risk-tiers-and-no-penalties.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:14Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -32998,6 +34114,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-07-02-analysis-diagnostic-ai-that-outperforms-doctors-on-hard-cases-leaves-the-malpractice-standard-of-care.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:03Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -33056,6 +34180,13 @@
 "Neurorights",
 "Neuroethics"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-06-30-analysis-existing-rights-to-freedom-of-thought-and-mental-integrity-should-be-strengthened-for.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:01Z",
 "addedOn": "2026-11-20"
 },
 {
@@ -33082,6 +34213,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-06-30-analysis-connecticut-s-privacy-law-overhaul-adds-rights-over-automated-decisions-impact-assessments-and-a-disclosure-on.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:17:00Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -33140,6 +34278,14 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-06-09-analysis-tests-in-which-ai-models-resisted-shutdown-and-a-proposed-ten-year-pause-on-state-ai-laws.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:52Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -33166,6 +34312,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-06-06-analysis-brazil-s-data-protection-authority-s-preliminary-study-on-generative-ai-weighs-rights-against-innovation.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:51Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -33330,6 +34483,14 @@
 "Mental privacy",
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-05-14-analysis-a-brain-implant-user-who-drafts-with-an-ai-chatbot-raises-questions-about-whose-words-and-whose-data.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:44Z",
+"capturedFrom": "wayback",
 "addedOn": "2026-11-18"
 },
 {
@@ -33389,6 +34550,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-05-09-analysis-how-six-asia-pacific-countries-have-updated-consent-rules-for-personal-data-as-ai-reshapes-lawmaking.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:42Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -33415,6 +34583,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-04-30-analysis-deregulating-privacy-and-ai-is-the-wrong-answer-because-regulation-does-not-stifle-innovation.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:41Z",
 "addedOn": "2026-11-20"
 },
 {
@@ -33441,6 +34616,20 @@
 "topics": [
 "AI law"
 ],
+"sourceChanges": [
+{
+"date": "2026-12-19",
+"kind": "removed and added",
+"note": "the headline was changed; 2 paragraphs removed or rewritten; 2 new paragraphs added"
+}
+],
+"sourceStatus": {
+"status": "changed",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-04-29-analysis-an-updated-guide-to-conformity-assessments-for-high-risk-ai-under-the-adopted-eu-ai-act.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:40Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -33533,6 +34722,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-04-18-analysis-south-korea-s-ai-framework-act-tries-to-balance-promoting-ai-with-light-risk-based-rules.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:39Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -33595,6 +34791,13 @@
 "Neuroethics",
 "Mental privacy"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-04-16-analysis-a-fast-acting-writ-to-protect-freedom-of-thought-against-neurotechnological-interference.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:37Z",
 "addedOn": "2026-11-20"
 },
 {
@@ -33621,6 +34824,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-04-02-analysis-utah-narrows-its-ai-disclosure-rule-and-sets-the-first-rules-for-mental-health-chatbots.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:36Z",
 "addedOn": "2026-11-27"
 },
 {
@@ -33647,6 +34857,13 @@
 "topics": [
 "AI law"
 ],
+"sourceStatus": {
+"status": "available",
+"checked": "2026-12-19"
+},
+"evidenceFile": "/data/evidence/md/IS_EVD_2025-03-31-analysis-a-checklist-to-help-schools-prepare-for-and-respond-to-deepfakes.md",
+"capturedOn": "2026-12-18",
+"capturedAt": "2026-12-18T07:16:34Z",
 "addedOn": "2026-11-27"
 },
 {

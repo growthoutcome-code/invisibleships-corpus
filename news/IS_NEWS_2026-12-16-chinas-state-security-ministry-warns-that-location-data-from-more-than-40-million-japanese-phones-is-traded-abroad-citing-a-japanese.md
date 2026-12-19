@@ -12,7 +12,7 @@ publisher: Sina Tech (reposting IT之家)
 source_type: News
 issuing_office:
 url: https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml
-archived_url:
+archived_url: https://web.archive.org/web/20261219073929/https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml
 industry: Government cloud & surveillance technology
 event: Espionage & foreign agents
 country: China

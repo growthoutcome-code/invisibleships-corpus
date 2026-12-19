@@ -20,6 +20,8 @@ kind: analysis
 commentator: Andreea Șerban, Katerina Demetzou and Vasileios Rovilos
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 10 (listed this run); read from the original (the guide itself not read); title in our own words
+source_status: changed 2026-12-19
+source_changes: 2026-12-19 removed and added
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

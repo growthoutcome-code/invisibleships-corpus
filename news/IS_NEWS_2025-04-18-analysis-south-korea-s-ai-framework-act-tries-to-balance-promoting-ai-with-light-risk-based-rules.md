@@ -20,6 +20,7 @@ kind: analysis
 commentator: Sakshi Shivhare and Kwang Bae Park
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 10 (listed this run); read from the original; title in our own words
+source_status: available 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

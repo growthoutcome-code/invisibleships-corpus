@@ -11,7 +11,7 @@ publisher: U.S. Department of Homeland Security
 source_type: Official
 issuing_office: Office of Public Affairs
 url: https://www.dhs.gov/news-releases/press-releases
-archived_url:
+archived_url: https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases
 industry:
 event: Courts & litigation
 country: United States

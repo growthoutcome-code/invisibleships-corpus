@@ -20,6 +20,7 @@ kind: analysis
 commentator: Nita Farahany
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill, 17 Nov 2026; read from the original; free part only (members' podcast episode; the free page is the producer's note)
+source_status: available 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

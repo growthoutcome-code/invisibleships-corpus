@@ -10,28 +10,28 @@ convicted or was sentenced. See `meta/IS_META_terms.md`.*
 
 ## What is here
 
-- 1546 items, 2011-09-21 to 2026-12-16: 566 official, 408 news, 351 analysis, 190 trade press, 31 research.
-- 1546 of 1546 carry a summary so far; the rest say so.
+- 1566 items, 2011-09-21 to 2026-12-17: 576 official, 418 news, 351 analysis, 190 trade press, 31 research.
+- 1566 of 1566 carry a summary so far; the rest say so.
 - `index.json` holds every item's header in one file, for counting and filtering.
 
 ## By kind of event
 
 | Kind of event | Items |
 |---|---|
-| Regulation & law | 440 |
-|  | 226 |
-| Courts & litigation | 165 |
-| Contracts & deployments | 157 |
-| Espionage & foreign agents | 135 |
+| Regulation & law | 443 |
+|  | 231 |
+| Courts & litigation | 168 |
+| Contracts & deployments | 159 |
+| Espionage & foreign agents | 136 |
 | Research & breakthroughs | 105 |
-| Transnational repression | 76 |
-| Technology theft & export control | 67 |
-| Reports & statistics | 63 |
-| Outages & disruptions | 28 |
+| Transnational repression | 77 |
+| Technology theft & export control | 68 |
+| Reports & statistics | 65 |
+| Outages & disruptions | 29 |
 | Public health | 27 |
 | Murder for hire & violent plots | 26 |
+| Global conflict | 16 |
 | Protests | 16 |
-| Global conflict | 15 |
 
 ## Fields
 

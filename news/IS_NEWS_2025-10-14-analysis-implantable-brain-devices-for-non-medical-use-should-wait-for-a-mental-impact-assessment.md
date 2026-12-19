@@ -20,6 +20,7 @@ kind: analysis
 commentator: Christoph Bublitz, Jennifer A. Chandler, Fruzsina Molnár-Gábor, Marta Sosa Navarro, Philipp Kellmeyer and Surjo R. Soekadar
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 22 Nov 2026; read from the original; open-access short communication, Neuroethics 18:46 (2025), read from the version of record in the University of Milano-Bicocca repository; publication date from Crossref; title in our own words
+source_status: available 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

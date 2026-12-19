@@ -11,7 +11,7 @@ publisher: U.S. Department of Homeland Security
 source_type: Official
 issuing_office: Office of Public Affairs
 url: https://www.dhs.gov/angel-families-project
-archived_url:
+archived_url: https://web.archive.org/web/20261217154450/https://www.dhs.gov/angel-families-project
 industry:
 event:
 country: United States

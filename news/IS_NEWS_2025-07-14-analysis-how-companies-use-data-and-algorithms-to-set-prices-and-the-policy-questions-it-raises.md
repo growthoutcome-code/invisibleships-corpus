@@ -20,6 +20,7 @@ kind: analysis
 commentator: Jameson Spivack
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 27 Nov 2026; FPF AI listing page 9 (listed this run; the page lists the post twice, the other address https://fpf.org/blog/data-driven-pricing-key-technologies-business-practices-and-policy/ is a duplicate); read from the original; title in our own words
+source_status: available 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

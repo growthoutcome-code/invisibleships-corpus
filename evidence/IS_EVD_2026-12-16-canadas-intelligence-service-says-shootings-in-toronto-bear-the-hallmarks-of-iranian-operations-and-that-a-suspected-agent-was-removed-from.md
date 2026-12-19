@@ -8,7 +8,7 @@ news_id: IS-NEWS-2026-12-16-CANADAS-INTELLIGENCE-SERVICE-SAYS-SHOOTINGS-IN-TORON
 news_file: news/IS_NEWS_2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from.md
 publisher: "Iran International (citing Reuters)"
 url: https://www.iranintl.com/en/202612166628
-archived_url: 
+archived_url: https://web.archive.org/web/20261219074441/https://www.iranintl.com/en/202612166628
 captured: 2026-12-17T08:14:29Z
 capture_status: captured
 http_status: 200
@@ -30,7 +30,7 @@ disclaimer: meta/IS_META_terms.md
 - **Original:** [https://www.iranintl.com/en/202612166628](https://www.iranintl.com/en/202612166628)
 - **Written by:** Negar Mojtahedi
 - **Published (as stated by the source):** 2026-12-17 (this archive dates the item 2026-12-16)
-- **Internet Archive copy:** none yet
+- **Internet Archive copy:** [https://web.archive.org/web/20261219074441/https://www.iranintl.com/en/202612166628](https://web.archive.org/web/20261219074441/https://www.iranintl.com/en/202612166628)
 - **This archive's summary:** `news/IS_NEWS_2026-12-16-canadas-intelligence-service-says-shootings-in-toronto-bear-the-hallmarks-of-iranian-operations-and-that-a-suspected-agent-was-removed-from.md`
 - **Collected by:** Sean C. Harris, invisibleships.com. Written by and belongs to Iran International (citing Reuters).
 - **Fingerprint (SHA-256 of the captured text):** `04cd4f75e675ee5d25d871ef3ea0e66fdfcb1cf00a4657eb37718cd024640430`

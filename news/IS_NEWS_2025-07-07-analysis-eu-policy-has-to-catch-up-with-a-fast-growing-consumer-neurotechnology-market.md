@@ -20,6 +20,7 @@ kind: analysis
 commentator: Virginia Mahieu
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 20 Nov 2026; read from the original; listed by web search of Tech Policy Press
+source_status: available 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

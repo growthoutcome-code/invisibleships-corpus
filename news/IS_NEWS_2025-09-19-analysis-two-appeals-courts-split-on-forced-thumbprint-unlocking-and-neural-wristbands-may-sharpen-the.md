@@ -20,6 +20,7 @@ kind: analysis
 commentator: Nita Farahany
 summary_status: draft
 found_via: thought-leader analysis (decision 0031), backfill, 17 Nov 2026; read from the original; guest post on Stay Tuned with Preet
+source_status: unreadable 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

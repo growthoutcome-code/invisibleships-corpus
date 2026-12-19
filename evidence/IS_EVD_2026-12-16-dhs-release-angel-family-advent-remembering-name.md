@@ -8,7 +8,7 @@ news_id: IS-NEWS-2026-12-16-DHS-RELEASE-ANGEL-FAMILY-ADVENT-REMEMBERING-NAME
 news_file: news/IS_NEWS_2026-12-16-dhs-release-angel-family-advent-remembering-name.md
 publisher: "U.S. Department of Homeland Security"
 url: https://www.dhs.gov/angel-families-project
-archived_url: 
+archived_url: https://web.archive.org/web/20261217154450/https://www.dhs.gov/angel-families-project
 captured: 2026-12-17T08:14:35Z
 capture_status: captured
 http_status: 200
@@ -29,7 +29,7 @@ disclaimer: meta/IS_META_terms.md
 - **Original:** [https://www.dhs.gov/angel-families-project](https://www.dhs.gov/angel-families-project)
 - **Written by:** not stated on the page
 - **Published (as stated by the source):** 2024-02-24 (this archive dates the item 2026-12-16)
-- **Internet Archive copy:** none yet
+- **Internet Archive copy:** [https://web.archive.org/web/20261217154450/https://www.dhs.gov/angel-families-project](https://web.archive.org/web/20261217154450/https://www.dhs.gov/angel-families-project)
 - **This archive's summary:** `news/IS_NEWS_2026-12-16-dhs-release-angel-family-advent-remembering-name.md`
 - **Collected by:** Sean C. Harris, invisibleships.com. Written by and belongs to U.S. Department of Homeland Security.
 - **Fingerprint (SHA-256 of the captured text):** `cbeb51fdbb778563886b3ed148f1fa15d3a517af72962c7e32974b6d33c22592`

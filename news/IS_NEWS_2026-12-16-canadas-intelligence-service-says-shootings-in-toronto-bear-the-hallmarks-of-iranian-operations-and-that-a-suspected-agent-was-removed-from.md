@@ -10,7 +10,7 @@ publisher: Iran International (citing Reuters)
 source_type: News
 issuing_office:
 url: https://www.iranintl.com/en/202612166628
-archived_url:
+archived_url: https://web.archive.org/web/20261219074441/https://www.iranintl.com/en/202612166628
 industry:
 event: Transnational repression
 country: Canada

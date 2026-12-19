@@ -20,6 +20,7 @@ kind: analysis
 commentator: Nita Farahany and Hank Greely
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 23 Nov 2026; found on law.stanford.edu while listing the Law and Biosciences Blog; read from the transcript on the page, which carries no date; dated to the year from internal references (the May 2025 UNESCO draft and an upcoming centenary conference on a 1925 Supreme Court case), the day shown is a placeholder; title in our own words
+source_status: available 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

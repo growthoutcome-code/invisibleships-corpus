@@ -8,7 +8,7 @@ news_id: IS-NEWS-2026-12-16-CHINAS-STATE-SECURITY-MINISTRY-WARNS-THAT-LOCATION-D
 news_file: news/IS_NEWS_2026-12-16-chinas-state-security-ministry-warns-that-location-data-from-more-than-40-million-japanese-phones-is-traded-abroad-citing-a-japanese.md
 publisher: "Sina Tech (reposting IT之家)"
 url: https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml
-archived_url: 
+archived_url: https://web.archive.org/web/20261219073929/https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml
 captured: 2026-12-17T08:14:32Z
 capture_status: captured
 http_status: 200
@@ -29,7 +29,7 @@ disclaimer: meta/IS_META_terms.md
 - **Original:** [https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml](https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml)
 - **Written by:** not stated on the page
 - **Published (as stated by the source):** 2026-12-16
-- **Internet Archive copy:** none yet
+- **Internet Archive copy:** [https://web.archive.org/web/20261219073929/https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml](https://web.archive.org/web/20261219073929/https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkeieyq6920044.shtml)
 - **This archive's summary:** `news/IS_NEWS_2026-12-16-chinas-state-security-ministry-warns-that-location-data-from-more-than-40-million-japanese-phones-is-traded-abroad-citing-a-japanese.md`
 - **Collected by:** Sean C. Harris, invisibleships.com. Written by and belongs to Sina Tech (reposting IT之家).
 - **Fingerprint (SHA-256 of the captured text):** `20a52bef290aa2748ca306116496504ff099aa2553bc022ca6fc49a673a8e77a`

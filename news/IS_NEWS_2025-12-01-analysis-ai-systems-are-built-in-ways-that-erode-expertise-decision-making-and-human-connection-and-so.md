@@ -20,6 +20,7 @@ kind: analysis
 commentator: Woodrow Hartzog and Jessica Silbey
 summary_status: draft
 found_via: thought-leader analysis backfill (decision 0031), 23 Nov 2026; queued 22 Nov 2026 because SSRN refuses automated requests (still refused 23 Nov 2026); read from a copy of the 40-page draft at https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/how-ai-destroys-institutions/1112.pdf (same title, authors and SSRN number, marked Draft); dated to the month of the SSRN posting, the day shown is a placeholder; title in our own words
+source_status: unreadable 2026-12-19
 author: Sean C. Harris
 copyright: Summary © 2026 Sean C. Harris. The linked article belongs to its publisher.
 disclaimer: meta/IS_META_terms.md

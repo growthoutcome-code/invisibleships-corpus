@@ -8,7 +8,7 @@ news_id: IS-NEWS-2026-12-16-DHS-RELEASE-DHS-TERMINATES-TEMPORARY-PROTECTED-STATU
 news_file: news/IS_NEWS_2026-12-16-dhs-release-dhs-terminates-temporary-protected-status-for-sudan.md
 publisher: "U.S. Department of Homeland Security"
 url: https://www.dhs.gov/news-releases/press-releases
-archived_url: 
+archived_url: https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases
 captured: 2026-12-17T08:14:39Z
 capture_status: captured
 http_status: 200
@@ -29,7 +29,7 @@ disclaimer: meta/IS_META_terms.md
 - **Original:** [https://www.dhs.gov/news-releases/press-releases](https://www.dhs.gov/news-releases/press-releases)
 - **Written by:** not stated on the page
 - **Published (as stated by the source):** 2026-12-16
-- **Internet Archive copy:** none yet
+- **Internet Archive copy:** [https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases](https://web.archive.org/web/20261218202045/https://www.dhs.gov/news-releases/press-releases)
 - **This archive's summary:** `news/IS_NEWS_2026-12-16-dhs-release-dhs-terminates-temporary-protected-status-for-sudan.md`
 - **Collected by:** Sean C. Harris, invisibleships.com. Written by and belongs to U.S. Department of Homeland Security.
 - **Fingerprint (SHA-256 of the captured text):** `d5392ead861b9f8bb5b8b95206015e26ca8f19c2bd6a6002f3a656bfd8def396`
